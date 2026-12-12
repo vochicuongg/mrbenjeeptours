@@ -533,9 +533,56 @@
 
     <!-- Main Stylesheet (Critical) -->
     <link rel="stylesheet" href="css/style.min.css?v=be797e78" />
+    <!-- Site Loader (inline for first paint) -->
+    <style>
+        html.site-loading { overflow: hidden; }
+        #site-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; animation: siteLoaderFailsafe .6s ease 6s forwards; }
+        #site-loader.site-loader-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+        .site-loader-badge { position: relative; width: 148px; height: 148px; display: flex; align-items: center; justify-content: center; animation: siteLoaderIn .7s ease both; }
+        .site-loader-badge img { width: 128px; height: 128px; border-radius: 50%; box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(201,164,92,.35), 0 0 42px rgba(201,164,92,.22); }
+        .site-loader-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        .site-loader-bar { width: 176px; height: 3px; border-radius: 99px; background: rgba(201,164,92,.16); overflow: hidden; }
+        .site-loader-bar i { display: block; height: 100%; width: 42%; border-radius: 99px; background: linear-gradient(90deg, #b98a3e, #e5c57a, #b98a3e); animation: siteLoaderSweep 1.25s ease-in-out infinite; }
+        @keyframes siteLoaderSpin { to { transform: rotate(360deg); } }
+        @keyframes siteLoaderSweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+        @keyframes siteLoaderIn { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
+        @keyframes siteLoaderFailsafe { to { opacity: 0; visibility: hidden; } }
+        @media (prefers-reduced-motion: reduce) { .site-loader-ring, .site-loader-bar i, .site-loader-badge { animation: none; } }
+    </style>
 </head>
 
 <body>
+    <!-- Site Loader -->
+    <div id="site-loader" role="status" aria-label="Loading Mr. Ben Jeep Tours">
+        <div class="site-loader-badge">
+            <span class="site-loader-ring" aria-hidden="true"></span>
+            <img src="assets/images/logo/logo-mr.ben.webp" alt="" width="128" height="128" fetchpriority="high" decoding="async">
+        </div>
+        <div class="site-loader-bar" aria-hidden="true"><i></i></div>
+    </div>
+    <noscript><style>#site-loader { display: none !important; }</style></noscript>
+    <script>
+        (function () {
+            var l = document.getElementById('site-loader');
+            if (!l) return;
+            var d = document.documentElement;
+            d.classList.add('site-loading');
+            var t0 = Date.now(), done = false;
+            function hide() {
+                if (done) return;
+                done = true;
+                var wait = Math.max(0, 500 - (Date.now() - t0));
+                setTimeout(function () {
+                    l.classList.add('site-loader-hide');
+                    d.classList.remove('site-loading');
+                    setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+                }, wait);
+            }
+            if (document.readyState === 'complete') hide();
+            else window.addEventListener('load', hide);
+            setTimeout(hide, 2800);
+        })();
+    </script>
     <!-- Structured Data for Sitelinks/Navigation -->
     <script type="application/ld+json">
     {
@@ -2090,7 +2137,7 @@
         </div>
     </div><!-- /#bookingOverlay -->
 
-    <script src="js/script.min.js?v=0b3a43e7"></script>
+    <script src="js/script.min.js?v=1577b77a"></script>
 </body>
 
 </html>

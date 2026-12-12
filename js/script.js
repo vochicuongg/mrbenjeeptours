@@ -2103,11 +2103,25 @@
   /* ─── Smooth Scrolling & Active Link Tracking ────────────────── */
   let navLockTimeout = null;
 
+  /* Scrollspy node lists, cached once: re-querying the DOM on every
+     scroll frame is wasted work; refreshed on resize (layout can
+     shift section offsets) — same idea as the cached header above. */
+  let spySections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  const spyPanelTransfer = document.getElementById('svcPanelTransfer');
+  const spyTabTransfer = document.querySelector('.svc-tab[data-svc="transfer"]');
+  let spyRefreshTimer = null;
+  window.addEventListener('resize', function () {
+    if (spyRefreshTimer) clearTimeout(spyRefreshTimer);
+    spyRefreshTimer = setTimeout(function () {
+      spySections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+    }, 200);
+  }, { passive: true });
+
   function updateActiveLink() {
     if (navLockTimeout) return;
 
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = spySections;
+    const navLinks = allNavLinks;
 
     let currentSectionId = '';
     const scrollPosition = window.scrollY + 120;
@@ -2125,8 +2139,8 @@
 
     /* If in tours section, distinguish between Jeep Tours and Xe Đưa Đón */
     if (currentSectionId === 'tours') {
-      const transferPanel = document.getElementById('svcPanelTransfer');
-      const transferTab = document.querySelector('.svc-tab[data-svc="transfer"]');
+      const transferPanel = spyPanelTransfer;
+      const transferTab = spyTabTransfer;
       const isTransferActive = (transferPanel && transferPanel.classList.contains('svc-panel--active')) ||
         (transferTab && transferTab.classList.contains('svc-tab--active'));
       if (isTransferActive) {
@@ -2146,7 +2160,7 @@
   }
 
   function setActiveNavLink(targetId) {
-    const navLinks = document.querySelectorAll('.nav-link');
+    const navLinks = allNavLinks;
     navLinks.forEach(link => {
       link.classList.remove('active');
       link.removeAttribute('aria-current');
@@ -2257,12 +2271,19 @@
     });
   }
 
-  /* ─── Scroll Reveal ────────────────────────────────────────── */
+  /* ─── Scroll Reveal ──────────────────────────────────────────
+     Ported from the motorbike site's scroll-jank fix: on phones the
+     staggered fade/slide of a whole section at once stalls scrolling,
+     so reveal is disabled below 768px (and for reduced-motion) —
+     content simply appears, as it already does on that site. */
+  const revealDisabled = window.matchMedia('(max-width: 768px)').matches ||
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   const revealTargets = document.querySelectorAll(
     '.feature-card, .gallery-item, .contact-card'
   );
 
-  if ('IntersectionObserver' in window) {
+  if (!revealDisabled && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
