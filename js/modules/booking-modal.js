@@ -557,6 +557,7 @@
     var quantityLbl = document.getElementById('bfPriceQuantityLabel');
     var quantityVal = document.getElementById('bfPriceQuantityValue');
     var addonRow = document.getElementById('bfPriceAddon');
+    var addonValue = document.getElementById('bfPriceAddonValue');
     var holidayRow = document.getElementById('bfPriceHoliday');
     var holidayValue = document.getElementById('bfPriceHolidayValue');
     var holidayLabel = document.getElementById('bfPriceHolidayLabel');
@@ -670,15 +671,18 @@
             quantityVal.textContent = '× ' + guests;
           }
         }
-        if (addonSandDuneSelected && addonRow) {
-          addonRow.style.display = 'flex';
-          addonRow.classList.add('bf-price-item--addon');
+      }
+      if (addonSandDuneSelected && addonRow) {
+        addonRow.style.display = 'flex';
+        addonRow.classList.add('bf-price-item--addon');
+        if (addonValue) {
+          addonValue.textContent = fmt(ADDON_PRICE_PER_VEHICLE * (tourType === 'group' ? 1 : vehicleCount));
         }
-        if (holidayActive && holidayRow && holidayValue) {
-          holidayRow.style.display = 'flex';
-          if (holidayLabel) holidayLabel.textContent = t['booking.holidaySurcharge'] || 'Phụ thu lễ';
-          holidayValue.textContent = '+' + fmt(surchargeAmount);
-        }
+      }
+      if (holidayActive && holidayRow && holidayValue) {
+        holidayRow.style.display = 'flex';
+        if (holidayLabel) holidayLabel.textContent = t['booking.holidaySurcharge'] || 'Phụ thu lễ';
+        holidayValue.textContent = '+' + fmt(surchargeAmount);
       }
     }
 
