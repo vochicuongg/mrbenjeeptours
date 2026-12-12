@@ -22,7 +22,7 @@
         "@type": "PostalAddress",
         "streetAddress": "329 Nguyễn Đình Chiểu, Phường Mũi Né",
         "addressLocality": "Thành phố Phan Thiết",
-        "addressRegion": "Bình Thuận",
+        "addressRegion": "Lâm Đồng",
         "addressCountry": "VN"
       },
       "geo": {
@@ -122,7 +122,7 @@
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Hòa Thắng, Bắc Bình",
-                "addressRegion": "Bình Thuận",
+                "addressRegion": "Lâm Đồng",
                 "addressCountry": "VN"
               },
               "geo": {
@@ -142,7 +142,7 @@
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Mũi Né, Phan Thiết",
-                "addressRegion": "Bình Thuận",
+                "addressRegion": "Lâm Đồng",
                 "addressCountry": "VN"
               },
               "geo": {
@@ -162,7 +162,7 @@
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Mũi Né, Phan Thiết",
-                "addressRegion": "Bình Thuận",
+                "addressRegion": "Lâm Đồng",
                 "addressCountry": "VN"
               },
               "geo": {
@@ -182,7 +182,7 @@
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Mũi Né, Phan Thiết",
-                "addressRegion": "Bình Thuận",
+                "addressRegion": "Lâm Đồng",
                 "addressCountry": "VN"
               },
               "geo": {
@@ -215,7 +215,7 @@
               "@type": "PostalAddress",
               "streetAddress": "124 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -230,7 +230,7 @@
               "@type": "PostalAddress",
               "streetAddress": "86/3 Nguyễn Công Hoan",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -245,7 +245,7 @@
               "@type": "PostalAddress",
               "streetAddress": "8 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -260,7 +260,7 @@
               "@type": "PostalAddress",
               "streetAddress": "148 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -275,7 +275,7 @@
               "@type": "PostalAddress",
               "streetAddress": "12A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -290,7 +290,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu dân cư Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -305,7 +305,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Đường ĐT716",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -320,7 +320,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Hẻm 251 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -335,7 +335,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu 5",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -350,7 +350,7 @@
               "@type": "PostalAddress",
               "streetAddress": "8 Xuân Thủy, Khu phố 5",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -365,7 +365,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Đường Bùi Xuân Phái",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -380,7 +380,7 @@
               "@type": "PostalAddress",
               "streetAddress": "121 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -395,7 +395,7 @@
               "@type": "PostalAddress",
               "streetAddress": "38 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -410,7 +410,7 @@
               "@type": "PostalAddress",
               "streetAddress": "26 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -425,7 +425,7 @@
               "@type": "PostalAddress",
               "streetAddress": "66 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -440,7 +440,7 @@
               "@type": "PostalAddress",
               "streetAddress": "165 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -455,7 +455,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố Suối Nước",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -470,7 +470,7 @@
               "@type": "PostalAddress",
               "streetAddress": "54 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -485,7 +485,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 5",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -500,7 +500,7 @@
               "@type": "PostalAddress",
               "streetAddress": "201/5 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -515,7 +515,7 @@
               "@type": "PostalAddress",
               "streetAddress": "30 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -530,7 +530,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Đường Nguyễn Hữu Thọ",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -545,7 +545,7 @@
               "@type": "PostalAddress",
               "streetAddress": "6 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -560,7 +560,7 @@
               "@type": "PostalAddress",
               "streetAddress": "60 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -575,7 +575,7 @@
               "@type": "PostalAddress",
               "streetAddress": "59 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -590,7 +590,7 @@
               "@type": "PostalAddress",
               "streetAddress": "201/88 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -605,7 +605,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -620,7 +620,7 @@
               "@type": "PostalAddress",
               "streetAddress": "124 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -635,7 +635,7 @@
               "@type": "PostalAddress",
               "streetAddress": "157 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -650,7 +650,7 @@
               "@type": "PostalAddress",
               "streetAddress": "32 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -665,7 +665,7 @@
               "@type": "PostalAddress",
               "streetAddress": "2 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -680,7 +680,7 @@
               "@type": "PostalAddress",
               "streetAddress": "75 Nguyễn Cơ Thạch",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -695,7 +695,7 @@
               "@type": "PostalAddress",
               "streetAddress": "58 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -710,7 +710,7 @@
               "@type": "PostalAddress",
               "streetAddress": "48 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -725,7 +725,7 @@
               "@type": "PostalAddress",
               "streetAddress": "230/1 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -740,7 +740,7 @@
               "@type": "PostalAddress",
               "streetAddress": "119 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -755,7 +755,7 @@
               "@type": "PostalAddress",
               "streetAddress": "151 Chế Lan Viên",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -770,7 +770,7 @@
               "@type": "PostalAddress",
               "streetAddress": "76 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -785,7 +785,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu 2C Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -800,7 +800,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -815,7 +815,7 @@
               "@type": "PostalAddress",
               "streetAddress": "109B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -830,7 +830,7 @@
               "@type": "PostalAddress",
               "streetAddress": "85 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -845,7 +845,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Xuân Thuy",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -860,7 +860,7 @@
               "@type": "PostalAddress",
               "streetAddress": "140A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -875,7 +875,7 @@
               "@type": "PostalAddress",
               "streetAddress": "248 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -890,7 +890,7 @@
               "@type": "PostalAddress",
               "streetAddress": "St thôn Hồ Quang Cảnh",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -905,7 +905,7 @@
               "@type": "PostalAddress",
               "streetAddress": "202 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -920,7 +920,7 @@
               "@type": "PostalAddress",
               "streetAddress": "129/16 Chế Lan Viên",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -935,7 +935,7 @@
               "@type": "PostalAddress",
               "streetAddress": "86/153 Nguyễn Cơ Thạch",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -950,7 +950,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -965,7 +965,7 @@
               "@type": "PostalAddress",
               "streetAddress": "201/4 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -980,7 +980,7 @@
               "@type": "PostalAddress",
               "streetAddress": "100 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -995,7 +995,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 15, Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1010,7 +1010,7 @@
               "@type": "PostalAddress",
               "streetAddress": "153 Chế Lan Viên",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1025,7 +1025,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1040,7 +1040,7 @@
               "@type": "PostalAddress",
               "streetAddress": "144A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1055,7 +1055,7 @@
               "@type": "PostalAddress",
               "streetAddress": "1 Nguyễn Cơ Thạch, khu phố Long Sơn",
               "addressLocality": "phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1070,7 +1070,7 @@
               "@type": "PostalAddress",
               "streetAddress": "91A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1085,7 +1085,7 @@
               "@type": "PostalAddress",
               "streetAddress": "32 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1100,7 +1100,7 @@
               "@type": "PostalAddress",
               "streetAddress": "72A Huỳnh Thúc Kháng, khu phố 4",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1115,7 +1115,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1130,7 +1130,7 @@
               "@type": "PostalAddress",
               "streetAddress": "80 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1145,7 +1145,7 @@
               "@type": "PostalAddress",
               "streetAddress": "E6 Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1160,7 +1160,7 @@
               "@type": "PostalAddress",
               "streetAddress": "201/88 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1175,7 +1175,7 @@
               "@type": "PostalAddress",
               "streetAddress": "97 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1190,7 +1190,7 @@
               "@type": "PostalAddress",
               "streetAddress": "139/19A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1205,7 +1205,7 @@
               "@type": "PostalAddress",
               "streetAddress": "152 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1220,7 +1220,7 @@
               "@type": "PostalAddress",
               "streetAddress": "211 Tô Hiệu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1235,7 +1235,7 @@
               "@type": "PostalAddress",
               "streetAddress": "200 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1250,7 +1250,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố Long Sơn",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1265,7 +1265,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Long Sơn",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1280,7 +1280,7 @@
               "@type": "PostalAddress",
               "streetAddress": "55 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1295,7 +1295,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Hẻm 188 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1310,7 +1310,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Quarter 2 City, Hòa Bình, Street Ward",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1325,7 +1325,7 @@
               "@type": "PostalAddress",
               "streetAddress": "148 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1340,7 +1340,7 @@
               "@type": "PostalAddress",
               "streetAddress": "86 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1355,7 +1355,7 @@
               "@type": "PostalAddress",
               "streetAddress": "56 Huỳnh Tấn Phát",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1370,7 +1370,7 @@
               "@type": "PostalAddress",
               "streetAddress": "210/5 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1385,7 +1385,7 @@
               "@type": "PostalAddress",
               "streetAddress": "138A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1400,7 +1400,7 @@
               "@type": "PostalAddress",
               "streetAddress": "371B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1415,7 +1415,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1430,7 +1430,7 @@
               "@type": "PostalAddress",
               "streetAddress": "114 Nguyễn Hữu Thọ",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1445,7 +1445,7 @@
               "@type": "PostalAddress",
               "streetAddress": "149A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1460,7 +1460,7 @@
               "@type": "PostalAddress",
               "streetAddress": "124 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1475,7 +1475,7 @@
               "@type": "PostalAddress",
               "streetAddress": "168 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1490,7 +1490,7 @@
               "@type": "PostalAddress",
               "streetAddress": "230/2 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1505,7 +1505,7 @@
               "@type": "PostalAddress",
               "streetAddress": "17B Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1520,7 +1520,7 @@
               "@type": "PostalAddress",
               "streetAddress": "135 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1535,7 +1535,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1550,7 +1550,7 @@
               "@type": "PostalAddress",
               "streetAddress": "10B Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1565,7 +1565,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1580,7 +1580,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Hẻm 177 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1595,7 +1595,7 @@
               "@type": "PostalAddress",
               "streetAddress": "130 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1610,7 +1610,7 @@
               "@type": "PostalAddress",
               "streetAddress": "200 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1625,7 +1625,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu 5",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1640,7 +1640,7 @@
               "@type": "PostalAddress",
               "streetAddress": "151 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1655,7 +1655,7 @@
               "@type": "PostalAddress",
               "streetAddress": "20B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1670,7 +1670,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1685,7 +1685,7 @@
               "@type": "PostalAddress",
               "streetAddress": "246/2 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1700,7 +1700,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 5",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1715,7 +1715,7 @@
               "@type": "PostalAddress",
               "streetAddress": "150 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1730,7 +1730,7 @@
               "@type": "PostalAddress",
               "streetAddress": "202 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1745,7 +1745,7 @@
               "@type": "PostalAddress",
               "streetAddress": "24 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1760,7 +1760,7 @@
               "@type": "PostalAddress",
               "streetAddress": "233 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1775,7 +1775,7 @@
               "@type": "PostalAddress",
               "streetAddress": "147 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1790,7 +1790,7 @@
               "@type": "PostalAddress",
               "streetAddress": "72 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1805,7 +1805,7 @@
               "@type": "PostalAddress",
               "streetAddress": "130C Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1820,7 +1820,7 @@
               "@type": "PostalAddress",
               "streetAddress": "16 Bùi Xuân Phái",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1835,7 +1835,7 @@
               "@type": "PostalAddress",
               "streetAddress": "199 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1850,7 +1850,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 1 Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1865,7 +1865,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Hồ Quang Cảnh",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1880,7 +1880,7 @@
               "@type": "PostalAddress",
               "streetAddress": "4B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1895,7 +1895,7 @@
               "@type": "PostalAddress",
               "streetAddress": "265/5 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1910,7 +1910,7 @@
               "@type": "PostalAddress",
               "streetAddress": "137 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1925,7 +1925,7 @@
               "@type": "PostalAddress",
               "streetAddress": "285 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1940,7 +1940,7 @@
               "@type": "PostalAddress",
               "streetAddress": "69B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1955,7 +1955,7 @@
               "@type": "PostalAddress",
               "streetAddress": "69 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1970,7 +1970,7 @@
               "@type": "PostalAddress",
               "streetAddress": "90A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -1985,7 +1985,7 @@
               "@type": "PostalAddress",
               "streetAddress": "177 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2000,7 +2000,7 @@
               "@type": "PostalAddress",
               "streetAddress": "130D Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2015,7 +2015,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2030,7 +2030,7 @@
               "@type": "PostalAddress",
               "streetAddress": "189 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2045,7 +2045,7 @@
               "@type": "PostalAddress",
               "streetAddress": "31 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2060,7 +2060,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 14",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2075,7 +2075,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2090,7 +2090,7 @@
               "@type": "PostalAddress",
               "streetAddress": "10 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2105,7 +2105,7 @@
               "@type": "PostalAddress",
               "streetAddress": "54 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2120,7 +2120,7 @@
               "@type": "PostalAddress",
               "streetAddress": "126A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2135,7 +2135,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Hẻm 177 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2150,7 +2150,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 5",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2165,7 +2165,7 @@
               "@type": "PostalAddress",
               "streetAddress": "21 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2180,7 +2180,7 @@
               "@type": "PostalAddress",
               "streetAddress": "1 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2195,7 +2195,7 @@
               "@type": "PostalAddress",
               "streetAddress": "63 Tô Ngọc Lâm",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2210,7 +2210,7 @@
               "@type": "PostalAddress",
               "streetAddress": "12A Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2225,7 +2225,7 @@
               "@type": "PostalAddress",
               "streetAddress": "8 Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2240,7 +2240,7 @@
               "@type": "PostalAddress",
               "streetAddress": "103 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2255,7 +2255,7 @@
               "@type": "PostalAddress",
               "streetAddress": "119 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2270,7 +2270,7 @@
               "@type": "PostalAddress",
               "streetAddress": "97 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2285,7 +2285,7 @@
               "@type": "PostalAddress",
               "streetAddress": "93 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2300,7 +2300,7 @@
               "@type": "PostalAddress",
               "streetAddress": "131 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2315,7 +2315,7 @@
               "@type": "PostalAddress",
               "streetAddress": "45/7D Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2330,7 +2330,7 @@
               "@type": "PostalAddress",
               "streetAddress": "79 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2345,7 +2345,7 @@
               "@type": "PostalAddress",
               "streetAddress": "81 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2360,7 +2360,7 @@
               "@type": "PostalAddress",
               "streetAddress": "25 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2375,7 +2375,7 @@
               "@type": "PostalAddress",
               "streetAddress": "117 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2390,7 +2390,7 @@
               "@type": "PostalAddress",
               "streetAddress": "43 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2405,7 +2405,7 @@
               "@type": "PostalAddress",
               "streetAddress": "70 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2420,7 +2420,7 @@
               "@type": "PostalAddress",
               "streetAddress": "116 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2435,7 +2435,7 @@
               "@type": "PostalAddress",
               "streetAddress": "229 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2450,7 +2450,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2465,7 +2465,7 @@
               "@type": "PostalAddress",
               "streetAddress": "225 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2480,7 +2480,7 @@
               "@type": "PostalAddress",
               "streetAddress": "106 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2495,7 +2495,7 @@
               "@type": "PostalAddress",
               "streetAddress": "109A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2510,7 +2510,7 @@
               "@type": "PostalAddress",
               "streetAddress": "149 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2525,7 +2525,7 @@
               "@type": "PostalAddress",
               "streetAddress": "107 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2540,7 +2540,7 @@
               "@type": "PostalAddress",
               "streetAddress": "46 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2555,7 +2555,7 @@
               "@type": "PostalAddress",
               "streetAddress": "115 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2570,7 +2570,7 @@
               "@type": "PostalAddress",
               "streetAddress": "3B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2585,7 +2585,7 @@
               "@type": "PostalAddress",
               "streetAddress": "3B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2600,7 +2600,7 @@
               "@type": "PostalAddress",
               "streetAddress": "243 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2615,7 +2615,7 @@
               "@type": "PostalAddress",
               "streetAddress": "13 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2630,7 +2630,7 @@
               "@type": "PostalAddress",
               "streetAddress": "185 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2645,7 +2645,7 @@
               "@type": "PostalAddress",
               "streetAddress": "102 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2660,7 +2660,7 @@
               "@type": "PostalAddress",
               "streetAddress": "5 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2675,7 +2675,7 @@
               "@type": "PostalAddress",
               "streetAddress": "172 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2690,7 +2690,7 @@
               "@type": "PostalAddress",
               "streetAddress": "96A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2705,7 +2705,7 @@
               "@type": "PostalAddress",
               "streetAddress": "11 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2720,7 +2720,7 @@
               "@type": "PostalAddress",
               "streetAddress": "192/2 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2735,7 +2735,7 @@
               "@type": "PostalAddress",
               "streetAddress": "22 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2750,7 +2750,7 @@
               "@type": "PostalAddress",
               "streetAddress": "187 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2765,7 +2765,7 @@
               "@type": "PostalAddress",
               "streetAddress": "98B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2780,7 +2780,7 @@
               "@type": "PostalAddress",
               "streetAddress": "21 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2795,7 +2795,7 @@
               "@type": "PostalAddress",
               "streetAddress": "14 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2810,7 +2810,7 @@
               "@type": "PostalAddress",
               "streetAddress": "3 Nguyễn Hữu Thọ",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2825,7 +2825,7 @@
               "@type": "PostalAddress",
               "streetAddress": "6/1 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2840,7 +2840,7 @@
               "@type": "PostalAddress",
               "streetAddress": "13/1 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2855,7 +2855,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Xuân Thủy, Khu phố Suối Nước",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2870,7 +2870,7 @@
               "@type": "PostalAddress",
               "streetAddress": "89 Hòa Bình",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2885,7 +2885,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu 5",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2900,7 +2900,7 @@
               "@type": "PostalAddress",
               "streetAddress": "8 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2915,7 +2915,7 @@
               "@type": "PostalAddress",
               "streetAddress": "283C Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2930,7 +2930,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 5",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2945,7 +2945,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Chế Lan Viên",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2960,7 +2960,7 @@
               "@type": "PostalAddress",
               "streetAddress": "123 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2975,7 +2975,7 @@
               "@type": "PostalAddress",
               "streetAddress": "16 Nguyễn Cơ Thạch",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -2990,7 +2990,7 @@
               "@type": "PostalAddress",
               "streetAddress": "128A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3005,7 +3005,7 @@
               "@type": "PostalAddress",
               "streetAddress": "146 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3020,7 +3020,7 @@
               "@type": "PostalAddress",
               "streetAddress": "126B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3035,7 +3035,7 @@
               "@type": "PostalAddress",
               "streetAddress": "67 Hòa Bình",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3050,7 +3050,7 @@
               "@type": "PostalAddress",
               "streetAddress": "94 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3065,7 +3065,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Km 8",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3080,7 +3080,7 @@
               "@type": "PostalAddress",
               "streetAddress": "165 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3095,7 +3095,7 @@
               "@type": "PostalAddress",
               "streetAddress": "56-97 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3110,7 +3110,7 @@
               "@type": "PostalAddress",
               "streetAddress": "24 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3125,7 +3125,7 @@
               "@type": "PostalAddress",
               "streetAddress": "128 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3140,7 +3140,7 @@
               "@type": "PostalAddress",
               "streetAddress": "7-9 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3155,7 +3155,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu phố 5",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3170,7 +3170,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Km 9, Nguyễn Thông",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3185,7 +3185,7 @@
               "@type": "PostalAddress",
               "streetAddress": "12 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3200,7 +3200,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Xuân Thủy",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3215,7 +3215,7 @@
               "@type": "PostalAddress",
               "streetAddress": "139 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3230,7 +3230,7 @@
               "@type": "PostalAddress",
               "streetAddress": "157/10 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3245,7 +3245,7 @@
               "@type": "PostalAddress",
               "streetAddress": "88 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3260,7 +3260,7 @@
               "@type": "PostalAddress",
               "streetAddress": "199/10 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3275,7 +3275,7 @@
               "@type": "PostalAddress",
               "streetAddress": "87B Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3290,7 +3290,7 @@
               "@type": "PostalAddress",
               "streetAddress": "4 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3305,7 +3305,7 @@
               "@type": "PostalAddress",
               "streetAddress": "26 Xuân Thủy, Long Sơn",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3320,7 +3320,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3335,7 +3335,7 @@
               "@type": "PostalAddress",
               "streetAddress": "64-66 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3350,7 +3350,7 @@
               "@type": "PostalAddress",
               "streetAddress": "141 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3365,7 +3365,7 @@
               "@type": "PostalAddress",
               "streetAddress": "ĐT716",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3380,7 +3380,7 @@
               "@type": "PostalAddress",
               "streetAddress": "72 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3395,7 +3395,7 @@
               "@type": "PostalAddress",
               "streetAddress": "50 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3410,7 +3410,7 @@
               "@type": "PostalAddress",
               "streetAddress": "1 Nguyễn Hữu Thọ",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3425,7 +3425,7 @@
               "@type": "PostalAddress",
               "streetAddress": "251/2 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3440,7 +3440,7 @@
               "@type": "PostalAddress",
               "streetAddress": "44 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3455,7 +3455,7 @@
               "@type": "PostalAddress",
               "streetAddress": "28 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3470,7 +3470,7 @@
               "@type": "PostalAddress",
               "streetAddress": "56 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3485,7 +3485,7 @@
               "@type": "PostalAddress",
               "streetAddress": "115 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3500,7 +3500,7 @@
               "@type": "PostalAddress",
               "streetAddress": "18 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3515,7 +3515,7 @@
               "@type": "PostalAddress",
               "streetAddress": "10 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3530,7 +3530,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Khu 5",
               "addressLocality": "Phường Phú Hài",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3545,7 +3545,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Hẻm 7 Xuân Thủy",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3560,7 +3560,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Hòa Bình, Street, Quarter 2",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3575,7 +3575,7 @@
               "@type": "PostalAddress",
               "streetAddress": "233A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3590,7 +3590,7 @@
               "@type": "PostalAddress",
               "streetAddress": "144 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3605,7 +3605,7 @@
               "@type": "PostalAddress",
               "streetAddress": "107 Hồ Xuân Hương",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3620,7 +3620,7 @@
               "@type": "PostalAddress",
               "streetAddress": "66/5 Nguyễn Công Hoan",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3635,7 +3635,7 @@
               "@type": "PostalAddress",
               "streetAddress": "66 Nguyễn Hữu Thọ",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3650,7 +3650,7 @@
               "@type": "PostalAddress",
               "streetAddress": "93 Trần Khát Chân",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3665,7 +3665,7 @@
               "@type": "PostalAddress",
               "streetAddress": "94A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3680,7 +3680,7 @@
               "@type": "PostalAddress",
               "streetAddress": "18C Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3695,7 +3695,7 @@
               "@type": "PostalAddress",
               "streetAddress": "193 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3710,7 +3710,7 @@
               "@type": "PostalAddress",
               "streetAddress": "20B Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3725,7 +3725,7 @@
               "@type": "PostalAddress",
               "streetAddress": "202 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3740,7 +3740,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Km 9",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3755,7 +3755,7 @@
               "@type": "PostalAddress",
               "streetAddress": "Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3770,7 +3770,7 @@
               "@type": "PostalAddress",
               "streetAddress": "60A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3785,7 +3785,7 @@
               "@type": "PostalAddress",
               "streetAddress": "251/9 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3800,7 +3800,7 @@
               "@type": "PostalAddress",
               "streetAddress": "149 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3815,7 +3815,7 @@
               "@type": "PostalAddress",
               "streetAddress": "46 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3830,7 +3830,7 @@
               "@type": "PostalAddress",
               "streetAddress": "29A Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3845,7 +3845,7 @@
               "@type": "PostalAddress",
               "streetAddress": "134 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3860,7 +3860,7 @@
               "@type": "PostalAddress",
               "streetAddress": "173 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3875,7 +3875,7 @@
               "@type": "PostalAddress",
               "streetAddress": "219 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3890,7 +3890,7 @@
               "@type": "PostalAddress",
               "streetAddress": "146 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3905,7 +3905,7 @@
               "@type": "PostalAddress",
               "streetAddress": "375/3 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3920,7 +3920,7 @@
               "@type": "PostalAddress",
               "streetAddress": "375 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3935,7 +3935,7 @@
               "@type": "PostalAddress",
               "streetAddress": "2C Nguyễn Tấn Định",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3950,7 +3950,7 @@
               "@type": "PostalAddress",
               "streetAddress": "299 Huỳnh Thúc Kháng",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
@@ -3965,7 +3965,7 @@
               "@type": "PostalAddress",
               "streetAddress": "129 Nguyễn Đình Chiểu",
               "addressLocality": "Phường Mũi Né",
-              "addressRegion": "Bình Thuận",
+              "addressRegion": "Lâm Đồng",
               "addressCountry": "VN"
             }
           }
