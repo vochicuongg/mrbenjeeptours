@@ -24,6 +24,7 @@ const CSS_MODULES = [
   'tours.css',
   'gallery.css',
   'reviews.css',
+  'blog.css',
   'cta-banner.css',
   'footer.css',
   'responsive-base.css',
