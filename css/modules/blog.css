@@ -1,83 +1,9 @@
 /* ============================================================
-   BLOG – listing + article pages
+   BLOG – listing + article pages (header/footer dung chung
+   navbar + footer cua trang chu, navbar luon o trang thai
+   scrolled nen can padding-top cho body)
    ============================================================ */
-.blog-topbar {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(23, 16, 9, 0.97);
-    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
-}
-
-.blog-topbar-inner {
-    max-width: 1200px;
-    margin-inline: auto;
-    padding: 10px 20px;
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
-.blog-logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    flex-shrink: 0;
-}
-
-.blog-logo img {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-}
-
-.blog-logo span {
-    font-family: var(--font-serif);
-    font-weight: 700;
-    color: #f3e5c3;
-    font-size: 1.05rem;
-    white-space: nowrap;
-}
-
-.blog-nav {
-    display: flex;
-    gap: 4px;
-    margin-left: auto;
-    overflow-x: auto;
-    scrollbar-width: none;
-}
-
-.blog-nav::-webkit-scrollbar { display: none; }
-
-.blog-nav a {
-    color: #e8dcc0;
-    text-decoration: none;
-    font-size: 0.92rem;
-    padding: 8px 12px;
-    border-radius: 99px;
-    white-space: nowrap;
-    transition: background var(--dur), color var(--dur);
-}
-
-.blog-nav a:hover,
-.blog-nav a.active {
-    background: rgba(212, 175, 55, 0.16);
-    color: var(--color-gold-light, #e5c57a);
-}
-
-.blog-lang {
-    flex-shrink: 0;
-    background: rgba(212, 175, 55, 0.12);
-    color: #f3e5c3;
-    border: 1px solid rgba(212, 175, 55, 0.4);
-    border-radius: 99px;
-    padding: 7px 10px;
-    font-size: 0.88rem;
-    cursor: pointer;
-}
-
-.blog-lang option { color: #171009; }
+body.blog-page { padding-top: 63px; }
 
 .blog-hero {
     background: radial-gradient(120% 120% at 50% 0%, #2a1c0e 0%, #171009 60%, #100a05 100%);
@@ -287,20 +213,6 @@
     text-align: center;
 }
 
-.blog-footer {
-    background: #100a05;
-    color: #cdbb96;
-    text-align: center;
-    padding: 34px 20px;
-    font-size: 0.92rem;
-    line-height: 1.8;
-}
-
-.blog-footer a { color: #e5c57a; text-decoration: none; }
-
-@media (max-width: 960px) {
-    .blog-grid { grid-template-columns: repeat(2, 1fr); }
-}
 
 @media (max-width: 640px) {
     .blog-grid { grid-template-columns: 1fr; gap: 18px; }

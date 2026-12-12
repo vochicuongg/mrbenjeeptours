@@ -79,7 +79,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    max-width: var(--container);
+    max-width: 1320px;
     margin-inline: auto;
     padding-inline: 24px;
     padding-top: 8px;
@@ -111,7 +111,7 @@
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 36px;
+    gap: 28px;
 }
 
 /* Hidden on desktop, shown only in mobile overlay */
@@ -183,4 +183,22 @@
 
 .hamburger.active span:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Laptop: 8 muc menu + ngon ngu + CTA can khoang cach gon hon */
+@media (max-width: 1440px) {
+    .nav-links { gap: 22px; }
+}
+@media (max-width: 1280px) {
+    .nav-links { gap: 20px; }
+    .nav-link { font-size: 0.84rem; letter-spacing: 0.03em; }
+    .nav-logo-img { height: 60px; width: 60px; }
+    .navbar.scrolled .nav-logo-img { height: 48px; width: 48px; }
+    .nav-cta { margin-left: 8px; padding: 10px 20px; }
+}
+
+@media (max-width: 1080px) {
+    .nav-links { gap: 14px; }
+    .nav-link { font-size: 0.79rem; }
+    .nav-container { padding-inline: 16px; }
 }

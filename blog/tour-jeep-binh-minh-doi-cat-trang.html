@@ -36,11 +36,12 @@
     <meta property="og:description" content="Khởi hành 4:30 sáng, đón bình minh trên đồi cát trắng Bàu Trắng, ghé làng chài, đồi cát đỏ và Suối Tiên. Tất cả những gì bạn cần biết trước khi đi." />
     <meta property="og:url" content="https://www.mrbenjeeptours.com/blog/tour-jeep-binh-minh-doi-cat-trang" />
     <meta property="og:image" content="https://www.mrbenjeeptours.com/assets/images/destinations/white-sand-dune.webp" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="../css/style.min.css" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Tour Jeep Bình Minh Đồi Cát Trắng Mũi Né: Lịch Trình & Kinh Nghiệm","description":"Khởi hành 4:30 sáng, đón bình minh trên đồi cát trắng Bàu Trắng, ghé làng chài, đồi cát đỏ và Suối Tiên. Tất cả những gì bạn cần biết trước khi đi.","image":"https://www.mrbenjeeptours.com/assets/images/destinations/white-sand-dune.webp","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@type":"Organization","name":"Mr. Ben Jeep Tours"},"publisher":{"@type":"Organization","name":"Mr. Ben Jeep Tours","logo":{"@type":"ImageObject","url":"https://www.mrbenjeeptours.com/assets/images/logo/logo-mr.ben.webp"}},"mainEntityOfPage":"https://www.mrbenjeeptours.com/blog/tour-jeep-binh-minh-doi-cat-trang"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang Chủ","item":"https://www.mrbenjeeptours.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mrbenjeeptours.com/blog"},{"@type":"ListItem","position":3,"name":"Tour Jeep Bình Minh Đồi Cát Trắng Mũi Né: Lịch Trình & Kinh Nghiệm","item":"https://www.mrbenjeeptours.com/blog/tour-jeep-binh-minh-doi-cat-trang"}]}</script>
 </head>
-<body>
+<body class="blog-page">
     <div id="site-loader" role="status" aria-label="Loading Mr. Ben Jeep Tours">
         <div class="site-loader-badge">
             <span class="site-loader-ring" aria-hidden="true"></span>
@@ -72,28 +73,82 @@
             setTimeout(hide, 2800);
         })();
     </script>
-    <header class="blog-topbar">
-        <div class="blog-topbar-inner">
-            <a class="blog-logo" href="/">
-                <img src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" width="44" height="44">
-                <span>Mr. Ben Jeep Tours</span>
-            </a>
-            <nav class="blog-nav">
-                <a href="/" data-ui="home">Trang Chủ</a>
-                <a href="/#tours" data-ui="tours">Jeep Tours</a>
-                <a href="/#destinations" data-ui="dest">Điểm Đến</a>
-                <a href="/blog" class="active" data-ui="blog">Blog</a>
-                <a href="/#contact" data-ui="contact">Liên Hệ</a>
-            </nav>
-            <select class="blog-lang" id="blogLang" aria-label="Language">
-                <option value="vi">🇻🇳 VI</option>
-                <option value="en">🇺🇸 EN</option>
-                <option value="ru">🇷🇺 RU</option>
-                <option value="zh">🇨🇳 ZH</option>
-                <option value="ko">🇰🇷 KO</option>
-                <option value="de">🇩🇪 DE</option>
-            </select>
-        </div>
+    <header class="site-header">
+        <nav class="navbar scrolled" id="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="nav-logo">
+                    <img src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-logo-img"
+                        fetchpriority="high" width="98" height="98" />
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <!-- Logo shown only in mobile overlay -->
+                    <li class="nav-mobile-logo-item">
+                        <img src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-mobile-logo"
+                            loading="lazy" width="98" height="98" />
+                    </li>
+                    <li><a href="/" class="nav-link" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" class="nav-link" data-nav="nav.about">About</a></li>
+                    <li><a href="/#tours" class="nav-link" data-nav="nav.tours">Tours</a></li>
+                    <li><a href="/#destinations" class="nav-link" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#transfer" class="nav-link" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" class="nav-link" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" class="nav-link" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" class="nav-link active" data-nav="nav.blog">Blog</a></li>
+                </ul>
+                <!-- ── Language Switcher ── -->
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+                        <img src="../assets/images/languages/vietnam.webp" alt="VI" class="lang-flag" id="langFlagActive" /
+                            decoding="async" loading="lazy" width="39" height="39">
+                        <span class="lang-code" id="langCodeActive">VI</span>
+                        <i class="fas fa-chevron-down lang-arrow" id="langArrow"></i>
+                    </button>
+                    <ul class="lang-dropdown" id="langDropdown" role="listbox">
+                        <li class="lang-option active" data-lang="vi" data-flag="../assets/images/languages/vietnam.webp"
+                            data-label="VI" role="option">
+                            <img src="../assets/images/languages/vietnam.webp" alt="Vietnam" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Tiếng Việt</span>
+                        </li>
+                        <li class="lang-option" data-lang="en" data-flag="../assets/images/languages/usa.webp"
+                            data-label="EN" role="option">
+                            <img src="../assets/images/languages/usa.webp" alt="English" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>English</span>
+                        </li>
+                        <li class="lang-option" data-lang="ru" data-flag="../assets/images/languages/russia.webp"
+                            data-label="RU" role="option">
+                            <img src="../assets/images/languages/russia.webp" alt="Русский" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Русский</span>
+                        </li>
+                        <li class="lang-option" data-lang="zh" data-flag="../assets/images/languages/china.webp"
+                            data-label="ZH" role="option">
+                            <img src="../assets/images/languages/china.webp" alt="中文" class="lang-flag" / decoding="async"
+                                loading="lazy" width="39" height="39">
+                            <span>中文</span>
+                        </li>
+                        <li class="lang-option" data-lang="ko" data-flag="../assets/images/languages/south-korea.webp"
+                            data-label="KO" role="option">
+                            <img src="../assets/images/languages/south-korea.webp" alt="한국어" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>한국어</span>
+                        </li>
+                        <li class="lang-option" data-lang="de" data-flag="../assets/images/languages/germany.webp"
+                            data-label="DE" role="option">
+                            <img src="../assets/images/languages/germany.webp" alt="Deutsch" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Deutsch</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="/#tours" class="btn btn-gold nav-cta" data-nav="nav.bookNow">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
     </header>
     <main class="blog-main">
         <article class="article-wrap">
@@ -132,9 +187,87 @@
             </div>
         </section>
     </main>
-    <footer class="blog-footer">
-        <div>Mr. Ben Jeep Tours Mũi Né — <a href="tel:+84913140196">+84 913 140 196</a> · <a href="https://wa.me/84913140196" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://zalo.me/84913140196" target="_blank" rel="noopener">Zalo</a></div>
-        <div><a href="/">mrbenjeeptours.com</a></div>
+    <footer class="footer">
+        <div class="footer-top-bar"></div>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo-link">
+                    <div class="footer-logo-text">
+                        <img src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="footer-logo-img"
+                            loading="lazy" width="60" height="60" />
+                        <span class="footer-logo-name">MR. BEN</span>
+                        <span class="footer-logo-sub">JEEP TOURS</span>
+                    </div>
+                </a>
+                <div class="footer-divider"></div>
+                <p data-nav="footer.desc">Your premier partner for luxury off-road adventures across the stunning
+                    landscapes of Mũi Né and Phan Thiết, Vietnam.</p>
+                <div class="social-links">
+                    <a href="https://www.tripadvisor.com/Attraction_Review-g298086-d34263740-Reviews-Mr_Ben_Jeep_Tours_Mui_Ne-Phan_Thiet_Binh_Thuan_Province.html"
+                        target="_blank" rel="nofollow noopener noreferrer" aria-label="Tripadvisor"><span class="fa-icon-wrapper"
+                            style="display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em;"><svg
+                                fill="currentColor" width="1em" height="1em" style="display: block;" role="img"
+                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <title>Tripadvisor</title>
+                                <path
+                                    d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z" />
+                            </svg></span></a>
+                    <a href="https://www.facebook.com/binh.jeep" target="_blank" rel="nofollow noopener noreferrer" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@mr.ben.jeep.tour" target="_blank" rel="nofollow noopener noreferrer" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://zalo.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="Zalo"><span
+                            class="zalo-iconn">Z</span></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-nav="footer.quickLinks">Quick Links</h3>
+                <ul>
+                    <li><a href="/" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" data-nav="nav.about">About Us</a></li>
+                    <li><a href="/#destinations" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#tours" data-nav="nav.tours">Our Tours</a></li>
+                    <li><a href="/#transfer" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" data-nav="nav.blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 data-nav="footer.contactInfo">Contact Info</h3>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-building"></i> <strong class="footer-brand-name">Mr. Ben Jeep Tours Mũi Né - Booking Jeep Tours Luxury</strong></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/7CF1KAZfZNa7NjnP6"
+                            target="_blank" rel="noopener noreferrer">329 Nguyễn Đình Chiểu, Mũi Né, Phan Thiết, Lâm Đồng</a></li>
+                    <li><i class="fas fa-phone-alt"></i><a href="tel:+84913140196">+84 913 140 196</a></li>
+                    <li><i class="fas fa-clock"></i> <span data-nav="footer.hours">Mở cửa 24/7 (Cả ngày &amp; Đêm)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="footer-map">
+                <h3 data-nav="footer.findUs">Find Us</h3>
+                <div class="footer-map-wrap">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.2!2d108.2423205!3d10.9546982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31768f003792ad01%3A0x3fbd5b9fe044b996!2sMr.%20Ben%20Jeep%20Tours%20M%C5%A9i%20N%C3%A9%20-%20Booking%20Jeep%20Tours%20Luxury!5e0!3m2!1svi!2svn!4v1700000000000"
+                        width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Mr. Ben Jeep Tours Mũi Né - Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                <span data-nav="footer.copy">© 2026 Mr. Ben Jeep Tours. Designed and developed by</span>
+                <a href="https://vochicuong.is-a.dev" target="_blank" class="gold-text"
+                    style="font-weight: 600; text-decoration: none;">Võ Chí Cường</a>
+            </p>
+        </div>
     </footer>
     <script>
         var ARTICLE = {"title":{"vi":"Tour Jeep Bình Minh Đồi Cát Trắng Mũi Né: Lịch Trình & Kinh Nghiệm","en":"White Sand Dunes Sunrise Jeep Tour in Mui Ne: Itinerary & Tips","ru":"Джип-тур на рассвете к Белым дюнам Муй Не: маршрут и советы","zh":"美奈白沙丘日出吉普之旅：行程与实用贴士","ko":"무이네 화이트 샌드듄 일출 지프 투어: 일정과 팁","de":"Sonnenaufgang an den Weißen Dünen von Mui Ne: Jeep-Tour & Tipps"},"body":{"vi":"<p>Đồi cát trắng Bàu Trắng là điểm ngắm bình minh đẹp nhất Mũi Né. Cát trắng mịn trải dài như sa mạc thu nhỏ, cạnh hồ sen Bàu Sen xanh mát — khoảnh khắc mặt trời nhô lên khỏi đồi cát là lý do hàng nghìn du khách dậy từ 4 giờ sáng mỗi ngày.</p><h2>Lịch trình tour bình minh</h2><ul><li><strong>04:30</strong> — Xe Jeep đón tại khách sạn/resort ở Mũi Né, Hàm Tiến.</li><li><strong>05:15</strong> — Tới đồi cát trắng, leo lên đỉnh đồi đón bình minh, chụp ảnh với xe Jeep và hồ sen.</li><li><strong>06:30</strong> — Ghé làng chài Mũi Né, xem thuyền thúng và chợ hải sản buổi sớm.</li><li><strong>07:15</strong> — Đồi cát đỏ: trượt cát, chụp ảnh với cát đỏ cam đặc trưng.</li><li><strong>08:00</strong> — Suối Tiên: lội suối cát đỏ giữa những vách đá vôi kỳ vĩ.</li><li><strong>09:00</strong> — Trả khách về khách sạn, kết thúc tour.</li></ul><h2>Giá tour</h2><p>Tour riêng (private) <strong>500.000₫/xe</strong>, tour ghép (group) <strong>150.000₫/người</strong>. Muốn lái xe địa hình leo đồi cát (sand-dune ride) thì chọn gói <strong>950.000₫/xe</strong>. Tour chạy 2 khung giờ mỗi ngày: <strong>04:30</strong> đón bình minh và <strong>13:30</strong> ngắm hoàng hôn.</p><h2>Kinh nghiệm đi tour</h2><ul><li>Mang giày thể thao hoặc dép quai hậu — cát sáng sớm còn mát nhưng leo đồi khá dốc.</li><li>Đem theo áo khoác mỏng, gió trên đồi cát lúc 5 giờ sáng khá lạnh.</li><li>Chuẩn bị tiền lẻ cho vé trượt cát và nước uống tại điểm dừng.</li><li>Đặt xe trước 1 ngày vào mùa cao điểm để giữ khung giờ đẹp.</li></ul><p>Bạn có thể <a href=\"/#tours\">đặt tour Jeep ngay trên website</a> hoặc nhắn WhatsApp/Zalo để được tư vấn lịch trình riêng.</p>","en":"<p>The White Sand Dunes (Bau Trang) are the best sunrise spot in Mui Ne. Fine white sand stretches like a mini desert beside the lotus lake, and the moment the sun rises over the dunes is why thousands of travellers wake up at 4 AM every day.</p><h2>Sunrise tour itinerary</h2><ul><li><strong>04:30</strong> — Jeep pickup at your hotel or resort in Mui Ne / Ham Tien.</li><li><strong>05:15</strong> — White Sand Dunes: climb to the top for sunrise photos with the Jeep and lotus lake.</li><li><strong>06:30</strong> — Mui Ne fishing village: basket boats and the early seafood market.</li><li><strong>07:15</strong> — Red Sand Dunes: sand sliding and photos on the orange-red sand.</li><li><strong>08:00</strong> — Fairy Stream: walk the red-sand stream between limestone cliffs.</li><li><strong>09:00</strong> — Drop-off at your hotel.</li></ul><h2>Prices</h2><p>Private tour <strong>500,000₫ per Jeep</strong>, group tour <strong>150,000₫ per person</strong>. Add the sand-dune ride for <strong>950,000₫ per Jeep</strong> total. Two departures daily: <strong>04:30</strong> sunrise and <strong>13:30</strong> sunset.</p><h2>Tips</h2><ul><li>Wear sneakers or sandals with straps — the dune climb is steep.</li><li>Bring a light jacket; it is windy and cool on the dunes at 5 AM.</li><li>Carry small cash for sand-slide boards and drinks.</li><li>Book a day ahead in high season to secure the best slot.</li></ul><p><a href=\"/#tours\">Book your Jeep tour on our website</a> or message us on WhatsApp/Zalo for a custom itinerary.</p>","ru":"<p>Белые дюны (Бау Чанг) — лучшее место для встречи рассвета в Муй Не. Белый песок тянется, как мини-пустыня, рядом с лотосовым озером, а момент восхода солнца над дюнами стоит раннего подъёма.</p><h2>Маршрут тура на рассвете</h2><ul><li><strong>04:30</strong> — Джип забирает вас из отеля в Муй Не / Хам Тиен.</li><li><strong>05:15</strong> — Белые дюны: подъём на вершину, фото рассвета с джипом и озером.</li><li><strong>06:30</strong> — Рыбацкая деревня: круглые лодки и утренний рынок морепродуктов.</li><li><strong>07:15</strong> — Красные дюны: катание по песку и фотографии.</li><li><strong>08:00</strong> — Ручей Фей: прогулка по красному ручью между скалами.</li><li><strong>09:00</strong> — Возвращение в отель.</li></ul><h2>Цены</h2><p>Индивидуальный тур — <strong>500 000₫ за джип</strong>, групповой — <strong>150 000₫ с человека</strong>. С поездкой по дюнам — <strong>950 000₫ за джип</strong>. Два выезда в день: <strong>04:30</strong> рассвет и <strong>13:30</strong> закат.</p><h2>Советы</h2><ul><li>Кроссовки или сандалии с ремешком — подъём на дюну крутой.</li><li>Лёгкая куртка: в 5 утра на дюнах ветрено и прохладно.</li><li>Мелкие деньги на доски для катания и напитки.</li><li>В высокий сезон бронируйте за день.</li></ul><p><a href=\"/#tours\">Забронируйте джип-тур на сайте</a> или напишите нам в WhatsApp/Zalo.</p>","zh":"<p>白沙丘（Bàu Trắng）是美奈看日出的最佳地点。细腻的白沙如迷你沙漠般延展，旁边的莲花湖清新宜人——太阳从沙丘上升起的瞬间，值得您凌晨四点起床。</p><h2>日出团行程</h2><ul><li><strong>04:30</strong> — 吉普车到美奈/咸进的酒店接您。</li><li><strong>05:15</strong> — 白沙丘：登顶看日出，与吉普车和莲花湖合影。</li><li><strong>06:30</strong> — 美奈渔村：簸箕船与清晨海鲜市场。</li><li><strong>07:15</strong> — 红沙丘：滑沙，在橙红色沙丘上拍照。</li><li><strong>08:00</strong> — 仙女溪：沿红色溪流漫步于石灰岩峭壁之间。</li><li><strong>09:00</strong> — 送回酒店。</li></ul><h2>价格</h2><p>包车团 <strong>500,000₫/车</strong>，拼团 <strong>150,000₫/人</strong>。含沙丘越野驾驶套餐 <strong>950,000₫/车</strong>。每天两班：<strong>04:30</strong> 日出团与 <strong>13:30</strong> 日落团。</p><h2>小贴士</h2><ul><li>穿运动鞋或有后跟带的凉鞋，沙丘坡度较陡。</li><li>带一件薄外套，清晨五点沙丘上风大较凉。</li><li>备些零钱用于滑沙板和饮料。</li><li>旺季请提前一天预订。</li></ul><p><a href=\"/#tours\">在网站预订吉普之旅</a>，或通过 WhatsApp/Zalo 联系我们定制行程。</p>","ko":"<p>화이트 샌드듄(바우짱)은 무이네 최고의 일출 명소입니다. 고운 백사장이 연꽃 호수 옆으로 미니 사막처럼 펼쳐지고, 모래 언덕 위로 해가 떠오르는 순간은 새벽 4시에 일어날 가치가 충분합니다.</p><h2>일출 투어 일정</h2><ul><li><strong>04:30</strong> — 무이네/함띠엔 호텔에서 지프 픽업.</li><li><strong>05:15</strong> — 화이트 샌드듄 정상에서 일출 감상과 사진 촬영.</li><li><strong>06:30</strong> — 무이네 어촌 마을: 바구니배와 새벽 해산물 시장.</li><li><strong>07:15</strong> — 레드 샌드듄: 샌드 슬라이딩과 사진.</li><li><strong>08:00</strong> — 요정의 샘: 석회암 절벽 사이 붉은 개울 산책.</li><li><strong>09:00</strong> — 호텔 드롭오프.</li></ul><h2>가격</h2><p>프라이빗 투어 <strong>지프당 500,000₫</strong>, 그룹 투어 <strong>1인 150,000₫</strong>. 샌드듄 라이딩 포함 시 <strong>지프당 950,000₫</strong>. 매일 <strong>04:30</strong> 일출, <strong>13:30</strong> 일몰 두 차례 출발합니다.</p><h2>팁</h2><ul><li>운동화나 스트랩 샌들을 신으세요. 언덕이 가파릅니다.</li><li>새벽 5시 언덕은 바람이 차니 얇은 재킷을 챙기세요.</li><li>슬라이딩 보드와 음료용 잔돈을 준비하세요.</li><li>성수기에는 하루 전 예약하세요.</li></ul><p><a href=\"/#tours\">웹사이트에서 지프 투어를 예약</a>하거나 WhatsApp/Zalo로 문의하세요.</p>","de":"<p>Die Weißen Dünen (Bau Trang) sind der beste Ort für den Sonnenaufgang in Mui Ne. Feiner weißer Sand erstreckt sich wie eine Mini-Wüste neben dem Lotusteich — der Moment, wenn die Sonne über den Dünen aufgeht, lohnt das frühe Aufstehen.</p><h2>Ablauf der Sonnenaufgangstour</h2><ul><li><strong>04:30</strong> — Abholung mit dem Jeep am Hotel in Mui Ne / Ham Tien.</li><li><strong>05:15</strong> — Weiße Dünen: Aufstieg zum Gipfel, Sonnenaufgangsfotos mit Jeep und Lotusteich.</li><li><strong>06:30</strong> — Fischerdorf Mui Ne: Korbboote und früher Fischmarkt.</li><li><strong>07:15</strong> — Rote Dünen: Sandrutschen und Fotos.</li><li><strong>08:00</strong> — Fairy Stream: Spaziergang durch den roten Bach zwischen Kalksteinfelsen.</li><li><strong>09:00</strong> — Rückfahrt zum Hotel.</li></ul><h2>Preise</h2><p>Private Tour <strong>500.000₫ pro Jeep</strong>, Gruppentour <strong>150.000₫ pro Person</strong>. Mit Dünenfahrt <strong>950.000₫ pro Jeep</strong>. Zwei Abfahrten täglich: <strong>04:30</strong> Sonnenaufgang und <strong>13:30</strong> Sonnenuntergang.</p><h2>Tipps</h2><ul><li>Sneaker oder Sandalen mit Riemen — der Aufstieg ist steil.</li><li>Leichte Jacke mitnehmen, um 5 Uhr ist es windig und kühl.</li><li>Kleingeld für Rutschbretter und Getränke.</li><li>In der Hochsaison einen Tag vorher buchen.</li></ul><p><a href=\"/#tours\">Buchen Sie Ihre Jeep-Tour auf unserer Website</a> oder schreiben Sie uns per WhatsApp/Zalo.</p>"}};
@@ -142,6 +275,7 @@
     </script>
     <script>
         var BLOG_UI = {"vi":{"blog":"Blog","home":"Trang Chủ","tours":"Jeep Tours","dest":"Điểm Đến","contact":"Liên Hệ","heading":"Blog Mr. Ben","sub":"Kinh nghiệm du lịch Mũi Né, tour Jeep và xe đưa đón — chia sẻ từ đội ngũ địa phương.","readMore":"Đọc tiếp","related":"Bài viết liên quan","back":"← Tất cả bài viết","ctaTitle":"Sẵn sàng khám phá Mũi Né?","ctaText":"Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.","ctaBtn":"Đặt Tour Ngay"},"en":{"blog":"Blog","home":"Home","tours":"Jeep Tours","dest":"Destinations","contact":"Contact","heading":"Mr. Ben Blog","sub":"Mui Ne travel tips, Jeep tours and transfers — from our local team.","readMore":"Read more","related":"Related articles","back":"← All articles","ctaTitle":"Ready to explore Mui Ne?","ctaText":"Book a sunrise Jeep tour or airport transfer — fast confirmation via WhatsApp/Zalo.","ctaBtn":"Book a Tour"},"ru":{"blog":"Блог","home":"Главная","tours":"Джип-туры","dest":"Направления","contact":"Контакты","heading":"Блог Mr. Ben","sub":"Советы по Муй Не, джип-туры и трансферы от местной команды.","readMore":"Читать далее","related":"Похожие статьи","back":"← Все статьи","ctaTitle":"Готовы исследовать Муй Не?","ctaText":"Забронируйте джип-тур на рассвете или трансфер — быстрое подтверждение в WhatsApp/Zalo.","ctaBtn":"Забронировать тур"},"zh":{"blog":"博客","home":"首页","tours":"吉普之旅","dest":"目的地","contact":"联系我们","heading":"Mr. Ben 博客","sub":"美奈旅行贴士、吉普之旅与接送服务——来自本地团队的分享。","readMore":"阅读更多","related":"相关文章","back":"← 全部文章","ctaTitle":"准备好探索美奈了吗？","ctaText":"预订日出吉普之旅或机场接送——通过 WhatsApp/Zalo 快速确认。","ctaBtn":"立即预订"},"ko":{"blog":"블로그","home":"홈","tours":"지프 투어","dest":"여행지","contact":"연락처","heading":"Mr. Ben 블로그","sub":"무이네 여행 팁, 지프 투어와 픽업 서비스 — 현지 팀의 이야기.","readMore":"더 읽기","related":"관련 글","back":"← 모든 글","ctaTitle":"무이네를 탐험할 준비 되셨나요?","ctaText":"일출 지프 투어나 공항 픽업을 예약하세요 — WhatsApp/Zalo로 빠른 확인.","ctaBtn":"투어 예약하기"},"de":{"blog":"Blog","home":"Start","tours":"Jeep-Touren","dest":"Ziele","contact":"Kontakt","heading":"Mr. Ben Blog","sub":"Reisetipps für Mui Ne, Jeep-Touren und Transfers — von unserem lokalen Team.","readMore":"Weiterlesen","related":"Ähnliche Artikel","back":"← Alle Artikel","ctaTitle":"Bereit, Mui Ne zu entdecken?","ctaText":"Buchen Sie eine Jeep-Tour zum Sonnenaufgang oder einen Flughafentransfer — schnelle Bestätigung per WhatsApp/Zalo.","ctaBtn":"Tour buchen"}};
+        var NAV_UI = {"vi":{"nav.home":"Trang Chủ","nav.about":"Giới Thiệu","nav.destinations":"Điểm Đến","nav.tours":"Jeep Tours","nav.gallery":"Thư Viện","nav.contact":"Liên Hệ","nav.blog":"Blog","nav.bookNow":"Đặt Ngay","footer.desc":"Đối tác hàng đầu cho các chuyến phưu lưu cao cấp qua những cảnh quan tuyệt đẹp của Mũi Né và Phan Thiết, Việt Nam.","footer.quickLinks":"Liên Kết Nhanh","footer.contactInfo":"Thông Tin Liên Hệ","footer.hours":"Mở cửa 24/7 (Cả ngày & Đêm)","footer.findUs":"Tìm Chúng Tôi","footer.copy":"© 2026 Mr. Ben Jeep Tours. Thiết kế và phát triển bởi","nav.transfer":"Xe Đưa Đón"},"en":{"nav.home":"Home","nav.about":"About","nav.destinations":"Destinations","nav.tours":"Jeep Tours","nav.gallery":"Gallery","nav.contact":"Contact","nav.blog":"Blog","nav.bookNow":"Book Now","footer.desc":"Your premier partner for luxury off-road adventures across the stunning landscapes of Mũi Né and Phan Thiết, Vietnam.","footer.quickLinks":"Quick Links","footer.contactInfo":"Contact Info","footer.hours":"Open 24/7 (All Day & Night)","footer.findUs":"Find Us","footer.copy":"© 2026 Mr. Ben Jeep Tours. Designed and developed by","nav.transfer":"Transfer"},"ru":{"nav.home":"Главная","nav.about":"О Нас","nav.destinations":"Направления","nav.tours":"Джип-туры","nav.gallery":"Галерея","nav.contact":"Контакты","nav.blog":"Блог","nav.bookNow":"Забронировать","footer.desc":"Ваш главный партнёр для премиумных внедорожных приключений по живописным пейзажам Муй Не и Фан Тхиет.","footer.quickLinks":"Быстрые Ссылки","footer.contactInfo":"Контактная Информация","footer.hours":"Круглосуточно 24/7 (День и ночь)","footer.findUs":"Найти Нас","footer.copy":"© 2026 Mr. Ben Jeep Tours. Дизайн и разработка:","nav.transfer":"Трансфер"},"zh":{"nav.home":"首页","nav.about":"关于我们","nav.destinations":"目的地","nav.tours":"吉普游","nav.gallery":"照片集","nav.contact":"联系我们","nav.blog":"博客","nav.bookNow":"立即预订","footer.desc":"您高端越野决驾的首选伴侣，带您领略美奈和藩切绺丽的自然风光。","footer.quickLinks":"快速链接","footer.contactInfo":"联系信息","footer.hours":"24/7全天候开放（白昼与黑夜）","footer.findUs":"找到我们","footer.copy":"© 2026 Mr. Ben Jeep Tours. 设计与开发：","nav.transfer":"专车接送"},"ko":{"nav.home":"홈","nav.about":"소개","nav.destinations":"여행지","nav.tours":"지프 투어","nav.gallery":"갤러리","nav.contact":"연락처","nav.blog":"블로그","nav.bookNow":"지금 예약","footer.desc":"무이네와 판티엣의 화려한 자연 환경을 다루는 프리미엄 투어의 비즈니스 파트너.","footer.quickLinks":"빠른 링크","footer.contactInfo":"연락체","footer.hours":"24/7 연중무휴 (주야간 운영)","footer.findUs":"위치 찾기","footer.copy":"© 2026 Mr. Ben Jeep Tours. 디자인 및 개발:","nav.transfer":"공항 픽업"},"de":{"nav.home":"Start","nav.about":"Über Uns","nav.destinations":"Reiseziele","nav.tours":"Jeep-Touren","nav.gallery":"Galerie","nav.contact":"Kontakt","nav.blog":"Blog","nav.bookNow":"Jetzt Buchen","footer.desc":"Ihr Premium-Partner für Geländeabenteuer durch die atemberaubenden Landschaften von Mũi Né und Phan Thiết.","footer.quickLinks":"Schnelllinks","footer.contactInfo":"Kontaktinformationen","footer.hours":"Rund um die Uhr geöffnet 24/7 (Tag & Nacht)","footer.findUs":"Finden Sie Uns","footer.copy":"© 2026 Mr. Ben Jeep Tours. Entworfen und entwickelt von","nav.transfer":"Transfer"}};
         function blogLang() {
             var l = localStorage.getItem('mrben-lang') || 'vi';
             return BLOG_UI[l] ? l : 'vi';
@@ -154,8 +288,19 @@
                 var k = el.getAttribute('data-ui');
                 if (u[k]) el.textContent = u[k];
             });
-            var sel = document.getElementById('blogLang');
-            if (sel) sel.value = lang;
+            var nav = NAV_UI[lang] || {};
+            document.querySelectorAll('[data-nav]').forEach(function (el) {
+                var k = el.getAttribute('data-nav');
+                if (nav[k]) el.textContent = nav[k];
+            });
+            document.querySelectorAll('.lang-option').forEach(function (o) {
+                var on = o.getAttribute('data-lang') === lang;
+                o.classList.toggle('active', on);
+                if (on) {
+                    document.getElementById('langFlagActive').src = o.getAttribute('data-flag');
+                    document.getElementById('langCodeActive').textContent = o.getAttribute('data-label');
+                }
+            });
             
             document.getElementById('articleTitle').textContent = ARTICLE.title[lang];
             document.getElementById('articleBody').innerHTML = ARTICLE.body[lang];
@@ -170,7 +315,28 @@
                     '<span class="blog-readmore">' + u.readMore + ' →</span></div></a>';
             }).join('');
         }
-        document.getElementById('blogLang').addEventListener('change', function () { applyBlogLang(this.value); });
+        var langBtn = document.getElementById('langBtn');
+        var langDropdown = document.getElementById('langDropdown');
+        langBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = langDropdown.classList.toggle('open');
+            langBtn.classList.toggle('open', open);
+            document.getElementById('langArrow').classList.toggle('rotated', open);
+        });
+        document.addEventListener('click', function () {
+            langDropdown.classList.remove('open');
+            langBtn.classList.remove('open');
+            document.getElementById('langArrow').classList.remove('rotated');
+        });
+        document.querySelectorAll('.lang-option').forEach(function (o) {
+            o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
+        });
+        var hamburger = document.getElementById('hamburger');
+        var navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', function () {
+            navLinks.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
         applyBlogLang(blogLang());
     </script>
 </body>

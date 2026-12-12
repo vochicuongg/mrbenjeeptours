@@ -13,6 +13,15 @@ const SITE = 'https://www.mrbenjeeptours.com';
 const sandbox = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js/blog-data.js'), 'utf8'), sandbox);
 const ARTICLES = sandbox.window.BLOG_ARTICLES;
+vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js/modules/translations.js'), 'utf8'), sandbox);
+const TRANS = sandbox.window.__MRB_TRANS;
+const NAV_UI = {};
+for (const lang of Object.keys(TRANS)) {
+  NAV_UI[lang] = {};
+  for (const [k, v] of Object.entries(TRANS[lang])) {
+    if (k.startsWith('nav.') || k.startsWith('footer.')) NAV_UI[lang][k] = v;
+  }
+}
 const UI = sandbox.window.BLOG_UI;
 const LANGS = ['vi', 'en', 'ru', 'zh', 'ko', 'de'];
 
@@ -79,41 +88,35 @@ function loaderBody(prefix) {
     </script>`;
 }
 
-function topbar(prefix) {
-  const u = UI.vi;
-  return `    <header class="blog-topbar">
-        <div class="blog-topbar-inner">
-            <a class="blog-logo" href="/">
-                <img src="${prefix}assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" width="44" height="44">
-                <span>Mr. Ben Jeep Tours</span>
-            </a>
-            <nav class="blog-nav">
-                <a href="/" data-ui="home">${u.home}</a>
-                <a href="/#tours" data-ui="tours">${u.tours}</a>
-                <a href="/#destinations" data-ui="dest">${u.dest}</a>
-                <a href="/blog" class="active" data-ui="blog">${u.blog}</a>
-                <a href="/#contact" data-ui="contact">${u.contact}</a>
-            </nav>
-            <select class="blog-lang" id="blogLang" aria-label="Language">
-                <option value="vi">🇻🇳 VI</option>
-                <option value="en">🇺🇸 EN</option>
-                <option value="ru">🇷🇺 RU</option>
-                <option value="zh">🇨🇳 ZH</option>
-                <option value="ko">🇰🇷 KO</option>
-                <option value="de">🇩🇪 DE</option>
-            </select>
-        </div>
-    </header>`;
+/* Header/footer dong bo tu index.html: trich xuat truc tiep,
+   doi link neo thanh /#... va data-i18n thanh data-nav */
+function extractBlock(tag) {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const m = html.match(new RegExp('    <' + tag + '[\\s\\S]*?</' + tag + '>'));
+  if (!m) throw new Error(tag + ' not found in index.html');
+  return m[0];
 }
-
-const footer = `    <footer class="blog-footer">
-        <div>Mr. Ben Jeep Tours Mũi Né — <a href="tel:+84913140196">+84 913 140 196</a> · <a href="https://wa.me/84913140196" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://zalo.me/84913140196" target="_blank" rel="noopener">Zalo</a></div>
-        <div><a href="/">mrbenjeeptours.com</a></div>
-    </footer>`;
+function syncBlock(html, prefix) {
+  return html
+    .replace(/href="#home"/g, 'href="/"')
+    .replace(/href="#/g, 'href="/#')
+    .replace(/src="assets\//g, `src="${prefix}assets/`)
+    .replace(/data-flag="assets\//g, `data-flag="${prefix}assets/`)
+    .replace(/data-i18n=/g, 'data-nav=');
+}
+function topbar(prefix) {
+  return syncBlock(extractBlock('header'), prefix)
+    .replace('class="navbar"', 'class="navbar scrolled"')
+    .replace('<a href="/blog" class="nav-link"', '<a href="/blog" class="nav-link active"');
+}
+function footer(prefix) {
+  return syncBlock(extractBlock('footer'), prefix);
+}
 
 function langScript(extra) {
   return `    <script>
         var BLOG_UI = ${JSON.stringify(UI)};
+        var NAV_UI = ${JSON.stringify(NAV_UI)};
         function blogLang() {
             var l = localStorage.getItem('mrben-lang') || 'vi';
             return BLOG_UI[l] ? l : 'vi';
@@ -126,11 +129,43 @@ function langScript(extra) {
                 var k = el.getAttribute('data-ui');
                 if (u[k]) el.textContent = u[k];
             });
-            var sel = document.getElementById('blogLang');
-            if (sel) sel.value = lang;
+            var nav = NAV_UI[lang] || {};
+            document.querySelectorAll('[data-nav]').forEach(function (el) {
+                var k = el.getAttribute('data-nav');
+                if (nav[k]) el.textContent = nav[k];
+            });
+            document.querySelectorAll('.lang-option').forEach(function (o) {
+                var on = o.getAttribute('data-lang') === lang;
+                o.classList.toggle('active', on);
+                if (on) {
+                    document.getElementById('langFlagActive').src = o.getAttribute('data-flag');
+                    document.getElementById('langCodeActive').textContent = o.getAttribute('data-label');
+                }
+            });
             ${extra || ''}
         }
-        document.getElementById('blogLang').addEventListener('change', function () { applyBlogLang(this.value); });
+        var langBtn = document.getElementById('langBtn');
+        var langDropdown = document.getElementById('langDropdown');
+        langBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = langDropdown.classList.toggle('open');
+            langBtn.classList.toggle('open', open);
+            document.getElementById('langArrow').classList.toggle('rotated', open);
+        });
+        document.addEventListener('click', function () {
+            langDropdown.classList.remove('open');
+            langBtn.classList.remove('open');
+            document.getElementById('langArrow').classList.remove('rotated');
+        });
+        document.querySelectorAll('.lang-option').forEach(function (o) {
+            o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
+        });
+        var hamburger = document.getElementById('hamburger');
+        var navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', function () {
+            navLinks.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
         applyBlogLang(blogLang());
     </script>`;
 }
@@ -176,10 +211,11 @@ ${loaderHead('')}
     <meta property="og:description" content="${esc(u.sub)}" />
     <meta property="og:url" content="${SITE}/blog" />
     <meta property="og:image" content="${SITE}/assets/images/destinations/white-sand-dune.webp" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="css/style.min.css" />
     <script type="application/ld+json">${JSON.stringify(itemList)}</script>
 </head>
-<body>
+<body class="blog-page">
 ${loaderBody('')}
 ${topbar('')}
     <section class="blog-hero">
@@ -191,7 +227,7 @@ ${topbar('')}
 ${cards}
         </div>
     </main>
-${footer}
+${footer('')}
     <script src="js/blog-data.js"></script>
 ${langScript(`
             var grid = document.getElementById('blogGrid');
@@ -250,11 +286,12 @@ ${loaderHead('../')}
     <meta property="og:description" content="${esc(a.excerpt.vi)}" />
     <meta property="og:url" content="${SITE}/blog/${a.slug}" />
     <meta property="og:image" content="${SITE}/${a.cover}" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="../css/style.min.css" />
     <script type="application/ld+json">${JSON.stringify(schema)}</script>
     <script type="application/ld+json">${JSON.stringify(breadcrumb)}</script>
 </head>
-<body>
+<body class="blog-page">
 ${loaderBody('../')}
 ${topbar('../')}
     <main class="blog-main">
@@ -277,7 +314,7 @@ ${relCards}
             </div>
         </section>
     </main>
-${footer}
+${footer('../')}
     <script>
         var ARTICLE = ${JSON.stringify({ title: a.title, body: a.body })};
         var RELATED = ${JSON.stringify(related.map(r => ({ slug: r.slug, date: r.date, cover: r.cover, tag: r.tag, title: r.title, excerpt: r.excerpt })))};
