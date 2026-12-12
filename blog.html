@@ -73,7 +73,7 @@
         })();
     </script>
     <header class="site-header">
-        <nav class="navbar scrolled" id="navbar" aria-label="Main Navigation">
+        <nav class="navbar" id="navbar" aria-label="Main Navigation">
             <div class="nav-container">
                 <a href="/" class="nav-logo">
                     <img src="assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-logo-img"
@@ -323,6 +323,18 @@
         document.querySelectorAll('.lang-option').forEach(function (o) {
             o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
         });
+        var navbar = document.getElementById('navbar');
+        var navTicking = false;
+        function onNavScroll() {
+            if (navTicking) return;
+            navTicking = true;
+            window.requestAnimationFrame(function () {
+                navbar.classList.toggle('scrolled', window.scrollY > 60);
+                navTicking = false;
+            });
+        }
+        window.addEventListener('scroll', onNavScroll, { passive: true });
+        onNavScroll();
         var hamburger = document.getElementById('hamburger');
         var navLinks = document.getElementById('navLinks');
         hamburger.addEventListener('click', function () {

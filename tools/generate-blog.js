@@ -106,7 +106,6 @@ function syncBlock(html, prefix) {
 }
 function topbar(prefix) {
   return syncBlock(extractBlock('header'), prefix)
-    .replace('class="navbar"', 'class="navbar scrolled"')
     .replace('<a href="/blog" class="nav-link"', '<a href="/blog" class="nav-link active"');
 }
 function footer(prefix) {
@@ -160,6 +159,18 @@ function langScript(extra) {
         document.querySelectorAll('.lang-option').forEach(function (o) {
             o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
         });
+        var navbar = document.getElementById('navbar');
+        var navTicking = false;
+        function onNavScroll() {
+            if (navTicking) return;
+            navTicking = true;
+            window.requestAnimationFrame(function () {
+                navbar.classList.toggle('scrolled', window.scrollY > 60);
+                navTicking = false;
+            });
+        }
+        window.addEventListener('scroll', onNavScroll, { passive: true });
+        onNavScroll();
         var hamburger = document.getElementById('hamburger');
         var navLinks = document.getElementById('navLinks');
         hamburger.addEventListener('click', function () {
@@ -286,6 +297,18 @@ ${loaderHead('../')}
     <meta property="og:description" content="${esc(a.excerpt.vi)}" />
     <meta property="og:url" content="${SITE}/blog/${a.slug}" />
     <meta property="og:image" content="${SITE}/${a.cover}" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="article:published_time" content="${a.date}" />
+    <meta property="article:section" content="${esc(a.tag)}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${esc(a.title.vi)}" />
+    <meta name="twitter:description" content="${esc(a.excerpt.vi)}" />
+    <meta name="twitter:image" content="${SITE}/${a.cover}" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="../css/style.min.css" />
     <script type="application/ld+json">${JSON.stringify(schema)}</script>
@@ -294,11 +317,15 @@ ${loaderHead('../')}
 <body class="blog-page">
 ${loaderBody('../')}
 ${topbar('../')}
-    <main class="blog-main">
-        <article class="article-wrap">
+    <section class="article-hero">
+        <div class="article-wrap">
             <a class="article-back" href="/blog" data-ui="back">${u.back}</a>
             <div class="blog-meta"><span class="blog-tag">${esc(a.tag)}</span><time datetime="${a.date}">${fmtDate(a.date)}</time></div>
             <h1 id="articleTitle">${esc(a.title.vi)}</h1>
+        </div>
+    </section>
+    <main class="blog-main article-main">
+        <article class="article-wrap">
             <img class="article-cover" src="../${a.cover}" alt="${esc(a.title.vi)}" fetchpriority="high">
             <div class="article-body" id="articleBody">${a.body.vi}</div>
             <div class="article-cta">
