@@ -2170,6 +2170,7 @@
         var y = window.scrollY;
         navbar.classList.toggle('scrolled', y > 60);
         backToTop.classList.toggle('visible', y > 400);
+        updateActiveLink(y);
         isScrolling = false;
       });
       isScrolling = true;
@@ -2185,33 +2186,40 @@
      scroll frame is wasted work; refreshed on resize (layout can
      shift section offsets) — same idea as the cached header above. */
   let spySections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  let spyOffsets = [];
+  let spyDocHeight = 0;
+  function refreshSpyOffsets() {
+    spySections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+    spyOffsets = spySections.map(function (s) { return s.offsetTop; });
+    spyDocHeight = document.documentElement.scrollHeight;
+  }
+  refreshSpyOffsets();
+  window.addEventListener('load', refreshSpyOffsets);
+  setTimeout(refreshSpyOffsets, 1500);
   const spyPanelTransfer = document.getElementById('svcPanelTransfer');
   const spyTabTransfer = document.querySelector('.svc-tab[data-svc="transfer"]');
   let spyRefreshTimer = null;
   window.addEventListener('resize', function () {
     if (spyRefreshTimer) clearTimeout(spyRefreshTimer);
-    spyRefreshTimer = setTimeout(function () {
-      spySections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
-    }, 200);
+    spyRefreshTimer = setTimeout(refreshSpyOffsets, 200);
   }, { passive: true });
 
-  function updateActiveLink() {
+  let lastActiveId = null;
+  function updateActiveLink(scrollY) {
     if (navLockTimeout) return;
 
-    const sections = spySections;
-    const navLinks = allNavLinks;
-
+    const y = typeof scrollY === 'number' ? scrollY : window.scrollY;
     let currentSectionId = '';
-    const scrollPosition = window.scrollY + 120;
+    const scrollPosition = y + 120;
 
-    sections.forEach(section => {
-      if (scrollPosition >= section.offsetTop) {
-        currentSectionId = section.getAttribute('id');
+    for (let i = 0; i < spySections.length; i++) {
+      if (scrollPosition >= spyOffsets[i]) {
+        currentSectionId = spySections[i].getAttribute('id');
       }
-    });
+    }
 
     /* Check if scrolled near the bottom of the page */
-    if ((window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 60)) {
+    if ((window.innerHeight + y) >= (spyDocHeight - 60)) {
       currentSectionId = 'contact';
     }
 
@@ -2226,18 +2234,18 @@
       }
     }
 
-    navLinks.forEach(link => {
-      link.classList.remove('active');
-      link.removeAttribute('aria-current');
-
-      if (link.getAttribute('href') === `#${currentSectionId}`) {
-        link.classList.add('active');
-        link.setAttribute('aria-current', 'page');
-      }
+    if (currentSectionId === lastActiveId) return;
+    lastActiveId = currentSectionId;
+    allNavLinks.forEach(link => {
+      const on = link.getAttribute('href') === `#${currentSectionId}`;
+      link.classList.toggle('active', on);
+      if (on) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
     });
   }
 
   function setActiveNavLink(targetId) {
+    lastActiveId = targetId;
     const navLinks = allNavLinks;
     navLinks.forEach(link => {
       link.classList.remove('active');
@@ -2259,8 +2267,6 @@
   window.__mrbUpdateActiveLink = updateActiveLink;
   window.__mrbSetActiveNavLink = setActiveNavLink;
 
-  // Track active section on scroll
-  window.addEventListener('scroll', updateActiveLink, { passive: true });
 
   // Enhanced Smooth Scroll for Anchor Links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -8286,12 +8292,15 @@
   }
 
   /* ─── Toggle handler ────────────────────────────────────── */
+  var userPaused = false;
   toggleBtn.addEventListener('click', function () {
     if (isPlaying) {
       video.pause();
       isPlaying = false;
+      userPaused = true;
       showPlay();
     } else {
+      userPaused = false;
       video.muted = true;
       video.play().then(function () {
         isPlaying = true;
@@ -8345,10 +8354,26 @@
 
   /* Resume video when tab regains focus */
   document.addEventListener('visibilitychange', function () {
-    if (!document.hidden && isPlaying && video.paused) {
+    if (!document.hidden && isPlaying && !userPaused && video.paused) {
       playVideo();
     }
   });
+
+  /* Pause decoding while hero is offscreen: a playing video keeps
+     the compositor busy on every scroll frame (120Hz jank) */
+  if ('IntersectionObserver' in window) {
+    var heroVisible = true;
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        heroVisible = entry.isIntersecting;
+        if (!heroVisible) {
+          if (!video.paused) video.pause();
+        } else if (isPlaying && !userPaused && video.paused && !document.hidden) {
+          playVideo();
+        }
+      });
+    }, { threshold: 0.05 }).observe(video);
+  }
 
   /* ─── Count-Up Animation for Trust Badges ──────────────── */
   (function initCountUp() {
@@ -8577,13 +8602,26 @@
       }, { passive: true });
     }
 
-    /* ── Responsive ──────────────────────────────────────────── */
+    /* ── Responsive + visibility: rAF chi chay khi gallery
+       dang hien tren man hinh, tranh ton pin/CPU khi cuon noi khac ── */
+    var galleryVisible = false;
     function check() {
       if (window.innerWidth <= MOBILE_BP) {
-        start();
+        if (galleryVisible) start();
+        else stop();
       } else {
         stop(); teardown(); paused = false;
       }
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          galleryVisible = entry.isIntersecting;
+          check();
+        });
+      }, { rootMargin: '120px 0px' }).observe(gallery);
+    } else {
+      galleryVisible = true;
     }
 
     var resizeTimer2 = null;

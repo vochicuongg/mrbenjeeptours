@@ -59,12 +59,15 @@
   }
 
   /* ─── Toggle handler ────────────────────────────────────── */
+  var userPaused = false;
   toggleBtn.addEventListener('click', function () {
     if (isPlaying) {
       video.pause();
       isPlaying = false;
+      userPaused = true;
       showPlay();
     } else {
+      userPaused = false;
       video.muted = true;
       video.play().then(function () {
         isPlaying = true;
@@ -118,10 +121,26 @@
 
   /* Resume video when tab regains focus */
   document.addEventListener('visibilitychange', function () {
-    if (!document.hidden && isPlaying && video.paused) {
+    if (!document.hidden && isPlaying && !userPaused && video.paused) {
       playVideo();
     }
   });
+
+  /* Pause decoding while hero is offscreen: a playing video keeps
+     the compositor busy on every scroll frame (120Hz jank) */
+  if ('IntersectionObserver' in window) {
+    var heroVisible = true;
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        heroVisible = entry.isIntersecting;
+        if (!heroVisible) {
+          if (!video.paused) video.pause();
+        } else if (isPlaying && !userPaused && video.paused && !document.hidden) {
+          playVideo();
+        }
+      });
+    }, { threshold: 0.05 }).observe(video);
+  }
 
   /* ─── Count-Up Animation for Trust Badges ──────────────── */
   (function initCountUp() {
@@ -350,13 +369,26 @@
       }, { passive: true });
     }
 
-    /* ── Responsive ──────────────────────────────────────────── */
+    /* ── Responsive + visibility: rAF chi chay khi gallery
+       dang hien tren man hinh, tranh ton pin/CPU khi cuon noi khac ── */
+    var galleryVisible = false;
     function check() {
       if (window.innerWidth <= MOBILE_BP) {
-        start();
+        if (galleryVisible) start();
+        else stop();
       } else {
         stop(); teardown(); paused = false;
       }
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          galleryVisible = entry.isIntersecting;
+          check();
+        });
+      }, { rootMargin: '120px 0px' }).observe(gallery);
+    } else {
+      galleryVisible = true;
     }
 
     var resizeTimer2 = null;
