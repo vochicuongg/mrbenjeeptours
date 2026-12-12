@@ -2272,18 +2272,19 @@
   }
 
   /* ─── Scroll Reveal ──────────────────────────────────────────
-     Ported from the motorbike site's scroll-jank fix: on phones the
-     staggered fade/slide of a whole section at once stalls scrolling,
-     so reveal is disabled below 768px (and for reduced-motion) —
-     content simply appears, as it already does on that site. */
-  const revealDisabled = window.matchMedia('(max-width: 768px)').matches ||
+     Desktop: fade/slide 28px, 0.55s, staggered. Mobile (<=768px):
+     lighter version like the motorbike site — 18px, 0.45s, no
+     stagger, lower threshold — so elements still animate in
+     without stalling scroll. Reduced-motion: no reveal at all. */
+  const revealReducedMotion =
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealMobile = window.matchMedia('(max-width: 768px)').matches;
 
   const revealTargets = document.querySelectorAll(
     '.feature-card, .gallery-item, .contact-card'
   );
 
-  if (!revealDisabled && 'IntersectionObserver' in window) {
+  if (!revealReducedMotion && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -2291,14 +2292,21 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    }, revealMobile
+      ? { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
+      : { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
     revealTargets.forEach(function (el, i) {
       el.style.opacity = '0';
-      el.style.transform = 'translateY(28px)';
-      el.style.transition =
-        'opacity 0.55s ease ' + (i % 4) * 0.08 + 's, ' +
-        'transform 0.55s ease ' + (i % 4) * 0.08 + 's';
+      if (revealMobile) {
+        el.style.transform = 'translateY(18px)';
+        el.style.transition = 'opacity 0.45s ease, transform 0.45s ease';
+      } else {
+        el.style.transform = 'translateY(28px)';
+        el.style.transition =
+          'opacity 0.55s ease ' + (i % 4) * 0.08 + 's, ' +
+          'transform 0.55s ease ' + (i % 4) * 0.08 + 's';
+      }
       observer.observe(el);
     });
 
