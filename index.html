@@ -4,6 +4,29 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Site Loader: inline ngay dau head de hien som nhat khi vao web -->
+    <style>
+        html { background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); }
+        html::before, html::after { content: ''; position: fixed; left: 50%; z-index: 99999; pointer-events: none; }
+        html::after { top: calc(50% - 14.5px); width: 148px; height: 148px; margin: -74px 0 0 -74px; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        html::before { top: calc(50% + 87px); width: 176px; height: 3px; margin: -1.5px 0 0 -88px; border-radius: 99px; background: linear-gradient(90deg, rgba(201,164,92,.16) 0%, rgba(201,164,92,.16) 100%); overflow: hidden; }
+        html.site-loader-done { background: #171009; }
+        html.site-loader-done::before, html.site-loader-done::after { display: none; }
+        html.site-loading { overflow: hidden; }
+        #site-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; animation: siteLoaderFailsafe .6s ease 6s forwards; }
+        #site-loader.site-loader-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+        .site-loader-badge { position: relative; width: 148px; height: 148px; display: flex; align-items: center; justify-content: center; animation: siteLoaderIn .7s ease both; }
+        .site-loader-badge img { width: 128px; height: 128px; border-radius: 50%; box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(201,164,92,.35), 0 0 42px rgba(201,164,92,.22); }
+        .site-loader-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        .site-loader-bar { width: 176px; height: 3px; border-radius: 99px; background: rgba(201,164,92,.16); overflow: hidden; }
+        .site-loader-bar i { display: block; height: 100%; width: 42%; border-radius: 99px; background: linear-gradient(90deg, #b98a3e, #e5c57a, #b98a3e); animation: siteLoaderSweep 1.25s ease-in-out infinite; }
+        @keyframes siteLoaderSpin { to { transform: rotate(360deg); } }
+        @keyframes siteLoaderSweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+        @keyframes siteLoaderIn { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
+        @keyframes siteLoaderFailsafe { to { opacity: 0; visibility: hidden; } }
+        @media (prefers-reduced-motion: reduce) { .site-loader-ring, .site-loader-bar i, .site-loader-badge, html::after { animation: none; } }
+    </style>
+    <link rel="preload" as="image" href="assets/images/logo/logo-mr.ben.webp" fetchpriority="high" />
     <meta name="description"
         content="Dịch vụ Tour Xe Jeep Mũi Né ngắm bình minh &amp; hoàng hôn đồi cát trắng. Xe đưa đón sân bay Tân Sơn Nhất, Cam Ranh 7-16 chỗ uy tín, giá tốt. Đặt xe 24/7!" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -533,22 +556,6 @@
 
     <!-- Main Stylesheet (Critical) -->
     <link rel="stylesheet" href="css/style.min.css?v=be797e78" />
-    <!-- Site Loader (inline for first paint) -->
-    <style>
-        html.site-loading { overflow: hidden; }
-        #site-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; animation: siteLoaderFailsafe .6s ease 6s forwards; }
-        #site-loader.site-loader-hide { opacity: 0; visibility: hidden; pointer-events: none; }
-        .site-loader-badge { position: relative; width: 148px; height: 148px; display: flex; align-items: center; justify-content: center; animation: siteLoaderIn .7s ease both; }
-        .site-loader-badge img { width: 128px; height: 128px; border-radius: 50%; box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(201,164,92,.35), 0 0 42px rgba(201,164,92,.22); }
-        .site-loader-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
-        .site-loader-bar { width: 176px; height: 3px; border-radius: 99px; background: rgba(201,164,92,.16); overflow: hidden; }
-        .site-loader-bar i { display: block; height: 100%; width: 42%; border-radius: 99px; background: linear-gradient(90deg, #b98a3e, #e5c57a, #b98a3e); animation: siteLoaderSweep 1.25s ease-in-out infinite; }
-        @keyframes siteLoaderSpin { to { transform: rotate(360deg); } }
-        @keyframes siteLoaderSweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
-        @keyframes siteLoaderIn { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
-        @keyframes siteLoaderFailsafe { to { opacity: 0; visibility: hidden; } }
-        @media (prefers-reduced-motion: reduce) { .site-loader-ring, .site-loader-bar i, .site-loader-badge { animation: none; } }
-    </style>
 </head>
 
 <body>
@@ -560,7 +567,7 @@
         </div>
         <div class="site-loader-bar" aria-hidden="true"><i></i></div>
     </div>
-    <noscript><style>#site-loader { display: none !important; }</style></noscript>
+    <noscript><style>#site-loader { display: none !important; } html::before, html::after { display: none !important; } html { background: #171009; }</style></noscript>
     <script>
         (function () {
             var l = document.getElementById('site-loader');
@@ -575,6 +582,7 @@
                 setTimeout(function () {
                     l.classList.add('site-loader-hide');
                     d.classList.remove('site-loading');
+                    d.classList.add('site-loader-done');
                     setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
                 }, wait);
             }
