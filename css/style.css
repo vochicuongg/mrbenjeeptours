@@ -763,12 +763,6 @@ button,
     box-shadow: 0 10px 30px rgba(212, 175, 55, 0.25);
 }
 
-/* Trust badges strip now sits under the feature grid */
-.about .trust-badges {
-    max-width: 900px;
-    margin: 24px auto 0;
-}
-
 /* ============================================================
    DESTINATIONS  — Stacked-card swiper
    ============================================================ */
