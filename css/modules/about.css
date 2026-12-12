@@ -25,7 +25,7 @@
     grid-template-columns: repeat(2, 1fr);
     /* Mọi hàng cao bằng nhau — thẻ không còn nhấp nhô theo độ dài chữ */
     grid-auto-rows: 1fr;
-    gap: 28px;
+    gap: 20px;
     max-width: 900px;
     margin-inline: auto;
 }
@@ -41,7 +41,7 @@
     background: var(--color-bg-card-light);
     border: 1px solid var(--color-border-light);
     border-radius: 16px;
-    padding: 40px 32px;
+    padding: 28px 24px;
     text-align: center;
     box-shadow: 0 6px 24px rgba(139, 60, 0, 0.07), 0 1px 4px rgba(139, 60, 0, 0.05);
     transition: transform var(--dur) var(--ease),
@@ -56,10 +56,10 @@
 }
 
 .feature-icon {
-    width: 72px;
-    height: 72px;
+    width: 58px;
+    height: 58px;
     margin-inline: auto;
-    margin-bottom: 22px;
+    margin-bottom: 16px;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -107,4 +107,10 @@
 .feature-card--247:hover {
     border-color: var(--color-gold);
     box-shadow: 0 10px 30px rgba(212, 175, 55, 0.25);
+}
+
+/* Trust badges strip now sits under the feature grid */
+.about .trust-badges {
+    max-width: 900px;
+    margin: 24px auto 0;
 }

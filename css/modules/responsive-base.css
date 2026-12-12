@@ -367,7 +367,7 @@
 
     .trust-badges {
         grid-template-columns: repeat(2, 1fr);
-        padding: 24px 8px;
+        padding: 16px 8px;
         border-radius: 14px;
         gap: 0;
     }
@@ -400,7 +400,7 @@
     }
 
     .trust-badge {
-        padding: 16px 8px;
+        padding: 10px 8px;
     }
 
     .trust-badge strong {
@@ -443,6 +443,7 @@
     .feature-card h3 {
         font-size: 0.95rem;
         margin-bottom: 8px;
+        min-height: 2.5em;
     }
 
     .feature-card p {
