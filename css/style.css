@@ -2159,6 +2159,18 @@ button,
 
 .article-body li { margin-bottom: 9px; }
 
+.article-body figure { margin: 26px 0; }
+.article-body figure img {
+    width: 100%;
+    border-radius: 14px;
+    display: block;
+}
+.article-body figcaption {
+    font-size: 0.85rem;
+    color: #8a7a5c;
+    text-align: center;
+    margin-top: 8px;
+}
 .article-body a {
     color: #b98a3e;
     font-weight: 600;

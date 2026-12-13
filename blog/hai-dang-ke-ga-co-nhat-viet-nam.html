@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Site Loader: inline ngay dau head de hien som nhat khi vao web -->
+    <style>
+        html { background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); }
+        html::before, html::after { content: ''; position: fixed; left: 50%; z-index: 99999; pointer-events: none; }
+        html::after { top: calc(50% - 14.5px); width: 148px; height: 148px; margin: -74px 0 0 -74px; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        html::before { top: calc(50% + 87px); width: 176px; height: 3px; margin: -1.5px 0 0 -88px; border-radius: 99px; background: rgba(201,164,92,.16); }
+        html.site-loader-done { background: #171009; }
+        html.site-loader-done::before, html.site-loader-done::after { display: none; }
+        html.site-loading { overflow: hidden; }
+        #site-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; animation: siteLoaderFailsafe .6s ease 6s forwards; }
+        #site-loader.site-loader-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+        .site-loader-badge { position: relative; width: 148px; height: 148px; display: flex; align-items: center; justify-content: center; animation: siteLoaderIn .7s ease both; }
+        .site-loader-badge img { width: 128px; height: 128px; border-radius: 50%; box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(201,164,92,.35), 0 0 42px rgba(201,164,92,.22); }
+        .site-loader-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        .site-loader-bar { width: 176px; height: 3px; border-radius: 99px; background: rgba(201,164,92,.16); overflow: hidden; }
+        .site-loader-bar i { display: block; height: 100%; width: 42%; border-radius: 99px; background: linear-gradient(90deg, #b98a3e, #e5c57a, #b98a3e); animation: siteLoaderSweep 1.25s ease-in-out infinite; }
+        @keyframes siteLoaderSpin { to { transform: rotate(360deg); } }
+        @keyframes siteLoaderSweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+        @keyframes siteLoaderIn { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
+        @keyframes siteLoaderFailsafe { to { opacity: 0; visibility: hidden; } }
+        @media (prefers-reduced-motion: reduce) { .site-loader-ring, .site-loader-bar i, .site-loader-badge, html::after { animation: none; } }
+    </style>
+    <link rel="preload" as="image" href="../assets/images/logo/logo-mr.ben.webp" fetchpriority="high" />
+    <title>Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ &amp; Cao Nhất Việt Nam | Mr. Ben Jeep Tours</title>
+    <meta name="description" content="Hải đăng Kê Gà xây từ năm 1897 trên đảo đá cách bờ 500m, là ngọn hải đăng cổ nhất và cao nhất Việt Nam. Cách đi cano ra đảo, leo 184 bậc thang và ngắm toàn cảnh biển." />
+    <link rel="canonical" href="https://www.mrbenjeeptours.com/blog/hai-dang-ke-ga-co-nhat-viet-nam" />
+    <meta name="theme-color" content="#1A0F0A" />
+    <link rel="icon" type="image/png" sizes="48x48" href="https://www.mrbenjeeptours.com/assets/images/logo/logo_circle_gold.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ &amp; Cao Nhất Việt Nam" />
+    <meta property="og:description" content="Hải đăng Kê Gà xây từ năm 1897 trên đảo đá cách bờ 500m, là ngọn hải đăng cổ nhất và cao nhất Việt Nam. Cách đi cano ra đảo, leo 184 bậc thang và ngắm toàn cảnh biển." />
+    <meta property="og:url" content="https://www.mrbenjeeptours.com/blog/hai-dang-ke-ga-co-nhat-viet-nam" />
+    <meta property="og:image" content="https://www.mrbenjeeptours.com/assets/images/blog/ke-ga-cover.webp" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:section" content="Khám phá" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ &amp; Cao Nhất Việt Nam" />
+    <meta name="twitter:description" content="Hải đăng Kê Gà xây từ năm 1897 trên đảo đá cách bờ 500m, là ngọn hải đăng cổ nhất và cao nhất Việt Nam. Cách đi cano ra đảo, leo 184 bậc thang và ngắm toàn cảnh biển." />
+    <meta name="twitter:image" content="https://www.mrbenjeeptours.com/assets/images/blog/ke-ga-cover.webp" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="../css/style.min.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ & Cao Nhất Việt Nam","description":"Hải đăng Kê Gà xây từ năm 1897 trên đảo đá cách bờ 500m, là ngọn hải đăng cổ nhất và cao nhất Việt Nam. Cách đi cano ra đảo, leo 184 bậc thang và ngắm toàn cảnh biển.","image":"https://www.mrbenjeeptours.com/assets/images/blog/ke-ga-cover.webp","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@type":"Organization","name":"Mr. Ben Jeep Tours"},"publisher":{"@type":"Organization","name":"Mr. Ben Jeep Tours","logo":{"@type":"ImageObject","url":"https://www.mrbenjeeptours.com/assets/images/logo/logo-mr.ben.webp"}},"mainEntityOfPage":"https://www.mrbenjeeptours.com/blog/hai-dang-ke-ga-co-nhat-viet-nam"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang Chủ","item":"https://www.mrbenjeeptours.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mrbenjeeptours.com/blog"},{"@type":"ListItem","position":3,"name":"Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ & Cao Nhất Việt Nam","item":"https://www.mrbenjeeptours.com/blog/hai-dang-ke-ga-co-nhat-viet-nam"}]}</script>
+</head>
+<body class="blog-page">
+    <div id="site-loader" role="status" aria-label="Loading Mr. Ben Jeep Tours">
+        <div class="site-loader-badge">
+            <span class="site-loader-ring" aria-hidden="true"></span>
+            <img src="../assets/images/logo/logo-mr.ben.webp" alt="" width="128" height="128" fetchpriority="high" decoding="async">
+        </div>
+        <div class="site-loader-bar" aria-hidden="true"><i></i></div>
+    </div>
+    <noscript><style>#site-loader { display: none !important; } html::before, html::after { display: none !important; } html { background: #171009; }</style></noscript>
+    <script>
+        (function () {
+            var l = document.getElementById('site-loader');
+            if (!l) return;
+            var d = document.documentElement;
+            d.classList.add('site-loading');
+            var t0 = Date.now(), done = false;
+            function hide() {
+                if (done) return;
+                done = true;
+                var wait = Math.max(0, 500 - (Date.now() - t0));
+                setTimeout(function () {
+                    l.classList.add('site-loader-hide');
+                    d.classList.remove('site-loading');
+                    d.classList.add('site-loader-done');
+                    setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+                }, wait);
+            }
+            if (document.readyState === 'complete') hide();
+            else window.addEventListener('load', hide);
+            setTimeout(hide, 2800);
+        })();
+    </script>
+    <header class="site-header">
+        <nav class="navbar" id="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="nav-logo">
+                    <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-logo-img"
+                        fetchpriority="high" width="98" height="98" />
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <!-- Logo shown only in mobile overlay -->
+                    <li class="nav-mobile-logo-item">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-mobile-logo"
+                            loading="lazy" width="98" height="98" />
+                    </li>
+                    <li><a href="/" class="nav-link" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" class="nav-link" data-nav="nav.about">About</a></li>
+                    <li><a href="/#tours" class="nav-link" data-nav="nav.tours">Tours</a></li>
+                    <li><a href="/#destinations" class="nav-link" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#transfer" class="nav-link" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" class="nav-link" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" class="nav-link" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" class="nav-link active" data-nav="nav.blog">Blog</a></li>
+                </ul>
+                <!-- ── Language Switcher ── -->
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+                        <img src="../assets/images/languages/vietnam.webp" alt="VI" class="lang-flag" id="langFlagActive" /
+                            decoding="async" loading="lazy" width="39" height="39">
+                        <span class="lang-code" id="langCodeActive">VI</span>
+                        <i class="fas fa-chevron-down lang-arrow" id="langArrow"></i>
+                    </button>
+                    <ul class="lang-dropdown" id="langDropdown" role="listbox">
+                        <li class="lang-option active" data-lang="vi" data-flag="../assets/images/languages/vietnam.webp"
+                            data-label="VI" role="option">
+                            <img src="../assets/images/languages/vietnam.webp" alt="Vietnam" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Tiếng Việt</span>
+                        </li>
+                        <li class="lang-option" data-lang="en" data-flag="../assets/images/languages/usa.webp"
+                            data-label="EN" role="option">
+                            <img src="../assets/images/languages/usa.webp" alt="English" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>English</span>
+                        </li>
+                        <li class="lang-option" data-lang="ru" data-flag="../assets/images/languages/russia.webp"
+                            data-label="RU" role="option">
+                            <img src="../assets/images/languages/russia.webp" alt="Русский" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Русский</span>
+                        </li>
+                        <li class="lang-option" data-lang="zh" data-flag="../assets/images/languages/china.webp"
+                            data-label="ZH" role="option">
+                            <img src="../assets/images/languages/china.webp" alt="中文" class="lang-flag" / decoding="async"
+                                loading="lazy" width="39" height="39">
+                            <span>中文</span>
+                        </li>
+                        <li class="lang-option" data-lang="ko" data-flag="../assets/images/languages/south-korea.webp"
+                            data-label="KO" role="option">
+                            <img src="../assets/images/languages/south-korea.webp" alt="한국어" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>한국어</span>
+                        </li>
+                        <li class="lang-option" data-lang="de" data-flag="../assets/images/languages/germany.webp"
+                            data-label="DE" role="option">
+                            <img src="../assets/images/languages/germany.webp" alt="Deutsch" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Deutsch</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="/#tours" class="btn btn-gold nav-cta" data-nav="nav.bookNow">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <section class="article-hero">
+        <div class="article-wrap">
+            <a class="article-back" href="/blog" data-ui="back">← Tất cả bài viết</a>
+            <div class="blog-meta"><span class="blog-tag">Khám phá</span><time datetime="2026-12-11">11/12/2026</time></div>
+            <h1 id="articleTitle">Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ &amp; Cao Nhất Việt Nam</h1>
+        </div>
+    </section>
+    <main class="blog-main article-main">
+        <article class="article-wrap">
+            <img class="article-cover" src="../assets/images/blog/ke-ga-cover.webp" alt="Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ &amp; Cao Nhất Việt Nam" fetchpriority="high">
+            <div class="article-body" id="articleBody"><p>Cách Mũi Né khoảng 30km về phía nam, <strong>hải đăng Kê Gà</strong> đứng sừng sững trên đảo đá nhỏ cách bờ biển Tân Thành chừng 500m. Được người Pháp xây dựng từ năm 1897 và đưa vào hoạt động năm 1899, đây là ngọn hải đăng cổ nhất Việt Nam, đồng thời cao nhất nước với chiều cao 65m tính từ mặt biển (tháp đèn cao 41m, 184 bậc thang xoắn ốc bằng sắt). Ánh đèn Kê Gà quét xa tới 22 hải lý, dẫn đường cho tàu thuyền qua vùng biển nhiều đá ngầm nguy hiểm.</p><figure><img src="../assets/images/blog/ke-ga-1.webp" alt="Hải đăng Kê Gà giữa những tảng đá granit trên đảo (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Hải đăng Kê Gà giữa những tảng đá granit trên đảo (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Đi hải đăng Kê Gà thế nào?</h2><p>Từ Mũi Né, bạn đi xe khoảng 45–60 phút theo đường ven biển DT719 — một trong những cung đường biển đẹp nhất Việt Nam với một bên là biển xanh, một bên là đồi cát và rừng dương. Tới bãi biển Tân Thành (Hàm Thuận Nam), bạn thuê <strong>cano hoặc thuyền thúng</strong> của ngư dân để ra đảo, chỉ mất 5–10 phút. Giá thuê thỏa thuận theo chuyến, nên hỏi rõ giá khứ hồi và thời gian chờ trước khi lên thuyền. Khi thủy triều rút thấp, đôi khi có thể lội bộ qua bãi đá nối đảo với đất liền, nhưng cần hỏi người địa phương về giờ nước rút để đảm bảo an toàn.</p><h2>Leo tháp đèn</h2><p>Trên đảo, con đường đá dẫn qua những tảng granit khổng lồ và hàng sứ trắng (hoa đại) cổ thụ do người Pháp trồng. Leo hết <strong>184 bậc thang xoắn ốc</strong> trong lòng tháp, bạn sẽ lên tới phòng đèn và ban công ngắm cảnh: toàn cảnh biển Tân Thành, bãi đá bảy màu và đường chân trời bao la. Gió trên đỉnh tháp rất mạnh — giữ chặt mũ và điện thoại khi chụp ảnh.</p><figure><img src="../assets/images/blog/ke-ga-2.webp" alt="Đảo Kê Gà nhìn từ đất liền với tháp đèn trên đỉnh đá (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Đảo Kê Gà nhìn từ đất liền với tháp đèn trên đỉnh đá (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Kinh nghiệm đi Kê Gà</h2><ul><li><strong>Thời điểm:</strong> sáng sớm hoặc chiều mát; tránh đi lúc biển động, sóng lớn cano không ra đảo được.</li><li><strong>Trang phục:</strong> giày bám tốt để leo đá và cầu thang sắt; mang nước uống vì trên đảo ít dịch vụ.</li><li><strong>Kết hợp:</strong> tắm biển Tân Thành, ăn hải sản tươi tại các quán ven biển giá bình dân, ghé đồi cát và cánh đồng thanh long trên đường về.</li><li><strong>Di chuyển:</strong> thuê <a href="/#transfer">xe riêng</a> đi về trong ngày là tiện nhất nếu đi nhóm hoặc gia đình; xe máy phù hợp với bạn trẻ thích cung đường ven biển.</li></ul><p>Kê Gà là chuyến đi nửa ngày lý tưởng để đổi gió khỏi các điểm quen thuộc ở Mũi Né — vừa có lịch sử hơn 125 năm, vừa có biển xanh và đá đẹp như tranh.</p></div>
+            <div class="article-cta">
+                <h3 data-ui="ctaTitle">Sẵn sàng khám phá Mũi Né?</h3>
+                <p data-ui="ctaText">Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.</p>
+                <a href="/#tours" data-ui="ctaBtn">Đặt Tour Ngay</a>
+            </div>
+        </article>
+        <section class="blog-related">
+            <h2 data-ui="related">Bài viết liên quan</h2>
+            <div class="blog-grid" id="relatedGrid">
+            <a class="blog-card" href="/blog/doi-cat-do-mui-ne-hoang-hon-truot-cat">
+                <img src="../assets/images/blog/doi-cat-do-cover.webp" alt="Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+                    <h2>Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát</h2>
+                    <p>Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/suoi-tien-mui-ne-loi-suoi-cat-do">
+                <img src="../assets/images/blog/suoi-tien-cover.webp" alt="Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+                    <h2>Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá</h2>
+                    <p>Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/lang-chai-mui-ne-cho-hai-san-sang-som">
+                <img src="../assets/images/blog/lang-chai-cover.webp" alt="Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-12">12/12/2026</time></div>
+                    <h2>Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng</h2>
+                    <p>Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-top-bar"></div>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo-link">
+                    <div class="footer-logo-text">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="footer-logo-img"
+                            loading="lazy" width="60" height="60" />
+                        <span class="footer-logo-name">MR. BEN</span>
+                        <span class="footer-logo-sub">JEEP TOURS</span>
+                    </div>
+                </a>
+                <div class="footer-divider"></div>
+                <p data-nav="footer.desc">Your premier partner for luxury off-road adventures across the stunning
+                    landscapes of Mũi Né and Phan Thiết, Vietnam.</p>
+                <div class="social-links">
+                    <a href="https://www.tripadvisor.com/Attraction_Review-g298086-d34263740-Reviews-Mr_Ben_Jeep_Tours_Mui_Ne-Phan_Thiet_Binh_Thuan_Province.html"
+                        target="_blank" rel="nofollow noopener noreferrer" aria-label="Tripadvisor"><span class="fa-icon-wrapper"
+                            style="display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em;"><svg
+                                fill="currentColor" width="1em" height="1em" style="display: block;" role="img"
+                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <title>Tripadvisor</title>
+                                <path
+                                    d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z" />
+                            </svg></span></a>
+                    <a href="https://www.facebook.com/binh.jeep" target="_blank" rel="nofollow noopener noreferrer" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@mr.ben.jeep.tour" target="_blank" rel="nofollow noopener noreferrer" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://zalo.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="Zalo"><span
+                            class="zalo-iconn">Z</span></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-nav="footer.quickLinks">Quick Links</h3>
+                <ul>
+                    <li><a href="/" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" data-nav="nav.about">About Us</a></li>
+                    <li><a href="/#destinations" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#tours" data-nav="nav.tours">Our Tours</a></li>
+                    <li><a href="/#transfer" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" data-nav="nav.blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 data-nav="footer.contactInfo">Contact Info</h3>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-building"></i> <strong class="footer-brand-name">Mr. Ben Jeep Tours Mũi Né - Booking Jeep Tours Luxury</strong></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/7CF1KAZfZNa7NjnP6"
+                            target="_blank" rel="noopener noreferrer">329 Nguyễn Đình Chiểu, Mũi Né, Phan Thiết, Lâm Đồng</a></li>
+                    <li><i class="fas fa-phone-alt"></i><a href="tel:+84913140196">+84 913 140 196</a></li>
+                    <li><i class="fas fa-clock"></i> <span data-nav="footer.hours">Mở cửa 24/7 (Cả ngày &amp; Đêm)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="footer-map">
+                <h3 data-nav="footer.findUs">Find Us</h3>
+                <div class="footer-map-wrap">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.2!2d108.2423205!3d10.9546982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31768f003792ad01%3A0x3fbd5b9fe044b996!2sMr.%20Ben%20Jeep%20Tours%20M%C5%A9i%20N%C3%A9%20-%20Booking%20Jeep%20Tours%20Luxury!5e0!3m2!1svi!2svn!4v1700000000000"
+                        width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Mr. Ben Jeep Tours Mũi Né - Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                <span data-nav="footer.copy">© 2026 Mr. Ben Jeep Tours. Designed and developed by</span>
+                <a href="https://vochicuong.is-a.dev" target="_blank" class="gold-text"
+                    style="font-weight: 600; text-decoration: none;">Võ Chí Cường</a>
+            </p>
+        </div>
+    </footer>
+    <script>
+        var ARTICLE = {"title":{"vi":"Hải Đăng Kê Gà: Ngọn Hải Đăng Cổ & Cao Nhất Việt Nam","en":"Ke Ga Lighthouse: Vietnam's Oldest & Tallest Lighthouse","ru":"Маяк Ке Га: самый старый и высокий маяк Вьетнама","zh":"鸡加灯塔：越南最古老最高的灯塔","ko":"께가 등대: 베트남에서 가장 오래되고 높은 등대","de":"Leuchtturm Ke Ga: Vietnams ältester & höchster Leuchtturm"},"body":{"vi":"<p>Cách Mũi Né khoảng 30km về phía nam, <strong>hải đăng Kê Gà</strong> đứng sừng sững trên đảo đá nhỏ cách bờ biển Tân Thành chừng 500m. Được người Pháp xây dựng từ năm 1897 và đưa vào hoạt động năm 1899, đây là ngọn hải đăng cổ nhất Việt Nam, đồng thời cao nhất nước với chiều cao 65m tính từ mặt biển (tháp đèn cao 41m, 184 bậc thang xoắn ốc bằng sắt). Ánh đèn Kê Gà quét xa tới 22 hải lý, dẫn đường cho tàu thuyền qua vùng biển nhiều đá ngầm nguy hiểm.</p><figure><img src=\"../assets/images/blog/ke-ga-1.webp\" alt=\"Hải đăng Kê Gà giữa những tảng đá granit trên đảo (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Hải đăng Kê Gà giữa những tảng đá granit trên đảo (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Đi hải đăng Kê Gà thế nào?</h2><p>Từ Mũi Né, bạn đi xe khoảng 45–60 phút theo đường ven biển DT719 — một trong những cung đường biển đẹp nhất Việt Nam với một bên là biển xanh, một bên là đồi cát và rừng dương. Tới bãi biển Tân Thành (Hàm Thuận Nam), bạn thuê <strong>cano hoặc thuyền thúng</strong> của ngư dân để ra đảo, chỉ mất 5–10 phút. Giá thuê thỏa thuận theo chuyến, nên hỏi rõ giá khứ hồi và thời gian chờ trước khi lên thuyền. Khi thủy triều rút thấp, đôi khi có thể lội bộ qua bãi đá nối đảo với đất liền, nhưng cần hỏi người địa phương về giờ nước rút để đảm bảo an toàn.</p><h2>Leo tháp đèn</h2><p>Trên đảo, con đường đá dẫn qua những tảng granit khổng lồ và hàng sứ trắng (hoa đại) cổ thụ do người Pháp trồng. Leo hết <strong>184 bậc thang xoắn ốc</strong> trong lòng tháp, bạn sẽ lên tới phòng đèn và ban công ngắm cảnh: toàn cảnh biển Tân Thành, bãi đá bảy màu và đường chân trời bao la. Gió trên đỉnh tháp rất mạnh — giữ chặt mũ và điện thoại khi chụp ảnh.</p><figure><img src=\"../assets/images/blog/ke-ga-2.webp\" alt=\"Đảo Kê Gà nhìn từ đất liền với tháp đèn trên đỉnh đá (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Đảo Kê Gà nhìn từ đất liền với tháp đèn trên đỉnh đá (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Kinh nghiệm đi Kê Gà</h2><ul><li><strong>Thời điểm:</strong> sáng sớm hoặc chiều mát; tránh đi lúc biển động, sóng lớn cano không ra đảo được.</li><li><strong>Trang phục:</strong> giày bám tốt để leo đá và cầu thang sắt; mang nước uống vì trên đảo ít dịch vụ.</li><li><strong>Kết hợp:</strong> tắm biển Tân Thành, ăn hải sản tươi tại các quán ven biển giá bình dân, ghé đồi cát và cánh đồng thanh long trên đường về.</li><li><strong>Di chuyển:</strong> thuê <a href=\"/#transfer\">xe riêng</a> đi về trong ngày là tiện nhất nếu đi nhóm hoặc gia đình; xe máy phù hợp với bạn trẻ thích cung đường ven biển.</li></ul><p>Kê Gà là chuyến đi nửa ngày lý tưởng để đổi gió khỏi các điểm quen thuộc ở Mũi Né — vừa có lịch sử hơn 125 năm, vừa có biển xanh và đá đẹp như tranh.</p>","en":"<p>About 30km south of Mui Ne, <strong>Ke Ga lighthouse</strong> stands on a small rocky islet 500m off Tan Thanh beach. Built by the French from 1897 and lit in 1899, it is Vietnam's oldest lighthouse and also its tallest at 65m above sea level (41m tower, 184 iron spiral steps). Its light reaches 22 nautical miles, guiding ships past dangerous reefs.</p><figure><img src=\"../assets/images/blog/ke-ga-1.webp\" alt=\"Ke Ga lighthouse among granite boulders on the islet (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Ke Ga lighthouse among granite boulders on the islet (Photo: Wikimedia Commons)</figcaption></figure><h2>How to get there</h2><p>From Mui Ne, drive 45–60 minutes along the DT719 coastal road — one of Vietnam's most beautiful seaside routes, with blue sea on one side and dunes and casuarina forest on the other. At Tan Thanh beach (Ham Thuan Nam), hire a <strong>canoe or basket boat</strong> from local fishermen for the 5–10 minute crossing. Agree the round-trip price and waiting time before boarding. At very low tide you can sometimes wade across the rocks, but ask locals about tide times for safety.</p><h2>Climbing the tower</h2><p>A stone path crosses giant granite boulders and ancient frangipani trees planted by the French. Climb all <strong>184 spiral steps</strong> inside the tower to the lamp room and viewing balcony: panorama of Tan Thanh beach, colourful rock formations and endless horizon. Wind at the top is strong — hold onto hats and phones.</p><figure><img src=\"../assets/images/blog/ke-ga-2.webp\" alt=\"Ke Ga islet seen from the mainland (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Ke Ga islet seen from the mainland (Photo: Wikimedia Commons)</figcaption></figure><h2>Tips</h2><ul><li><strong>Timing:</strong> early morning or late afternoon; avoid rough seas when boats cannot cross.</li><li><strong>Gear:</strong> grippy shoes for rocks and iron stairs; bring water as island services are minimal.</li><li><strong>Combine:</strong> swim at Tan Thanh, eat fresh seafood at local beach stalls, stop at dunes and dragon-fruit fields on the way back.</li><li><strong>Transport:</strong> a <a href=\"/#transfer\">private car</a> day trip suits groups and families; motorbikes suit riders who love the coastal road.</li></ul><p>Ke Ga is an ideal half-day escape from Mui Ne's familiar sights — over 125 years of history plus blue sea and picture-perfect rocks.</p>","ru":"<p>Примерно в 30 км к югу от Муй Не <strong>маяк Ке Га</strong> стоит на маленьком скалистом островке в 500 м от пляжа Тан Тхань. Построенный французами с 1897 года и зажжённый в 1899-м, это самый старый и одновременно самый высокий маяк Вьетнама — 65 м над уровнем моря (башня 41 м, 184 железные ступени). Его свет виден за 22 морские мили.</p><figure><img src=\"../assets/images/blog/ke-ga-1.webp\" alt=\"Маяк Ке Га среди гранитных валунов (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Маяк Ке Га среди гранитных валунов (Фото: Wikimedia Commons)</figcaption></figure><h2>Как добраться</h2><p>Из Муй Не ехать 45–60 минут по прибрежной дороге DT719 — одной из самых красивых во Вьетнаме. На пляже Тан Тхань арендуйте <strong>каноэ или лодку-корзину</strong> у рыбаков, переправа займёт 5–10 минут. Договоритесь о цене туда-обратно и времени ожидания заранее. В сильный отлив иногда можно пройти по камням, но спросите местных о расписании приливов.</p><h2>Подъём на башню</h2><p>Каменная тропа ведёт мимо гигантских гранитных валунов и старых деревьев франжипани, посаженных французами. Поднимитесь по <strong>184 винтовым ступеням</strong> к фонарной комнате и балкону: панорама пляжа Тан Тхань и бескрайнего горизонта. Наверху сильный ветер — держите шляпы и телефоны.</p><figure><img src=\"../assets/images/blog/ke-ga-2.webp\" alt=\"Островок Ке Га с материка (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Островок Ке Га с материка (Фото: Wikimedia Commons)</figcaption></figure><h2>Советы</h2><ul><li><strong>Время:</strong> раннее утро или вечер; избегайте штормового моря.</li><li><strong>Снаряжение:</strong> обувь с хорошим сцеплением; возьмите воду.</li><li><strong>Сочетание:</strong> купание в Тан Тхань, свежие морепродукты, дюны и плантации драконьего фрукта по пути назад.</li><li><strong>Транспорт:</strong> <a href=\"/#transfer\">частный автомобиль</a> удобен для групп и семей.</li></ul><p>Ке Га — идеальная полудневная поездка: более 125 лет истории, синее море и живописные скалы.</p>","zh":"<p>在美奈以南约30公里处，<strong>鸡加灯塔</strong>矗立在新城海滩外500米的礁石小岛上。灯塔由法国人始建于1897年，1899年点亮，是越南最古老的灯塔，也是最高的——海拔65米（塔高41米，184级铁制螺旋楼梯）。灯光射程达22海里，指引船只避开危险礁石。</p><figure><img src=\"../assets/images/blog/ke-ga-1.webp\" alt=\"花岗岩巨石间的鸡加灯塔（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>花岗岩巨石间的鸡加灯塔（图片：Wikimedia Commons）</figcaption></figure><h2>如何前往</h2><p>从美奈沿DT719滨海公路行驶45–60分钟，这是越南最美的海岸公路之一，一侧碧海、一侧沙丘与木麻黄林。到达新城海滩（咸顺南）后，向渔民租<strong>快艇或簸箕船</strong>登岛，仅需5–10分钟。出发前谈好往返价格与等待时间。退潮极低时有时可涉礁步行，但务必向当地人确认潮汐时间。</p><h2>登塔</h2><p>石径穿过巨大的花岗岩和法国人种下的古鸡蛋花树。爬完塔内<strong>184级螺旋楼梯</strong>到达灯室与观景台：新城海滩、彩色礁石与无垠海平线尽收眼底。塔顶风大，拍照时抓紧帽子和手机。</p><figure><img src=\"../assets/images/blog/ke-ga-2.webp\" alt=\"从陆地眺望鸡加岛（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>从陆地眺望鸡加岛（图片：Wikimedia Commons）</figcaption></figure><h2>贴士</h2><ul><li><strong>时间：</strong>清晨或傍晚；海况恶劣时船只无法登岛。</li><li><strong>装备：</strong>防滑鞋爬礁石与铁梯；岛上服务少，带足饮水。</li><li><strong>搭配：</strong>新城海滩游泳、海边小摊吃海鲜，回程看沙丘与火龙果田。</li><li><strong>交通：</strong><a href=\"/#transfer\">包车</a>一日游适合团体与家庭。</li></ul><p>鸡加是半日出游的理想选择：125多年历史、碧海与如画礁石，一次满足。</p>","ko":"<p>무이네에서 남쪽으로 약 30km, <strong>께가 등대</strong>는 떤타인 해변에서 500m 떨어진 작은 바위섬 위에 서 있습니다. 프랑스인이 1897년부터 지어 1899년 점등한 베트남에서 가장 오래된 등대이자 해발 65m로 가장 높은 등대입니다(탑 41m, 철제 나선 계단 184개). 불빛은 22해리까지 닿아 위험한 암초를 피하도록 배를 안내합니다.</p><figure><img src=\"../assets/images/blog/ke-ga-1.webp\" alt=\"화강암 바위 사이의 께가 등대 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>화강암 바위 사이의 께가 등대 (사진: Wikimedia Commons)</figcaption></figure><h2>가는 방법</h2><p>무이네에서 DT719 해안 도로를 따라 45–60분 운전합니다. 한쪽은 푸른 바다, 다른 쪽은 모래언덕과 소나무숲인 베트남에서 가장 아름다운 해안길 중 하나입니다. 떤타인 해변(함투언남)에서 어부의 <strong>카누나 바구니배</strong>를 빌려 5–10분이면 섬에 닿습니다. 왕복 가격과 대기 시간을 먼저 합의하세요. 간조 때 바위를 건너 걸을 수도 있지만 현지인에게 조수 시간을 확인하세요.</p><h2>탑 오르기</h2><p>돌길은 거대한 화강암과 프랑스인이 심은 오래된 플루메리아 나무 사이를 지납니다. 탑 안 <strong>184개 나선 계단</strong>을 오르면 등실과 전망 발코니에서 떤타인 해변과 끝없는 수평선이 펼쳐집니다. 정상 바람이 강하니 모자와 휴대폰을 꼭 잡으세요.</p><figure><img src=\"../assets/images/blog/ke-ga-2.webp\" alt=\"육지에서 본 께가섬 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>육지에서 본 께가섬 (사진: Wikimedia Commons)</figcaption></figure><h2>팁</h2><ul><li><strong>시간:</strong> 이른 아침이나 늦은 오후; 파도가 거칠면 배가 못 갑니다.</li><li><strong>준비물:</strong> 접지력 좋은 신발, 섬에는 시설이 적으니 물 준비.</li><li><strong>연계:</strong> 떤타인 해수욕, 해변 가게 해산물, 돌아오는 길 모래언덕과 용과 밭.</li><li><strong>교통:</strong> 단체·가족은 <a href=\"/#transfer\">전용 차량</a> 당일 여행이 편합니다.</li></ul><p>께가는 125년 넘는 역사와 푸른 바다, 그림 같은 바위를 만나는 이상적인 반나절 코스입니다.</p>","de":"<p>Etwa 30 km südlich von Mui Ne steht der <strong>Leuchtturm Ke Ga</strong> auf einer kleinen Felseninsel 500 m vor dem Tan-Thanh-Strand. Von den Franzosen ab 1897 erbaut und 1899 in Betrieb genommen, ist er Vietnams ältester und mit 65 m über dem Meer auch höchster Leuchtturm (41 m Turm, 184 eiserne Wendelstufen). Sein Licht reicht 22 Seemeilen weit.</p><figure><img src=\"../assets/images/blog/ke-ga-1.webp\" alt=\"Leuchtturm Ke Ga zwischen Granitfelsen (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Leuchtturm Ke Ga zwischen Granitfelsen (Foto: Wikimedia Commons)</figcaption></figure><h2>Anfahrt</h2><p>Von Mui Ne fahren Sie 45–60 Minuten über die Küstenstraße DT719 — eine der schönsten Vietnams, mit blauem Meer auf der einen und Dünen samt Kasuarinenwald auf der anderen Seite. Am Tan-Thanh-Strand mieten Sie ein <strong>Kanu oder Korbboot</strong> für die 5–10-minütige Überfahrt. Vereinbaren Sie Hin- und Rückpreis sowie Wartezeit vorher.</p><h2>Turm besteigen</h2><p>Ein Steinweg führt an riesigen Granitfelsen und alten Frangipani-Bäumen vorbei. Steigen Sie alle <strong>184 Wendelstufen</strong> zum Lampenraum und Balkon hinauf: Panorama über Tan Thanh und den endlosen Horizont. Oben weht starker Wind — Hüte und Handys festhalten.</p><figure><img src=\"../assets/images/blog/ke-ga-2.webp\" alt=\"Die Insel Ke Ga vom Festland aus (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Die Insel Ke Ga vom Festland aus (Foto: Wikimedia Commons)</figcaption></figure><h2>Tipps</h2><ul><li><strong>Zeit:</strong> früher Morgen oder später Nachmittag; bei rauer See fahren keine Boote.</li><li><strong>Ausrüstung:</strong> Schuhe mit Grip; Wasser mitnehmen.</li><li><strong>Kombinieren:</strong> Baden in Tan Thanh, frische Meeresfrüchte, Dünen und Drachenfruchtfelder auf dem Rückweg.</li><li><strong>Transport:</strong> <a href=\"/#transfer\">Privatwagen</a> eignet sich für Gruppen und Familien.</li></ul><p>Ke Ga ist ein idealer Halbtagesausflug: über 125 Jahre Geschichte, blaues Meer und malerische Felsen.</p>"}};
+        var RELATED = [{"slug":"doi-cat-do-mui-ne-hoang-hon-truot-cat","date":"2026-12-13","cover":"assets/images/blog/doi-cat-do-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn & Trượt Cát","en":"Red Sand Dunes Mui Ne: Sunset Views & Sand Sliding","ru":"Красные дюны Муй Не: закат и катание с дюн","zh":"美奈红沙丘：赏日落与滑沙全攻略","ko":"무이네 레드 샌드듄: 일몰과 샌드 슬라이딩","de":"Rote Sanddünen Mui Ne: Sonnenuntergang & Sandrutschen"},"excerpt":{"vi":"Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep.","en":"Minutes from central Mui Ne, the Red Sand Dunes glow burnt-orange at sunset. Sand-sliding tips, the best time to go and how to combine it with a Jeep tour.","ru":"Красные дюны в нескольких минутах от центра Муй Не особенно красивы на закате. Советы по катанию с дюн, лучшее время и сочетание с джип-туром.","zh":"红沙丘距美奈中心仅几分钟，日落时沙面染成橙红色最美。滑沙技巧、最佳时间与吉普之旅搭配指南。","ko":"무이네 중심에서 몇 분 거리, 일몰에 주황빛으로 물드는 레드 샌드듄. 샌드 슬라이딩 팁과 최적의 시간, 지프 투어 연계 방법.","de":"Wenige Minuten vom Zentrum entfernt glühen die Roten Dünen bei Sonnenuntergang. Tipps zum Sandrutschen, beste Zeit und Kombination mit der Jeep-Tour."}},{"slug":"suoi-tien-mui-ne-loi-suoi-cat-do","date":"2026-12-13","cover":"assets/images/blog/suoi-tien-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá","en":"Fairy Stream Mui Ne: Walking the Red-Sand Canyon","ru":"Ручей Фей в Муй Не: прогулка по красному каньону","zh":"美奈仙女溪：赤脚漫步红沙峡谷","ko":"무이네 요정의 샘: 붉은 모래 협곡 산책","de":"Fairy Stream Mui Ne: Wanderung durch den roten Canyon"},"excerpt":{"vi":"Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.","en":"Fairy Stream is a shallow stream winding between red sand walls and white limestone cliffs behind Ham Tien. When to go, what to wear and tips for the walk.","ru":"Ручей Фей — мелкий ручей между красными песчаными стенами и белыми известняковыми скалами за Хам Тьен. Когда ехать и что надеть.","zh":"仙女溪是咸进度假区后方一条在红沙壁与白色石灰岩崖之间蜿蜒的浅溪。何时去、穿什么鞋、注意事项一览。","ko":"요정의 샘은 함티엔 리조트 뒤편, 붉은 모래 절벽과 흰 석회암 사이를 흐르는 얕은 개울입니다. 방문 시간과 신발, 주의사항을 정리했습니다.","de":"Der Fairy Stream ist ein flacher Bach zwischen roten Sandwänden und weißen Kalkklippen hinter Ham Tien. Beste Zeit, Schuhwerk und Tipps."}},{"slug":"lang-chai-mui-ne-cho-hai-san-sang-som","date":"2026-12-12","cover":"assets/images/blog/lang-chai-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm & Thuyền Thúng","en":"Mui Ne Fishing Village: Dawn Seafood Market & Basket Boats","ru":"Рыбацкая деревня Муй Не: утренний рынок и лодки-корзины","zh":"美奈渔村：清晨海鲜市场与簸箕船","ko":"무이네 어촌 마을: 새벽 수산시장과 바구니배","de":"Fischerdorf Mui Ne: Fischmarkt im Morgengrauen & Korbboote"},"excerpt":{"vi":"Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá.","en":"Hundreds of colourful basket boats anchor in Mui Ne bay and the seafood market starts at 5 AM. How to see the village at its best and buy seafood at fair prices.","ru":"Сотни разноцветных лодок-корзин в бухте Муй Не, рыбный рынок с 5 утра. Как увидеть деревню в лучшем виде и купить морепродукты по честной цене.","zh":"数百艘彩色簸箕船停泊在美奈湾，海鲜市场清晨5点开市。如何欣赏渔村最美时刻并以公道价格买海鲜。","ko":"수백 척의 알록달록한 바구니배가 무이네 만에 정박하고 수산시장은 새벽 5시에 열립니다. 어촌을 가장 아름답게 보는 법과 해산물 구입 팁.","de":"Hunderte bunte Korbboote ankern in der Bucht von Mui Ne, der Fischmarkt beginnt um 5 Uhr. So erleben Sie das Dorf am schönsten und kaufen fair ein."}}];
+    </script>
+    <script>
+        var BLOG_UI = {"vi":{"blog":"Blog","home":"Trang Chủ","tours":"Jeep Tours","dest":"Điểm Đến","contact":"Liên Hệ","heading":"Blog Mr. Ben","sub":"Kinh nghiệm du lịch Mũi Né, tour Jeep và xe đưa đón — chia sẻ từ đội ngũ địa phương.","readMore":"Đọc tiếp","related":"Bài viết liên quan","back":"← Tất cả bài viết","ctaTitle":"Sẵn sàng khám phá Mũi Né?","ctaText":"Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.","ctaBtn":"Đặt Tour Ngay"},"en":{"blog":"Blog","home":"Home","tours":"Jeep Tours","dest":"Destinations","contact":"Contact","heading":"Mr. Ben Blog","sub":"Mui Ne travel tips, Jeep tours and transfers — from our local team.","readMore":"Read more","related":"Related articles","back":"← All articles","ctaTitle":"Ready to explore Mui Ne?","ctaText":"Book a sunrise Jeep tour or airport transfer — fast confirmation via WhatsApp/Zalo.","ctaBtn":"Book a Tour"},"ru":{"blog":"Блог","home":"Главная","tours":"Джип-туры","dest":"Направления","contact":"Контакты","heading":"Блог Mr. Ben","sub":"Советы по Муй Не, джип-туры и трансферы от местной команды.","readMore":"Читать далее","related":"Похожие статьи","back":"← Все статьи","ctaTitle":"Готовы исследовать Муй Не?","ctaText":"Забронируйте джип-тур на рассвете или трансфер — быстрое подтверждение в WhatsApp/Zalo.","ctaBtn":"Забронировать тур"},"zh":{"blog":"博客","home":"首页","tours":"吉普之旅","dest":"目的地","contact":"联系我们","heading":"Mr. Ben 博客","sub":"美奈旅行贴士、吉普之旅与接送服务——来自本地团队的分享。","readMore":"阅读更多","related":"相关文章","back":"← 全部文章","ctaTitle":"准备好探索美奈了吗？","ctaText":"预订日出吉普之旅或机场接送——通过 WhatsApp/Zalo 快速确认。","ctaBtn":"立即预订"},"ko":{"blog":"블로그","home":"홈","tours":"지프 투어","dest":"여행지","contact":"연락처","heading":"Mr. Ben 블로그","sub":"무이네 여행 팁, 지프 투어와 픽업 서비스 — 현지 팀의 이야기.","readMore":"더 읽기","related":"관련 글","back":"← 모든 글","ctaTitle":"무이네를 탐험할 준비 되셨나요?","ctaText":"일출 지프 투어나 공항 픽업을 예약하세요 — WhatsApp/Zalo로 빠른 확인.","ctaBtn":"투어 예약하기"},"de":{"blog":"Blog","home":"Start","tours":"Jeep-Touren","dest":"Ziele","contact":"Kontakt","heading":"Mr. Ben Blog","sub":"Reisetipps für Mui Ne, Jeep-Touren und Transfers — von unserem lokalen Team.","readMore":"Weiterlesen","related":"Ähnliche Artikel","back":"← Alle Artikel","ctaTitle":"Bereit, Mui Ne zu entdecken?","ctaText":"Buchen Sie eine Jeep-Tour zum Sonnenaufgang oder einen Flughafentransfer — schnelle Bestätigung per WhatsApp/Zalo.","ctaBtn":"Tour buchen"}};
+        var NAV_UI = {"vi":{"nav.home":"Trang Chủ","nav.about":"Giới Thiệu","nav.destinations":"Điểm Đến","nav.tours":"Jeep Tours","nav.gallery":"Thư Viện","nav.contact":"Liên Hệ","nav.blog":"Blog","nav.bookNow":"Đặt Ngay","footer.desc":"Đối tác hàng đầu cho các chuyến phưu lưu cao cấp qua những cảnh quan tuyệt đẹp của Mũi Né và Phan Thiết, Việt Nam.","footer.quickLinks":"Liên Kết Nhanh","footer.contactInfo":"Thông Tin Liên Hệ","footer.hours":"Mở cửa 24/7 (Cả ngày & Đêm)","footer.findUs":"Tìm Chúng Tôi","footer.copy":"© 2026 Mr. Ben Jeep Tours. Thiết kế và phát triển bởi","nav.transfer":"Xe Đưa Đón"},"en":{"nav.home":"Home","nav.about":"About","nav.destinations":"Destinations","nav.tours":"Jeep Tours","nav.gallery":"Gallery","nav.contact":"Contact","nav.blog":"Blog","nav.bookNow":"Book Now","footer.desc":"Your premier partner for luxury off-road adventures across the stunning landscapes of Mũi Né and Phan Thiết, Vietnam.","footer.quickLinks":"Quick Links","footer.contactInfo":"Contact Info","footer.hours":"Open 24/7 (All Day & Night)","footer.findUs":"Find Us","footer.copy":"© 2026 Mr. Ben Jeep Tours. Designed and developed by","nav.transfer":"Transfer"},"ru":{"nav.home":"Главная","nav.about":"О Нас","nav.destinations":"Направления","nav.tours":"Джип-туры","nav.gallery":"Галерея","nav.contact":"Контакты","nav.blog":"Блог","nav.bookNow":"Забронировать","footer.desc":"Ваш главный партнёр для премиумных внедорожных приключений по живописным пейзажам Муй Не и Фан Тхиет.","footer.quickLinks":"Быстрые Ссылки","footer.contactInfo":"Контактная Информация","footer.hours":"Круглосуточно 24/7 (День и ночь)","footer.findUs":"Найти Нас","footer.copy":"© 2026 Mr. Ben Jeep Tours. Дизайн и разработка:","nav.transfer":"Трансфер"},"zh":{"nav.home":"首页","nav.about":"关于我们","nav.destinations":"目的地","nav.tours":"吉普游","nav.gallery":"照片集","nav.contact":"联系我们","nav.blog":"博客","nav.bookNow":"立即预订","footer.desc":"您高端越野决驾的首选伴侣，带您领略美奈和藩切绺丽的自然风光。","footer.quickLinks":"快速链接","footer.contactInfo":"联系信息","footer.hours":"24/7全天候开放（白昼与黑夜）","footer.findUs":"找到我们","footer.copy":"© 2026 Mr. Ben Jeep Tours. 设计与开发：","nav.transfer":"专车接送"},"ko":{"nav.home":"홈","nav.about":"소개","nav.destinations":"여행지","nav.tours":"지프 투어","nav.gallery":"갤러리","nav.contact":"연락처","nav.blog":"블로그","nav.bookNow":"지금 예약","footer.desc":"무이네와 판티엣의 화려한 자연 환경을 다루는 프리미엄 투어의 비즈니스 파트너.","footer.quickLinks":"빠른 링크","footer.contactInfo":"연락체","footer.hours":"24/7 연중무휴 (주야간 운영)","footer.findUs":"위치 찾기","footer.copy":"© 2026 Mr. Ben Jeep Tours. 디자인 및 개발:","nav.transfer":"공항 픽업"},"de":{"nav.home":"Start","nav.about":"Über Uns","nav.destinations":"Reiseziele","nav.tours":"Jeep-Touren","nav.gallery":"Galerie","nav.contact":"Kontakt","nav.blog":"Blog","nav.bookNow":"Jetzt Buchen","footer.desc":"Ihr Premium-Partner für Geländeabenteuer durch die atemberaubenden Landschaften von Mũi Né und Phan Thiết.","footer.quickLinks":"Schnelllinks","footer.contactInfo":"Kontaktinformationen","footer.hours":"Rund um die Uhr geöffnet 24/7 (Tag & Nacht)","footer.findUs":"Finden Sie Uns","footer.copy":"© 2026 Mr. Ben Jeep Tours. Entworfen und entwickelt von","nav.transfer":"Transfer"}};
+        function blogLang() {
+            var l = localStorage.getItem('mrben-lang') || 'vi';
+            return BLOG_UI[l] ? l : 'vi';
+        }
+        function applyBlogLang(lang) {
+            localStorage.setItem('mrben-lang', lang);
+            document.documentElement.lang = lang;
+            var u = BLOG_UI[lang];
+            document.querySelectorAll('[data-ui]').forEach(function (el) {
+                var k = el.getAttribute('data-ui');
+                if (u[k]) el.textContent = u[k];
+            });
+            var nav = NAV_UI[lang] || {};
+            document.querySelectorAll('[data-nav]').forEach(function (el) {
+                var k = el.getAttribute('data-nav');
+                if (nav[k]) el.textContent = nav[k];
+            });
+            document.querySelectorAll('.lang-option').forEach(function (o) {
+                var on = o.getAttribute('data-lang') === lang;
+                o.classList.toggle('active', on);
+                if (on) {
+                    document.getElementById('langFlagActive').src = o.getAttribute('data-flag');
+                    document.getElementById('langCodeActive').textContent = o.getAttribute('data-label');
+                }
+            });
+            
+            document.getElementById('articleTitle').textContent = ARTICLE.title[lang];
+            document.getElementById('articleBody').innerHTML = ARTICLE.body[lang];
+            document.title = ARTICLE.title[lang] + ' | Mr. Ben Jeep Tours';
+            document.getElementById('relatedGrid').innerHTML = RELATED.map(function (r) {
+                var d = r.date.split('-');
+                return '<a class="blog-card" href="/blog/' + r.slug + '">' +
+                    '<img src="../' + r.cover + '" alt="" loading="lazy">' +
+                    '<div class="blog-card-body">' +
+                    '<div class="blog-meta"><span class="blog-tag">' + r.tag + '</span><time datetime="' + r.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
+                    '<h2>' + r.title[lang] + '</h2><p>' + r.excerpt[lang] + '</p>' +
+                    '<span class="blog-readmore">' + u.readMore + ' →</span></div></a>';
+            }).join('');
+        }
+        var langBtn = document.getElementById('langBtn');
+        var langDropdown = document.getElementById('langDropdown');
+        langBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = langDropdown.classList.toggle('open');
+            langBtn.classList.toggle('open', open);
+            document.getElementById('langArrow').classList.toggle('rotated', open);
+        });
+        document.addEventListener('click', function () {
+            langDropdown.classList.remove('open');
+            langBtn.classList.remove('open');
+            document.getElementById('langArrow').classList.remove('rotated');
+        });
+        document.querySelectorAll('.lang-option').forEach(function (o) {
+            o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
+        });
+        var navbar = document.getElementById('navbar');
+        var navTicking = false;
+        function onNavScroll() {
+            if (navTicking) return;
+            navTicking = true;
+            window.requestAnimationFrame(function () {
+                navbar.classList.toggle('scrolled', window.scrollY > 60);
+                navTicking = false;
+            });
+        }
+        window.addEventListener('scroll', onNavScroll, { passive: true });
+        onNavScroll();
+        var hamburger = document.getElementById('hamburger');
+        var navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', function () {
+            navLinks.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+        applyBlogLang(blogLang());
+    </script>
+</body>
+</html>

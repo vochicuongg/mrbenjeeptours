@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Site Loader: inline ngay dau head de hien som nhat khi vao web -->
+    <style>
+        html { background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); }
+        html::before, html::after { content: ''; position: fixed; left: 50%; z-index: 99999; pointer-events: none; }
+        html::after { top: calc(50% - 14.5px); width: 148px; height: 148px; margin: -74px 0 0 -74px; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        html::before { top: calc(50% + 87px); width: 176px; height: 3px; margin: -1.5px 0 0 -88px; border-radius: 99px; background: rgba(201,164,92,.16); }
+        html.site-loader-done { background: #171009; }
+        html.site-loader-done::before, html.site-loader-done::after { display: none; }
+        html.site-loading { overflow: hidden; }
+        #site-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; animation: siteLoaderFailsafe .6s ease 6s forwards; }
+        #site-loader.site-loader-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+        .site-loader-badge { position: relative; width: 148px; height: 148px; display: flex; align-items: center; justify-content: center; animation: siteLoaderIn .7s ease both; }
+        .site-loader-badge img { width: 128px; height: 128px; border-radius: 50%; box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(201,164,92,.35), 0 0 42px rgba(201,164,92,.22); }
+        .site-loader-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        .site-loader-bar { width: 176px; height: 3px; border-radius: 99px; background: rgba(201,164,92,.16); overflow: hidden; }
+        .site-loader-bar i { display: block; height: 100%; width: 42%; border-radius: 99px; background: linear-gradient(90deg, #b98a3e, #e5c57a, #b98a3e); animation: siteLoaderSweep 1.25s ease-in-out infinite; }
+        @keyframes siteLoaderSpin { to { transform: rotate(360deg); } }
+        @keyframes siteLoaderSweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+        @keyframes siteLoaderIn { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
+        @keyframes siteLoaderFailsafe { to { opacity: 0; visibility: hidden; } }
+        @media (prefers-reduced-motion: reduce) { .site-loader-ring, .site-loader-bar i, .site-loader-badge, html::after { animation: none; } }
+    </style>
+    <link rel="preload" as="image" href="../assets/images/logo/logo-mr.ben.webp" fetchpriority="high" />
+    <title>Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng | Mr. Ben Jeep Tours</title>
+    <meta name="description" content="Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá." />
+    <link rel="canonical" href="https://www.mrbenjeeptours.com/blog/lang-chai-mui-ne-cho-hai-san-sang-som" />
+    <meta name="theme-color" content="#1A0F0A" />
+    <link rel="icon" type="image/png" sizes="48x48" href="https://www.mrbenjeeptours.com/assets/images/logo/logo_circle_gold.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng" />
+    <meta property="og:description" content="Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá." />
+    <meta property="og:url" content="https://www.mrbenjeeptours.com/blog/lang-chai-mui-ne-cho-hai-san-sang-som" />
+    <meta property="og:image" content="https://www.mrbenjeeptours.com/assets/images/blog/lang-chai-cover.webp" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="article:published_time" content="2026-12-12" />
+    <meta property="article:section" content="Kinh nghiệm" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng" />
+    <meta name="twitter:description" content="Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá." />
+    <meta name="twitter:image" content="https://www.mrbenjeeptours.com/assets/images/blog/lang-chai-cover.webp" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="../css/style.min.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm & Thuyền Thúng","description":"Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá.","image":"https://www.mrbenjeeptours.com/assets/images/blog/lang-chai-cover.webp","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Organization","name":"Mr. Ben Jeep Tours"},"publisher":{"@type":"Organization","name":"Mr. Ben Jeep Tours","logo":{"@type":"ImageObject","url":"https://www.mrbenjeeptours.com/assets/images/logo/logo-mr.ben.webp"}},"mainEntityOfPage":"https://www.mrbenjeeptours.com/blog/lang-chai-mui-ne-cho-hai-san-sang-som"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang Chủ","item":"https://www.mrbenjeeptours.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mrbenjeeptours.com/blog"},{"@type":"ListItem","position":3,"name":"Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm & Thuyền Thúng","item":"https://www.mrbenjeeptours.com/blog/lang-chai-mui-ne-cho-hai-san-sang-som"}]}</script>
+</head>
+<body class="blog-page">
+    <div id="site-loader" role="status" aria-label="Loading Mr. Ben Jeep Tours">
+        <div class="site-loader-badge">
+            <span class="site-loader-ring" aria-hidden="true"></span>
+            <img src="../assets/images/logo/logo-mr.ben.webp" alt="" width="128" height="128" fetchpriority="high" decoding="async">
+        </div>
+        <div class="site-loader-bar" aria-hidden="true"><i></i></div>
+    </div>
+    <noscript><style>#site-loader { display: none !important; } html::before, html::after { display: none !important; } html { background: #171009; }</style></noscript>
+    <script>
+        (function () {
+            var l = document.getElementById('site-loader');
+            if (!l) return;
+            var d = document.documentElement;
+            d.classList.add('site-loading');
+            var t0 = Date.now(), done = false;
+            function hide() {
+                if (done) return;
+                done = true;
+                var wait = Math.max(0, 500 - (Date.now() - t0));
+                setTimeout(function () {
+                    l.classList.add('site-loader-hide');
+                    d.classList.remove('site-loading');
+                    d.classList.add('site-loader-done');
+                    setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+                }, wait);
+            }
+            if (document.readyState === 'complete') hide();
+            else window.addEventListener('load', hide);
+            setTimeout(hide, 2800);
+        })();
+    </script>
+    <header class="site-header">
+        <nav class="navbar" id="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="nav-logo">
+                    <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-logo-img"
+                        fetchpriority="high" width="98" height="98" />
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <!-- Logo shown only in mobile overlay -->
+                    <li class="nav-mobile-logo-item">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-mobile-logo"
+                            loading="lazy" width="98" height="98" />
+                    </li>
+                    <li><a href="/" class="nav-link" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" class="nav-link" data-nav="nav.about">About</a></li>
+                    <li><a href="/#tours" class="nav-link" data-nav="nav.tours">Tours</a></li>
+                    <li><a href="/#destinations" class="nav-link" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#transfer" class="nav-link" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" class="nav-link" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" class="nav-link" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" class="nav-link active" data-nav="nav.blog">Blog</a></li>
+                </ul>
+                <!-- ── Language Switcher ── -->
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+                        <img src="../assets/images/languages/vietnam.webp" alt="VI" class="lang-flag" id="langFlagActive" /
+                            decoding="async" loading="lazy" width="39" height="39">
+                        <span class="lang-code" id="langCodeActive">VI</span>
+                        <i class="fas fa-chevron-down lang-arrow" id="langArrow"></i>
+                    </button>
+                    <ul class="lang-dropdown" id="langDropdown" role="listbox">
+                        <li class="lang-option active" data-lang="vi" data-flag="../assets/images/languages/vietnam.webp"
+                            data-label="VI" role="option">
+                            <img src="../assets/images/languages/vietnam.webp" alt="Vietnam" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Tiếng Việt</span>
+                        </li>
+                        <li class="lang-option" data-lang="en" data-flag="../assets/images/languages/usa.webp"
+                            data-label="EN" role="option">
+                            <img src="../assets/images/languages/usa.webp" alt="English" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>English</span>
+                        </li>
+                        <li class="lang-option" data-lang="ru" data-flag="../assets/images/languages/russia.webp"
+                            data-label="RU" role="option">
+                            <img src="../assets/images/languages/russia.webp" alt="Русский" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Русский</span>
+                        </li>
+                        <li class="lang-option" data-lang="zh" data-flag="../assets/images/languages/china.webp"
+                            data-label="ZH" role="option">
+                            <img src="../assets/images/languages/china.webp" alt="中文" class="lang-flag" / decoding="async"
+                                loading="lazy" width="39" height="39">
+                            <span>中文</span>
+                        </li>
+                        <li class="lang-option" data-lang="ko" data-flag="../assets/images/languages/south-korea.webp"
+                            data-label="KO" role="option">
+                            <img src="../assets/images/languages/south-korea.webp" alt="한국어" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>한국어</span>
+                        </li>
+                        <li class="lang-option" data-lang="de" data-flag="../assets/images/languages/germany.webp"
+                            data-label="DE" role="option">
+                            <img src="../assets/images/languages/germany.webp" alt="Deutsch" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Deutsch</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="/#tours" class="btn btn-gold nav-cta" data-nav="nav.bookNow">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <section class="article-hero">
+        <div class="article-wrap">
+            <a class="article-back" href="/blog" data-ui="back">← Tất cả bài viết</a>
+            <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-12">12/12/2026</time></div>
+            <h1 id="articleTitle">Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng</h1>
+        </div>
+    </section>
+    <main class="blog-main article-main">
+        <article class="article-wrap">
+            <img class="article-cover" src="../assets/images/blog/lang-chai-cover.webp" alt="Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng" fetchpriority="high">
+            <div class="article-body" id="articleBody"><p><strong>Làng chài Mũi Né</strong> nằm ở cuối đường Huỳnh Thúc Kháng, nơi vịnh biển cong ôm lấy hàng trăm chiếc thuyền thúng tròn đủ màu sắc — xanh, đỏ, vàng — neo đậu san sát mặt nước. Đây là một trong những hình ảnh biểu tượng của Mũi Né và là điểm dừng không thể thiếu trong tour Jeep buổi sáng.</p><figure><img src="../assets/images/blog/lang-chai-1.webp" alt="Thuyền cá và thuyền thúng neo đậu kín vịnh Mũi Né (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Thuyền cá và thuyền thúng neo đậu kín vịnh Mũi Né (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Chợ hải sản buổi sớm</h2><p>Nhịp sống làng chài bắt đầu từ <strong>4:30–5:00 sáng</strong>, khi thuyền đánh bắt đêm trở về. Ngư dân chèo thuyền thúng chở cá, mực, ghẹ, sò điệp vào bờ; phụ nữ ngồi phân loại, cân ký ngay trên bãi cát; thương lái chờ sẵn để chở hải sản đi Phan Thiết và Sài Gòn. Đến khoảng <strong>6:00–7:30</strong> là lúc chợ đông vui và nhiều hải sản nhất, ánh sáng buổi sớm cũng đẹp nhất để chụp ảnh. Sau 9:00 chợ thưa dần, chỉ còn thuyền neo đậu yên ả.</p><h2>Xem gì ở làng chài?</h2><ul><li><strong>Toàn cảnh vịnh:</strong> đứng trên đường ven biển phía trên làng, bạn thu trọn khung cảnh thuyền thúng đủ màu — góc chụp đẹp nhất.</li><li><strong>Chợ cá trên cát:</strong> xuống tận bãi xem phân loại hải sản, ngư dân vá lưới, sửa thuyền thúng quét dầu rái.</li><li><strong>Ăn sáng:</strong> các quán nhỏ ven đường bán bánh canh chả cá, bún cá tươi vừa cập bến với giá rất bình dân.</li></ul><figure><img src="../assets/images/blog/lang-chai-2.webp" alt="Thuyền cá trở về bến trong nắng sớm (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Thuyền cá trở về bến trong nắng sớm (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Mua hải sản tươi đúng giá</h2><p>Nếu muốn mua hải sản về nhờ resort chế biến, hãy hỏi giá vài sạp trước khi mua, cân kiểm tra tại chỗ và chọn hải sản còn sống, mắt trong, mang đỏ. Ghẹ, mực ống, sò điệp và cá bớp là những món đáng mua nhất ở Mũi Né. Nhớ thỏa thuận phí chế biến với nhà hàng trước. Tránh mua vào lúc chợ sắp tan vì hải sản đã để lâu ngoài nắng.</p><h2>Kết hợp lịch trình</h2><p>Làng chài nằm giữa Suối Tiên và đồi cát đỏ nên rất tiện ghé trong <a href="/#tours">tour Jeep 04:30</a> sau khi ngắm bình minh đồi cát trắng, hoặc tour 13:30 trước khi lên đồi cát đỏ ngắm hoàng hôn. Tour riêng <strong>500.000₫/xe</strong>, ghép <strong>150.000₫/người</strong>. Nếu tự đi, bạn gửi xe trên đường Huỳnh Thúc Kháng rồi đi bộ xuống bãi.</p></div>
+            <div class="article-cta">
+                <h3 data-ui="ctaTitle">Sẵn sàng khám phá Mũi Né?</h3>
+                <p data-ui="ctaText">Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.</p>
+                <a href="/#tours" data-ui="ctaBtn">Đặt Tour Ngay</a>
+            </div>
+        </article>
+        <section class="blog-related">
+            <h2 data-ui="related">Bài viết liên quan</h2>
+            <div class="blog-grid" id="relatedGrid">
+            <a class="blog-card" href="/blog/doi-cat-do-mui-ne-hoang-hon-truot-cat">
+                <img src="../assets/images/blog/doi-cat-do-cover.webp" alt="Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+                    <h2>Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát</h2>
+                    <p>Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/suoi-tien-mui-ne-loi-suoi-cat-do">
+                <img src="../assets/images/blog/suoi-tien-cover.webp" alt="Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+                    <h2>Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá</h2>
+                    <p>Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/thap-po-sah-inu-di-tich-cham-phan-thiet">
+                <img src="../assets/images/blog/po-sah-inu-cover.webp" alt="Tháp Pô Sah Inư: Di Tích Chăm Cổ Giữa Phan Thiết" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Văn hóa</span><time datetime="2026-12-12">12/12/2026</time></div>
+                    <h2>Tháp Pô Sah Inư: Di Tích Chăm Cổ Giữa Phan Thiết</h2>
+                    <p>Cụm tháp Chăm hơn 1.200 năm tuổi trên đồi Bà Nài, nơi thờ công chúa Pô Sah Inư. Lịch sử, kiến trúc gạch nung độc đáo và cách ghé thăm kết hợp tour Mũi Né.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-top-bar"></div>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo-link">
+                    <div class="footer-logo-text">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="footer-logo-img"
+                            loading="lazy" width="60" height="60" />
+                        <span class="footer-logo-name">MR. BEN</span>
+                        <span class="footer-logo-sub">JEEP TOURS</span>
+                    </div>
+                </a>
+                <div class="footer-divider"></div>
+                <p data-nav="footer.desc">Your premier partner for luxury off-road adventures across the stunning
+                    landscapes of Mũi Né and Phan Thiết, Vietnam.</p>
+                <div class="social-links">
+                    <a href="https://www.tripadvisor.com/Attraction_Review-g298086-d34263740-Reviews-Mr_Ben_Jeep_Tours_Mui_Ne-Phan_Thiet_Binh_Thuan_Province.html"
+                        target="_blank" rel="nofollow noopener noreferrer" aria-label="Tripadvisor"><span class="fa-icon-wrapper"
+                            style="display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em;"><svg
+                                fill="currentColor" width="1em" height="1em" style="display: block;" role="img"
+                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <title>Tripadvisor</title>
+                                <path
+                                    d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z" />
+                            </svg></span></a>
+                    <a href="https://www.facebook.com/binh.jeep" target="_blank" rel="nofollow noopener noreferrer" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@mr.ben.jeep.tour" target="_blank" rel="nofollow noopener noreferrer" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://zalo.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="Zalo"><span
+                            class="zalo-iconn">Z</span></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-nav="footer.quickLinks">Quick Links</h3>
+                <ul>
+                    <li><a href="/" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" data-nav="nav.about">About Us</a></li>
+                    <li><a href="/#destinations" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#tours" data-nav="nav.tours">Our Tours</a></li>
+                    <li><a href="/#transfer" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" data-nav="nav.blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 data-nav="footer.contactInfo">Contact Info</h3>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-building"></i> <strong class="footer-brand-name">Mr. Ben Jeep Tours Mũi Né - Booking Jeep Tours Luxury</strong></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/7CF1KAZfZNa7NjnP6"
+                            target="_blank" rel="noopener noreferrer">329 Nguyễn Đình Chiểu, Mũi Né, Phan Thiết, Lâm Đồng</a></li>
+                    <li><i class="fas fa-phone-alt"></i><a href="tel:+84913140196">+84 913 140 196</a></li>
+                    <li><i class="fas fa-clock"></i> <span data-nav="footer.hours">Mở cửa 24/7 (Cả ngày &amp; Đêm)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="footer-map">
+                <h3 data-nav="footer.findUs">Find Us</h3>
+                <div class="footer-map-wrap">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.2!2d108.2423205!3d10.9546982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31768f003792ad01%3A0x3fbd5b9fe044b996!2sMr.%20Ben%20Jeep%20Tours%20M%C5%A9i%20N%C3%A9%20-%20Booking%20Jeep%20Tours%20Luxury!5e0!3m2!1svi!2svn!4v1700000000000"
+                        width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Mr. Ben Jeep Tours Mũi Né - Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                <span data-nav="footer.copy">© 2026 Mr. Ben Jeep Tours. Designed and developed by</span>
+                <a href="https://vochicuong.is-a.dev" target="_blank" class="gold-text"
+                    style="font-weight: 600; text-decoration: none;">Võ Chí Cường</a>
+            </p>
+        </div>
+    </footer>
+    <script>
+        var ARTICLE = {"title":{"vi":"Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm & Thuyền Thúng","en":"Mui Ne Fishing Village: Dawn Seafood Market & Basket Boats","ru":"Рыбацкая деревня Муй Не: утренний рынок и лодки-корзины","zh":"美奈渔村：清晨海鲜市场与簸箕船","ko":"무이네 어촌 마을: 새벽 수산시장과 바구니배","de":"Fischerdorf Mui Ne: Fischmarkt im Morgengrauen & Korbboote"},"body":{"vi":"<p><strong>Làng chài Mũi Né</strong> nằm ở cuối đường Huỳnh Thúc Kháng, nơi vịnh biển cong ôm lấy hàng trăm chiếc thuyền thúng tròn đủ màu sắc — xanh, đỏ, vàng — neo đậu san sát mặt nước. Đây là một trong những hình ảnh biểu tượng của Mũi Né và là điểm dừng không thể thiếu trong tour Jeep buổi sáng.</p><figure><img src=\"../assets/images/blog/lang-chai-1.webp\" alt=\"Thuyền cá và thuyền thúng neo đậu kín vịnh Mũi Né (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Thuyền cá và thuyền thúng neo đậu kín vịnh Mũi Né (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Chợ hải sản buổi sớm</h2><p>Nhịp sống làng chài bắt đầu từ <strong>4:30–5:00 sáng</strong>, khi thuyền đánh bắt đêm trở về. Ngư dân chèo thuyền thúng chở cá, mực, ghẹ, sò điệp vào bờ; phụ nữ ngồi phân loại, cân ký ngay trên bãi cát; thương lái chờ sẵn để chở hải sản đi Phan Thiết và Sài Gòn. Đến khoảng <strong>6:00–7:30</strong> là lúc chợ đông vui và nhiều hải sản nhất, ánh sáng buổi sớm cũng đẹp nhất để chụp ảnh. Sau 9:00 chợ thưa dần, chỉ còn thuyền neo đậu yên ả.</p><h2>Xem gì ở làng chài?</h2><ul><li><strong>Toàn cảnh vịnh:</strong> đứng trên đường ven biển phía trên làng, bạn thu trọn khung cảnh thuyền thúng đủ màu — góc chụp đẹp nhất.</li><li><strong>Chợ cá trên cát:</strong> xuống tận bãi xem phân loại hải sản, ngư dân vá lưới, sửa thuyền thúng quét dầu rái.</li><li><strong>Ăn sáng:</strong> các quán nhỏ ven đường bán bánh canh chả cá, bún cá tươi vừa cập bến với giá rất bình dân.</li></ul><figure><img src=\"../assets/images/blog/lang-chai-2.webp\" alt=\"Thuyền cá trở về bến trong nắng sớm (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Thuyền cá trở về bến trong nắng sớm (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Mua hải sản tươi đúng giá</h2><p>Nếu muốn mua hải sản về nhờ resort chế biến, hãy hỏi giá vài sạp trước khi mua, cân kiểm tra tại chỗ và chọn hải sản còn sống, mắt trong, mang đỏ. Ghẹ, mực ống, sò điệp và cá bớp là những món đáng mua nhất ở Mũi Né. Nhớ thỏa thuận phí chế biến với nhà hàng trước. Tránh mua vào lúc chợ sắp tan vì hải sản đã để lâu ngoài nắng.</p><h2>Kết hợp lịch trình</h2><p>Làng chài nằm giữa Suối Tiên và đồi cát đỏ nên rất tiện ghé trong <a href=\"/#tours\">tour Jeep 04:30</a> sau khi ngắm bình minh đồi cát trắng, hoặc tour 13:30 trước khi lên đồi cát đỏ ngắm hoàng hôn. Tour riêng <strong>500.000₫/xe</strong>, ghép <strong>150.000₫/người</strong>. Nếu tự đi, bạn gửi xe trên đường Huỳnh Thúc Kháng rồi đi bộ xuống bãi.</p>","en":"<p><strong>Mui Ne fishing village</strong> sits at the end of Huynh Thuc Khang street, where the curved bay shelters hundreds of round basket boats in blue, red and yellow anchored side by side. It is one of Mui Ne's iconic sights and an essential stop on the morning Jeep tour.</p><figure><img src=\"../assets/images/blog/lang-chai-1.webp\" alt=\"Fishing boats and basket boats filling Mui Ne bay (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Fishing boats and basket boats filling Mui Ne bay (Photo: Wikimedia Commons)</figcaption></figure><h2>The dawn seafood market</h2><p>Village life starts at <strong>4:30–5:00 AM</strong> when the night fishing boats return. Fishermen paddle basket boats loaded with fish, squid, crabs and scallops ashore; women sort and weigh the catch right on the sand; traders wait to truck seafood to Phan Thiet and Saigon. Around <strong>6:00–7:30</strong> the market is busiest, the selection widest and the early light best for photos. After 9:00 it winds down to quietly anchored boats.</p><h2>What to see</h2><ul><li><strong>Bay panorama:</strong> from the coastal road above the village you get the full view of colourful basket boats — the best photo angle.</li><li><strong>Beach market:</strong> walk down to watch sorting, net mending and basket-boat repairs.</li><li><strong>Breakfast:</strong> small roadside stalls serve fish-cake noodle soup with just-landed fish at local prices.</li></ul><figure><img src=\"../assets/images/blog/lang-chai-2.webp\" alt=\"Fishing boats returning in the early sun (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Fishing boats returning in the early sun (Photo: Wikimedia Commons)</figcaption></figure><h2>Buying seafood at fair prices</h2><p>Ask prices at a few stalls before buying, check the scales and choose live seafood with clear eyes and red gills. Blue crabs, squid, scallops and cobia are Mui Ne's best buys. Agree the cooking fee with your restaurant first, and avoid buying as the market closes when seafood has sat in the sun.</p><h2>Combine your itinerary</h2><p>The village lies between Fairy Stream and the Red Dunes, perfect on the <a href=\"/#tours\">04:30 Jeep tour</a> after White Dunes sunrise, or the 13:30 tour before Red Dunes sunset. Private <strong>500,000₫ per Jeep</strong>, group <strong>150,000₫ per person</strong>.</p>","ru":"<p><strong>Рыбацкая деревня Муй Не</strong> находится в конце улицы Хюинь Тхук Кханг, где изогнутая бухта укрывает сотни круглых лодок-корзин синего, красного и жёлтого цвета. Это один из символов Муй Не и обязательная остановка утреннего джип-тура.</p><figure><img src=\"../assets/images/blog/lang-chai-1.webp\" alt=\"Рыбацкие лодки и лодки-корзины в бухте Муй Не (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Рыбацкие лодки и лодки-корзины в бухте Муй Не (Фото: Wikimedia Commons)</figcaption></figure><h2>Утренний рыбный рынок</h2><p>Жизнь деревни начинается в <strong>4:30–5:00 утра</strong>, когда возвращаются ночные рыбаки. Они привозят на лодках-корзинах рыбу, кальмаров, крабов и гребешков; женщины сортируют улов прямо на песке; торговцы ждут, чтобы увезти морепродукты в Фантьет и Сайгон. Около <strong>6:00–7:30</strong> рынок самый оживлённый, а свет — лучший для фото. После 9:00 остаются лишь тихо стоящие лодки.</p><h2>Что посмотреть</h2><ul><li><strong>Панорама бухты:</strong> с прибрежной дороги над деревней открывается лучший вид на разноцветные лодки.</li><li><strong>Рынок на песке:</strong> спуститесь посмотреть сортировку, починку сетей и лодок.</li><li><strong>Завтрак:</strong> маленькие кафе у дороги подают суп с рыбными котлетами из только что пойманной рыбы.</li></ul><figure><img src=\"../assets/images/blog/lang-chai-2.webp\" alt=\"Рыбацкие лодки возвращаются в утреннем солнце (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Рыбацкие лодки возвращаются в утреннем солнце (Фото: Wikimedia Commons)</figcaption></figure><h2>Как купить морепродукты по честной цене</h2><p>Спросите цены в нескольких местах, проверяйте весы и выбирайте живые морепродукты с ясными глазами. Лучшие покупки Муй Не — голубые крабы, кальмары, гребешки и кобия. Заранее договоритесь о плате за приготовление в ресторане.</p><h2>Маршрут</h2><p>Деревня находится между Ручьём Фей и Красными дюнами и идеально вписывается в <a href=\"/#tours\">джип-тур в 04:30</a> или 13:30. Частный — <strong>500 000₫ за джип</strong>, групповой — <strong>150 000₫ с человека</strong>.</p>","zh":"<p><strong>美奈渔村</strong>位于黄叔抗街尽头，弯曲的海湾里停泊着数百艘蓝、红、黄各色的圆形簸箕船。这是美奈的标志性景观之一，也是清晨吉普之旅的必停站点。</p><figure><img src=\"../assets/images/blog/lang-chai-1.webp\" alt=\"渔船与簸箕船布满美奈湾（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>渔船与簸箕船布满美奈湾（图片：Wikimedia Commons）</figcaption></figure><h2>清晨海鲜市场</h2><p>渔村的生活从<strong>凌晨4:30–5:00</strong>开始，夜捕渔船陆续归港。渔民划着簸箕船把鱼、鱿鱼、螃蟹和扇贝运上岸；妇女在沙滩上分拣称重；商贩等着把海鲜运往潘切和西贡。<strong>6:00–7:30</strong>市场最热闹、品种最全，晨光也最适合拍照。9:00后市场渐散，只剩静静停泊的船只。</p><h2>看什么</h2><ul><li><strong>海湾全景：</strong>站在渔村上方的滨海公路，可俯瞰五彩簸箕船，是最佳拍摄角度。</li><li><strong>沙滩市场：</strong>下到滩上看分拣海鲜、补网和修船。</li><li><strong>早餐：</strong>路边小摊卖刚上岸鲜鱼做的鱼饼面，价格亲民。</li></ul><figure><img src=\"../assets/images/blog/lang-chai-2.webp\" alt=\"晨光中归港的渔船（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>晨光中归港的渔船（图片：Wikimedia Commons）</figcaption></figure><h2>买海鲜不吃亏</h2><p>先问几家价格，现场复称，挑选活鲜、眼睛清亮、鳃红的海鲜。蓝蟹、鱿鱼、扇贝和军曹鱼是美奈最值得买的。先与餐厅谈好加工费，避免在收市时买晒久了的海鲜。</p><h2>行程搭配</h2><p>渔村位于仙女溪与红沙丘之间，适合在<a href=\"/#tours\">04:30吉普之旅</a>看完白沙丘日出后顺访，或13:30行程中前往红沙丘前停留。包车<strong>500,000₫/辆</strong>，拼团<strong>150,000₫/人</strong>。</p>","ko":"<p><strong>무이네 어촌 마을</strong>은 후인툭캉 거리 끝에 있으며, 굽은 만 안에 파랑·빨강·노랑의 둥근 바구니배 수백 척이 정박해 있습니다. 무이네의 상징적인 풍경이자 아침 지프 투어의 필수 코스입니다.</p><figure><img src=\"../assets/images/blog/lang-chai-1.webp\" alt=\"무이네 만을 가득 메운 어선과 바구니배 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>무이네 만을 가득 메운 어선과 바구니배 (사진: Wikimedia Commons)</figcaption></figure><h2>새벽 수산시장</h2><p>마을의 하루는 야간 어선이 돌아오는 <strong>새벽 4:30–5:00</strong>에 시작됩니다. 어부들이 생선·오징어·게·가리비를 바구니배로 실어 나르고, 여성들이 모래 위에서 분류·계량하며, 상인들은 해산물을 판티엣과 사이공으로 보낼 준비를 합니다. <strong>6:00–7:30</strong>이 가장 붐비고 종류도 많으며 사진 빛도 가장 좋습니다. 9:00 이후에는 조용히 정박한 배만 남습니다.</p><h2>볼거리</h2><ul><li><strong>만 파노라마:</strong> 마을 위 해안 도로에서 알록달록한 바구니배 전경을 한눈에 — 최고의 촬영 포인트.</li><li><strong>모래사장 시장:</strong> 내려가서 분류, 그물 손질, 배 수리를 구경하세요.</li><li><strong>아침 식사:</strong> 길가 작은 가게에서 갓 잡은 생선으로 만든 어묵 국수를 저렴하게 맛볼 수 있습니다.</li></ul><figure><img src=\"../assets/images/blog/lang-chai-2.webp\" alt=\"이른 햇살 속 귀항하는 어선 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>이른 햇살 속 귀항하는 어선 (사진: Wikimedia Commons)</figcaption></figure><h2>해산물 구입 팁</h2><p>몇 곳에서 가격을 묻고 저울을 확인하며, 살아 있고 눈이 맑은 해산물을 고르세요. 꽃게, 오징어, 가리비, 코비아가 무이네의 대표 품목입니다. 식당 조리비를 먼저 합의하고, 해가 오래 쬔 마감 무렵 구매는 피하세요.</p><h2>일정 연계</h2><p>어촌은 요정의 샘과 레드 듄 사이에 있어 <a href=\"/#tours\">04:30 지프 투어</a>나 13:30 투어에 넣기 좋습니다. 프라이빗 <strong>500,000₫/대</strong>, 그룹 <strong>150,000₫/인</strong>.</p>","de":"<p>Das <strong>Fischerdorf Mui Ne</strong> liegt am Ende der Huynh-Thuc-Khang-Straße, wo die geschwungene Bucht Hunderte runder Korbboote in Blau, Rot und Gelb beherbergt. Es ist eines der Wahrzeichen von Mui Ne und ein Pflichtstopp der morgendlichen Jeep-Tour.</p><figure><img src=\"../assets/images/blog/lang-chai-1.webp\" alt=\"Fischer- und Korbboote in der Bucht von Mui Ne (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Fischer- und Korbboote in der Bucht von Mui Ne (Foto: Wikimedia Commons)</figcaption></figure><h2>Der Fischmarkt im Morgengrauen</h2><p>Das Dorfleben beginnt um <strong>4:30–5:00 Uhr</strong>, wenn die Nachtfischer zurückkehren. Sie bringen Fisch, Tintenfisch, Krabben und Jakobsmuscheln in Korbbooten an Land; Frauen sortieren den Fang direkt im Sand; Händler warten auf den Transport nach Phan Thiet und Saigon. Um <strong>6:00–7:30 Uhr</strong> ist der Markt am lebendigsten und das Licht am schönsten. Nach 9:00 Uhr bleiben nur still ankernde Boote.</p><h2>Was es zu sehen gibt</h2><ul><li><strong>Bucht-Panorama:</strong> Von der Küstenstraße über dem Dorf sehen Sie alle bunten Korbboote — der beste Fotopunkt.</li><li><strong>Strandmarkt:</strong> Gehen Sie hinunter und beobachten Sie Sortieren, Netzeflicken und Bootsreparaturen.</li><li><strong>Frühstück:</strong> Kleine Stände servieren Fischkuchen-Nudelsuppe aus fangfrischem Fisch zu lokalen Preisen.</li></ul><figure><img src=\"../assets/images/blog/lang-chai-2.webp\" alt=\"Fischerboote kehren in der Morgensonne zurück (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Fischerboote kehren in der Morgensonne zurück (Foto: Wikimedia Commons)</figcaption></figure><h2>Fair einkaufen</h2><p>Fragen Sie an mehreren Ständen nach Preisen, prüfen Sie die Waage und wählen Sie lebende Ware mit klaren Augen. Blaukrabben, Tintenfisch, Jakobsmuscheln und Cobia sind die besten Käufe. Vereinbaren Sie die Zubereitungsgebühr im Restaurant vorher.</p><h2>Route</h2><p>Das Dorf liegt zwischen Fairy Stream und Roten Dünen und passt perfekt in die <a href=\"/#tours\">Jeep-Tour um 04:30</a> oder 13:30 Uhr. Privat <strong>500.000₫ pro Jeep</strong>, Gruppe <strong>150.000₫ pro Person</strong>.</p>"}};
+        var RELATED = [{"slug":"doi-cat-do-mui-ne-hoang-hon-truot-cat","date":"2026-12-13","cover":"assets/images/blog/doi-cat-do-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn & Trượt Cát","en":"Red Sand Dunes Mui Ne: Sunset Views & Sand Sliding","ru":"Красные дюны Муй Не: закат и катание с дюн","zh":"美奈红沙丘：赏日落与滑沙全攻略","ko":"무이네 레드 샌드듄: 일몰과 샌드 슬라이딩","de":"Rote Sanddünen Mui Ne: Sonnenuntergang & Sandrutschen"},"excerpt":{"vi":"Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep.","en":"Minutes from central Mui Ne, the Red Sand Dunes glow burnt-orange at sunset. Sand-sliding tips, the best time to go and how to combine it with a Jeep tour.","ru":"Красные дюны в нескольких минутах от центра Муй Не особенно красивы на закате. Советы по катанию с дюн, лучшее время и сочетание с джип-туром.","zh":"红沙丘距美奈中心仅几分钟，日落时沙面染成橙红色最美。滑沙技巧、最佳时间与吉普之旅搭配指南。","ko":"무이네 중심에서 몇 분 거리, 일몰에 주황빛으로 물드는 레드 샌드듄. 샌드 슬라이딩 팁과 최적의 시간, 지프 투어 연계 방법.","de":"Wenige Minuten vom Zentrum entfernt glühen die Roten Dünen bei Sonnenuntergang. Tipps zum Sandrutschen, beste Zeit und Kombination mit der Jeep-Tour."}},{"slug":"suoi-tien-mui-ne-loi-suoi-cat-do","date":"2026-12-13","cover":"assets/images/blog/suoi-tien-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá","en":"Fairy Stream Mui Ne: Walking the Red-Sand Canyon","ru":"Ручей Фей в Муй Не: прогулка по красному каньону","zh":"美奈仙女溪：赤脚漫步红沙峡谷","ko":"무이네 요정의 샘: 붉은 모래 협곡 산책","de":"Fairy Stream Mui Ne: Wanderung durch den roten Canyon"},"excerpt":{"vi":"Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.","en":"Fairy Stream is a shallow stream winding between red sand walls and white limestone cliffs behind Ham Tien. When to go, what to wear and tips for the walk.","ru":"Ручей Фей — мелкий ручей между красными песчаными стенами и белыми известняковыми скалами за Хам Тьен. Когда ехать и что надеть.","zh":"仙女溪是咸进度假区后方一条在红沙壁与白色石灰岩崖之间蜿蜒的浅溪。何时去、穿什么鞋、注意事项一览。","ko":"요정의 샘은 함티엔 리조트 뒤편, 붉은 모래 절벽과 흰 석회암 사이를 흐르는 얕은 개울입니다. 방문 시간과 신발, 주의사항을 정리했습니다.","de":"Der Fairy Stream ist ein flacher Bach zwischen roten Sandwänden und weißen Kalkklippen hinter Ham Tien. Beste Zeit, Schuhwerk und Tipps."}},{"slug":"thap-po-sah-inu-di-tich-cham-phan-thiet","date":"2026-12-12","cover":"assets/images/blog/po-sah-inu-cover.webp","tag":"Văn hóa","title":{"vi":"Tháp Pô Sah Inư: Di Tích Chăm Cổ Giữa Phan Thiết","en":"Po Sah Inu Towers: Ancient Cham Heritage in Phan Thiet","ru":"Башни По Сах Ину: древнее наследие чамов в Фантьете","zh":"婆沙努塔：潘切古老的占婆遗迹","ko":"포사인 탑: 판티엣의 고대 참파 유적","de":"Po-Sah-Inu-Türme: Altes Cham-Erbe in Phan Thiet"},"excerpt":{"vi":"Cụm tháp Chăm hơn 1.200 năm tuổi trên đồi Bà Nài, nơi thờ công chúa Pô Sah Inư. Lịch sử, kiến trúc gạch nung độc đáo và cách ghé thăm kết hợp tour Mũi Né.","en":"A Cham tower complex over 1,200 years old on Ba Nai hill, honouring Princess Po Sah Inu. Its history, unique fired-brick architecture and how to visit from Mui Ne.","ru":"Комплекс чамских башен возрастом более 1200 лет на холме Ба Най в честь принцессы По Сах Ину. История, архитектура и как посетить из Муй Не.","zh":"巴奈山丘上逾1200年历史的占婆塔群，供奉婆沙努公主。历史、独特的烧砖建筑与从美奈前往的方式。","ko":"바나이 언덕 위 1,200년 넘는 역사의 참파 탑군, 포사인 공주를 기리는 곳. 역사와 독특한 벽돌 건축, 무이네에서 방문하는 방법.","de":"Ein über 1.200 Jahre alter Cham-Turmkomplex auf dem Ba-Nai-Hügel zu Ehren von Prinzessin Po Sah Inu. Geschichte, Backsteinarchitektur und Besuch ab Mui Ne."}}];
+    </script>
+    <script>
+        var BLOG_UI = {"vi":{"blog":"Blog","home":"Trang Chủ","tours":"Jeep Tours","dest":"Điểm Đến","contact":"Liên Hệ","heading":"Blog Mr. Ben","sub":"Kinh nghiệm du lịch Mũi Né, tour Jeep và xe đưa đón — chia sẻ từ đội ngũ địa phương.","readMore":"Đọc tiếp","related":"Bài viết liên quan","back":"← Tất cả bài viết","ctaTitle":"Sẵn sàng khám phá Mũi Né?","ctaText":"Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.","ctaBtn":"Đặt Tour Ngay"},"en":{"blog":"Blog","home":"Home","tours":"Jeep Tours","dest":"Destinations","contact":"Contact","heading":"Mr. Ben Blog","sub":"Mui Ne travel tips, Jeep tours and transfers — from our local team.","readMore":"Read more","related":"Related articles","back":"← All articles","ctaTitle":"Ready to explore Mui Ne?","ctaText":"Book a sunrise Jeep tour or airport transfer — fast confirmation via WhatsApp/Zalo.","ctaBtn":"Book a Tour"},"ru":{"blog":"Блог","home":"Главная","tours":"Джип-туры","dest":"Направления","contact":"Контакты","heading":"Блог Mr. Ben","sub":"Советы по Муй Не, джип-туры и трансферы от местной команды.","readMore":"Читать далее","related":"Похожие статьи","back":"← Все статьи","ctaTitle":"Готовы исследовать Муй Не?","ctaText":"Забронируйте джип-тур на рассвете или трансфер — быстрое подтверждение в WhatsApp/Zalo.","ctaBtn":"Забронировать тур"},"zh":{"blog":"博客","home":"首页","tours":"吉普之旅","dest":"目的地","contact":"联系我们","heading":"Mr. Ben 博客","sub":"美奈旅行贴士、吉普之旅与接送服务——来自本地团队的分享。","readMore":"阅读更多","related":"相关文章","back":"← 全部文章","ctaTitle":"准备好探索美奈了吗？","ctaText":"预订日出吉普之旅或机场接送——通过 WhatsApp/Zalo 快速确认。","ctaBtn":"立即预订"},"ko":{"blog":"블로그","home":"홈","tours":"지프 투어","dest":"여행지","contact":"연락처","heading":"Mr. Ben 블로그","sub":"무이네 여행 팁, 지프 투어와 픽업 서비스 — 현지 팀의 이야기.","readMore":"더 읽기","related":"관련 글","back":"← 모든 글","ctaTitle":"무이네를 탐험할 준비 되셨나요?","ctaText":"일출 지프 투어나 공항 픽업을 예약하세요 — WhatsApp/Zalo로 빠른 확인.","ctaBtn":"투어 예약하기"},"de":{"blog":"Blog","home":"Start","tours":"Jeep-Touren","dest":"Ziele","contact":"Kontakt","heading":"Mr. Ben Blog","sub":"Reisetipps für Mui Ne, Jeep-Touren und Transfers — von unserem lokalen Team.","readMore":"Weiterlesen","related":"Ähnliche Artikel","back":"← Alle Artikel","ctaTitle":"Bereit, Mui Ne zu entdecken?","ctaText":"Buchen Sie eine Jeep-Tour zum Sonnenaufgang oder einen Flughafentransfer — schnelle Bestätigung per WhatsApp/Zalo.","ctaBtn":"Tour buchen"}};
+        var NAV_UI = {"vi":{"nav.home":"Trang Chủ","nav.about":"Giới Thiệu","nav.destinations":"Điểm Đến","nav.tours":"Jeep Tours","nav.gallery":"Thư Viện","nav.contact":"Liên Hệ","nav.blog":"Blog","nav.bookNow":"Đặt Ngay","footer.desc":"Đối tác hàng đầu cho các chuyến phưu lưu cao cấp qua những cảnh quan tuyệt đẹp của Mũi Né và Phan Thiết, Việt Nam.","footer.quickLinks":"Liên Kết Nhanh","footer.contactInfo":"Thông Tin Liên Hệ","footer.hours":"Mở cửa 24/7 (Cả ngày & Đêm)","footer.findUs":"Tìm Chúng Tôi","footer.copy":"© 2026 Mr. Ben Jeep Tours. Thiết kế và phát triển bởi","nav.transfer":"Xe Đưa Đón"},"en":{"nav.home":"Home","nav.about":"About","nav.destinations":"Destinations","nav.tours":"Jeep Tours","nav.gallery":"Gallery","nav.contact":"Contact","nav.blog":"Blog","nav.bookNow":"Book Now","footer.desc":"Your premier partner for luxury off-road adventures across the stunning landscapes of Mũi Né and Phan Thiết, Vietnam.","footer.quickLinks":"Quick Links","footer.contactInfo":"Contact Info","footer.hours":"Open 24/7 (All Day & Night)","footer.findUs":"Find Us","footer.copy":"© 2026 Mr. Ben Jeep Tours. Designed and developed by","nav.transfer":"Transfer"},"ru":{"nav.home":"Главная","nav.about":"О Нас","nav.destinations":"Направления","nav.tours":"Джип-туры","nav.gallery":"Галерея","nav.contact":"Контакты","nav.blog":"Блог","nav.bookNow":"Забронировать","footer.desc":"Ваш главный партнёр для премиумных внедорожных приключений по живописным пейзажам Муй Не и Фан Тхиет.","footer.quickLinks":"Быстрые Ссылки","footer.contactInfo":"Контактная Информация","footer.hours":"Круглосуточно 24/7 (День и ночь)","footer.findUs":"Найти Нас","footer.copy":"© 2026 Mr. Ben Jeep Tours. Дизайн и разработка:","nav.transfer":"Трансфер"},"zh":{"nav.home":"首页","nav.about":"关于我们","nav.destinations":"目的地","nav.tours":"吉普游","nav.gallery":"照片集","nav.contact":"联系我们","nav.blog":"博客","nav.bookNow":"立即预订","footer.desc":"您高端越野决驾的首选伴侣，带您领略美奈和藩切绺丽的自然风光。","footer.quickLinks":"快速链接","footer.contactInfo":"联系信息","footer.hours":"24/7全天候开放（白昼与黑夜）","footer.findUs":"找到我们","footer.copy":"© 2026 Mr. Ben Jeep Tours. 设计与开发：","nav.transfer":"专车接送"},"ko":{"nav.home":"홈","nav.about":"소개","nav.destinations":"여행지","nav.tours":"지프 투어","nav.gallery":"갤러리","nav.contact":"연락처","nav.blog":"블로그","nav.bookNow":"지금 예약","footer.desc":"무이네와 판티엣의 화려한 자연 환경을 다루는 프리미엄 투어의 비즈니스 파트너.","footer.quickLinks":"빠른 링크","footer.contactInfo":"연락체","footer.hours":"24/7 연중무휴 (주야간 운영)","footer.findUs":"위치 찾기","footer.copy":"© 2026 Mr. Ben Jeep Tours. 디자인 및 개발:","nav.transfer":"공항 픽업"},"de":{"nav.home":"Start","nav.about":"Über Uns","nav.destinations":"Reiseziele","nav.tours":"Jeep-Touren","nav.gallery":"Galerie","nav.contact":"Kontakt","nav.blog":"Blog","nav.bookNow":"Jetzt Buchen","footer.desc":"Ihr Premium-Partner für Geländeabenteuer durch die atemberaubenden Landschaften von Mũi Né und Phan Thiết.","footer.quickLinks":"Schnelllinks","footer.contactInfo":"Kontaktinformationen","footer.hours":"Rund um die Uhr geöffnet 24/7 (Tag & Nacht)","footer.findUs":"Finden Sie Uns","footer.copy":"© 2026 Mr. Ben Jeep Tours. Entworfen und entwickelt von","nav.transfer":"Transfer"}};
+        function blogLang() {
+            var l = localStorage.getItem('mrben-lang') || 'vi';
+            return BLOG_UI[l] ? l : 'vi';
+        }
+        function applyBlogLang(lang) {
+            localStorage.setItem('mrben-lang', lang);
+            document.documentElement.lang = lang;
+            var u = BLOG_UI[lang];
+            document.querySelectorAll('[data-ui]').forEach(function (el) {
+                var k = el.getAttribute('data-ui');
+                if (u[k]) el.textContent = u[k];
+            });
+            var nav = NAV_UI[lang] || {};
+            document.querySelectorAll('[data-nav]').forEach(function (el) {
+                var k = el.getAttribute('data-nav');
+                if (nav[k]) el.textContent = nav[k];
+            });
+            document.querySelectorAll('.lang-option').forEach(function (o) {
+                var on = o.getAttribute('data-lang') === lang;
+                o.classList.toggle('active', on);
+                if (on) {
+                    document.getElementById('langFlagActive').src = o.getAttribute('data-flag');
+                    document.getElementById('langCodeActive').textContent = o.getAttribute('data-label');
+                }
+            });
+            
+            document.getElementById('articleTitle').textContent = ARTICLE.title[lang];
+            document.getElementById('articleBody').innerHTML = ARTICLE.body[lang];
+            document.title = ARTICLE.title[lang] + ' | Mr. Ben Jeep Tours';
+            document.getElementById('relatedGrid').innerHTML = RELATED.map(function (r) {
+                var d = r.date.split('-');
+                return '<a class="blog-card" href="/blog/' + r.slug + '">' +
+                    '<img src="../' + r.cover + '" alt="" loading="lazy">' +
+                    '<div class="blog-card-body">' +
+                    '<div class="blog-meta"><span class="blog-tag">' + r.tag + '</span><time datetime="' + r.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
+                    '<h2>' + r.title[lang] + '</h2><p>' + r.excerpt[lang] + '</p>' +
+                    '<span class="blog-readmore">' + u.readMore + ' →</span></div></a>';
+            }).join('');
+        }
+        var langBtn = document.getElementById('langBtn');
+        var langDropdown = document.getElementById('langDropdown');
+        langBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = langDropdown.classList.toggle('open');
+            langBtn.classList.toggle('open', open);
+            document.getElementById('langArrow').classList.toggle('rotated', open);
+        });
+        document.addEventListener('click', function () {
+            langDropdown.classList.remove('open');
+            langBtn.classList.remove('open');
+            document.getElementById('langArrow').classList.remove('rotated');
+        });
+        document.querySelectorAll('.lang-option').forEach(function (o) {
+            o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
+        });
+        var navbar = document.getElementById('navbar');
+        var navTicking = false;
+        function onNavScroll() {
+            if (navTicking) return;
+            navTicking = true;
+            window.requestAnimationFrame(function () {
+                navbar.classList.toggle('scrolled', window.scrollY > 60);
+                navTicking = false;
+            });
+        }
+        window.addEventListener('scroll', onNavScroll, { passive: true });
+        onNavScroll();
+        var hamburger = document.getElementById('hamburger');
+        var navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', function () {
+            navLinks.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+        applyBlogLang(blogLang());
+    </script>
+</body>
+</html>

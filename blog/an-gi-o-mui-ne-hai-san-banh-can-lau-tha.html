@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Site Loader: inline ngay dau head de hien som nhat khi vao web -->
+    <style>
+        html { background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); }
+        html::before, html::after { content: ''; position: fixed; left: 50%; z-index: 99999; pointer-events: none; }
+        html::after { top: calc(50% - 14.5px); width: 148px; height: 148px; margin: -74px 0 0 -74px; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        html::before { top: calc(50% + 87px); width: 176px; height: 3px; margin: -1.5px 0 0 -88px; border-radius: 99px; background: rgba(201,164,92,.16); }
+        html.site-loader-done { background: #171009; }
+        html.site-loader-done::before, html.site-loader-done::after { display: none; }
+        html.site-loading { overflow: hidden; }
+        #site-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; animation: siteLoaderFailsafe .6s ease 6s forwards; }
+        #site-loader.site-loader-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+        .site-loader-badge { position: relative; width: 148px; height: 148px; display: flex; align-items: center; justify-content: center; animation: siteLoaderIn .7s ease both; }
+        .site-loader-badge img { width: 128px; height: 128px; border-radius: 50%; box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(201,164,92,.35), 0 0 42px rgba(201,164,92,.22); }
+        .site-loader-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        .site-loader-bar { width: 176px; height: 3px; border-radius: 99px; background: rgba(201,164,92,.16); overflow: hidden; }
+        .site-loader-bar i { display: block; height: 100%; width: 42%; border-radius: 99px; background: linear-gradient(90deg, #b98a3e, #e5c57a, #b98a3e); animation: siteLoaderSweep 1.25s ease-in-out infinite; }
+        @keyframes siteLoaderSpin { to { transform: rotate(360deg); } }
+        @keyframes siteLoaderSweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+        @keyframes siteLoaderIn { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
+        @keyframes siteLoaderFailsafe { to { opacity: 0; visibility: hidden; } }
+        @media (prefers-reduced-motion: reduce) { .site-loader-ring, .site-loader-bar i, .site-loader-badge, html::after { animation: none; } }
+    </style>
+    <link rel="preload" as="image" href="../assets/images/logo/logo-mr.ben.webp" fetchpriority="high" />
+    <title>Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn &amp; Lẩu Thả Ngon | Mr. Ben Jeep Tours</title>
+    <meta name="description" content="Từ hải sản tươi sống ở làng chài, bánh căn nóng hổi, lẩu thả đặc sản Phan Thiết đến răng mực nướng và chả cuốn cá trích — bản đồ ẩm thực Mũi Né cho người lần đầu đến." />
+    <link rel="canonical" href="https://www.mrbenjeeptours.com/blog/an-gi-o-mui-ne-hai-san-banh-can-lau-tha" />
+    <meta name="theme-color" content="#1A0F0A" />
+    <link rel="icon" type="image/png" sizes="48x48" href="https://www.mrbenjeeptours.com/assets/images/logo/logo_circle_gold.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn &amp; Lẩu Thả Ngon" />
+    <meta property="og:description" content="Từ hải sản tươi sống ở làng chài, bánh căn nóng hổi, lẩu thả đặc sản Phan Thiết đến răng mực nướng và chả cuốn cá trích — bản đồ ẩm thực Mũi Né cho người lần đầu đến." />
+    <meta property="og:url" content="https://www.mrbenjeeptours.com/blog/an-gi-o-mui-ne-hai-san-banh-can-lau-tha" />
+    <meta property="og:image" content="https://www.mrbenjeeptours.com/assets/images/blog/an-gi-cover.webp" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:section" content="Ẩm thực" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn &amp; Lẩu Thả Ngon" />
+    <meta name="twitter:description" content="Từ hải sản tươi sống ở làng chài, bánh căn nóng hổi, lẩu thả đặc sản Phan Thiết đến răng mực nướng và chả cuốn cá trích — bản đồ ẩm thực Mũi Né cho người lần đầu đến." />
+    <meta name="twitter:image" content="https://www.mrbenjeeptours.com/assets/images/blog/an-gi-cover.webp" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="../css/style.min.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn & Lẩu Thả Ngon","description":"Từ hải sản tươi sống ở làng chài, bánh căn nóng hổi, lẩu thả đặc sản Phan Thiết đến răng mực nướng và chả cuốn cá trích — bản đồ ẩm thực Mũi Né cho người lần đầu đến.","image":"https://www.mrbenjeeptours.com/assets/images/blog/an-gi-cover.webp","datePublished":"2026-12-11","dateModified":"2026-12-11","author":{"@type":"Organization","name":"Mr. Ben Jeep Tours"},"publisher":{"@type":"Organization","name":"Mr. Ben Jeep Tours","logo":{"@type":"ImageObject","url":"https://www.mrbenjeeptours.com/assets/images/logo/logo-mr.ben.webp"}},"mainEntityOfPage":"https://www.mrbenjeeptours.com/blog/an-gi-o-mui-ne-hai-san-banh-can-lau-tha"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang Chủ","item":"https://www.mrbenjeeptours.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mrbenjeeptours.com/blog"},{"@type":"ListItem","position":3,"name":"Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn & Lẩu Thả Ngon","item":"https://www.mrbenjeeptours.com/blog/an-gi-o-mui-ne-hai-san-banh-can-lau-tha"}]}</script>
+</head>
+<body class="blog-page">
+    <div id="site-loader" role="status" aria-label="Loading Mr. Ben Jeep Tours">
+        <div class="site-loader-badge">
+            <span class="site-loader-ring" aria-hidden="true"></span>
+            <img src="../assets/images/logo/logo-mr.ben.webp" alt="" width="128" height="128" fetchpriority="high" decoding="async">
+        </div>
+        <div class="site-loader-bar" aria-hidden="true"><i></i></div>
+    </div>
+    <noscript><style>#site-loader { display: none !important; } html::before, html::after { display: none !important; } html { background: #171009; }</style></noscript>
+    <script>
+        (function () {
+            var l = document.getElementById('site-loader');
+            if (!l) return;
+            var d = document.documentElement;
+            d.classList.add('site-loading');
+            var t0 = Date.now(), done = false;
+            function hide() {
+                if (done) return;
+                done = true;
+                var wait = Math.max(0, 500 - (Date.now() - t0));
+                setTimeout(function () {
+                    l.classList.add('site-loader-hide');
+                    d.classList.remove('site-loading');
+                    d.classList.add('site-loader-done');
+                    setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+                }, wait);
+            }
+            if (document.readyState === 'complete') hide();
+            else window.addEventListener('load', hide);
+            setTimeout(hide, 2800);
+        })();
+    </script>
+    <header class="site-header">
+        <nav class="navbar" id="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="nav-logo">
+                    <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-logo-img"
+                        fetchpriority="high" width="98" height="98" />
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <!-- Logo shown only in mobile overlay -->
+                    <li class="nav-mobile-logo-item">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-mobile-logo"
+                            loading="lazy" width="98" height="98" />
+                    </li>
+                    <li><a href="/" class="nav-link" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" class="nav-link" data-nav="nav.about">About</a></li>
+                    <li><a href="/#tours" class="nav-link" data-nav="nav.tours">Tours</a></li>
+                    <li><a href="/#destinations" class="nav-link" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#transfer" class="nav-link" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" class="nav-link" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" class="nav-link" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" class="nav-link active" data-nav="nav.blog">Blog</a></li>
+                </ul>
+                <!-- ── Language Switcher ── -->
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+                        <img src="../assets/images/languages/vietnam.webp" alt="VI" class="lang-flag" id="langFlagActive" /
+                            decoding="async" loading="lazy" width="39" height="39">
+                        <span class="lang-code" id="langCodeActive">VI</span>
+                        <i class="fas fa-chevron-down lang-arrow" id="langArrow"></i>
+                    </button>
+                    <ul class="lang-dropdown" id="langDropdown" role="listbox">
+                        <li class="lang-option active" data-lang="vi" data-flag="../assets/images/languages/vietnam.webp"
+                            data-label="VI" role="option">
+                            <img src="../assets/images/languages/vietnam.webp" alt="Vietnam" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Tiếng Việt</span>
+                        </li>
+                        <li class="lang-option" data-lang="en" data-flag="../assets/images/languages/usa.webp"
+                            data-label="EN" role="option">
+                            <img src="../assets/images/languages/usa.webp" alt="English" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>English</span>
+                        </li>
+                        <li class="lang-option" data-lang="ru" data-flag="../assets/images/languages/russia.webp"
+                            data-label="RU" role="option">
+                            <img src="../assets/images/languages/russia.webp" alt="Русский" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Русский</span>
+                        </li>
+                        <li class="lang-option" data-lang="zh" data-flag="../assets/images/languages/china.webp"
+                            data-label="ZH" role="option">
+                            <img src="../assets/images/languages/china.webp" alt="中文" class="lang-flag" / decoding="async"
+                                loading="lazy" width="39" height="39">
+                            <span>中文</span>
+                        </li>
+                        <li class="lang-option" data-lang="ko" data-flag="../assets/images/languages/south-korea.webp"
+                            data-label="KO" role="option">
+                            <img src="../assets/images/languages/south-korea.webp" alt="한국어" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>한국어</span>
+                        </li>
+                        <li class="lang-option" data-lang="de" data-flag="../assets/images/languages/germany.webp"
+                            data-label="DE" role="option">
+                            <img src="../assets/images/languages/germany.webp" alt="Deutsch" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Deutsch</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="/#tours" class="btn btn-gold nav-cta" data-nav="nav.bookNow">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <section class="article-hero">
+        <div class="article-wrap">
+            <a class="article-back" href="/blog" data-ui="back">← Tất cả bài viết</a>
+            <div class="blog-meta"><span class="blog-tag">Ẩm thực</span><time datetime="2026-12-11">11/12/2026</time></div>
+            <h1 id="articleTitle">Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn &amp; Lẩu Thả Ngon</h1>
+        </div>
+    </section>
+    <main class="blog-main article-main">
+        <article class="article-wrap">
+            <img class="article-cover" src="../assets/images/blog/an-gi-cover.webp" alt="Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn &amp; Lẩu Thả Ngon" fetchpriority="high">
+            <div class="article-body" id="articleBody"><p>Mũi Né không chỉ có cát và biển — nơi đây còn là thiên đường ẩm thực của dân mê hải sản. Nhờ làng chài đánh bắt quanh năm và ảnh hưởng ẩm thực Chăm – Phan Thiết, bạn có thể ăn ngon từ sáng tới khuya với chi phí rất hợp lý. Dưới đây là những món nhất định phải thử.</p><h2>1. Hải sản tươi sống</h2><p>Ghẹ xanh, mực ống, sò điệp nướng mỡ hành, tôm hùm, cá bớp nấu lẩu… Hải sản ở Mũi Né được đánh bắt trong đêm và bán ngay buổi sáng nên độ tươi khó nơi nào bì kịp. Cách ăn ngon và rẻ nhất là mua trực tiếp tại <a href="/blog/lang-chai-mui-ne-cho-hai-san-sang-som">chợ làng chài</a> rồi nhờ quán chế biến, hoặc chọn các quán hải sản dọc đường Nguyễn Đình Chiểu, Huỳnh Thúc Kháng — nhớ hỏi giá theo ký trước khi gọi món.</p><h2>2. Bánh căn, bánh khọt</h2><p>Bánh căn Phan Thiết đổ trong khuôn đất nung nhỏ, nhân tôm, mực hoặc trứng, ăn kèm nước mắm pha loãng với xoài xanh bào, xíu mại và da heo chiên giòn. Bánh nóng hổi, vỏ giòn rụm, nhân ngọt tự nhiên — món ăn sáng hoặc ăn xế được người địa phương yêu thích nhất. Giá chỉ khoảng 30.000–50.000₫ một phần.</p><figure><img src="../assets/images/blog/an-gi-1.webp" alt="Bánh khọt nhân mực nóng hổi, đặc sản Phan Thiết (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Bánh khọt nhân mực nóng hổi, đặc sản Phan Thiết (Ảnh: Wikimedia Commons)</figcaption></figure><h2>3. Lẩu thả — đặc sản Phan Thiết</h2><p>Lẩu thả là món lẩu cá mai (hoặc cá suốt) độc đáo: cá tươi thái mỏng bày trên bẹ bắp chuối cùng thịt ba chỉ, trứng chiên thái sợi, rau thơm và đậu phộng; khi ăn, bạn “thả” từng nguyên liệu vào nồi nước dùng chua ngọt nấu từ cà chua, thơm và me. Vị chua thanh, cá ngọt, rau giòn — món này thường có ở các nhà hàng lớn tại Mũi Né và Phan Thiết, phù hợp đi nhóm 3–4 người.</p><h2>4. Răng mực nướng & chả cuốn cá trích</h2><p>Răng mực (phần miệng mực) nướng muối ớt hoặc xào bơ tỏi là món nhậu “gây nghiện” ở các quán ven biển Phan Thiết. Chả cuốn cá trích — cá trích tươi cuốn trong bánh tráng mỏng chiên giòn, chấm nước mắm đậu phộng — là món ăn vặt đặc trưng bạn khó tìm thấy ở nơi khác.</p><h2>5. Bánh canh chả cá & nước mắm Phan Thiết</h2><p>Buổi sáng, một tô bánh canh chả cá với nước dùng trong, ngọt từ xương cá và chả cá dai thơm là lựa chọn hoàn hảo trước tour Jeep. Đừng quên mua <strong>nước mắm Phan Thiết</strong> chính gốc làm quà — loại nước mắm nhỉ cá cơm nổi tiếng cả nước, bán tại các cơ sở dọc đường vào thành phố.</p><figure><img src="../assets/images/blog/an-gi-2.webp" alt="Biển Hòn Rơm buổi chiều — nơi lý tưởng ăn hải sản ngắm hoàng hôn (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Biển Hòn Rơm buổi chiều — nơi lý tưởng ăn hải sản ngắm hoàng hôn (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Mẹo ăn ngon ở Mũi Né</h2><ul><li>Hỏi giá trước khi gọi hải sản theo ký; chọn con còn sống trong bể.</li><li>Quán đông khách địa phương thường ngon và rẻ hơn quán chỉ phục vụ tour.</li><li>Ăn hải sản buổi tối dọc bờ kè Mũi Né vừa mát vừa ngắm thuyền thúng lên đèn.</li><li>Sau bữa tối, đi dạo biển Hòn Rơm hoặc đặt <a href="/#tours">tour Jeep hoàng hôn</a> cho ngày hôm sau.</li></ul></div>
+            <div class="article-cta">
+                <h3 data-ui="ctaTitle">Sẵn sàng khám phá Mũi Né?</h3>
+                <p data-ui="ctaText">Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.</p>
+                <a href="/#tours" data-ui="ctaBtn">Đặt Tour Ngay</a>
+            </div>
+        </article>
+        <section class="blog-related">
+            <h2 data-ui="related">Bài viết liên quan</h2>
+            <div class="blog-grid" id="relatedGrid">
+            <a class="blog-card" href="/blog/doi-cat-do-mui-ne-hoang-hon-truot-cat">
+                <img src="../assets/images/blog/doi-cat-do-cover.webp" alt="Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+                    <h2>Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát</h2>
+                    <p>Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/suoi-tien-mui-ne-loi-suoi-cat-do">
+                <img src="../assets/images/blog/suoi-tien-cover.webp" alt="Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+                    <h2>Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá</h2>
+                    <p>Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/lang-chai-mui-ne-cho-hai-san-sang-som">
+                <img src="../assets/images/blog/lang-chai-cover.webp" alt="Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-12">12/12/2026</time></div>
+                    <h2>Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng</h2>
+                    <p>Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-top-bar"></div>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo-link">
+                    <div class="footer-logo-text">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="footer-logo-img"
+                            loading="lazy" width="60" height="60" />
+                        <span class="footer-logo-name">MR. BEN</span>
+                        <span class="footer-logo-sub">JEEP TOURS</span>
+                    </div>
+                </a>
+                <div class="footer-divider"></div>
+                <p data-nav="footer.desc">Your premier partner for luxury off-road adventures across the stunning
+                    landscapes of Mũi Né and Phan Thiết, Vietnam.</p>
+                <div class="social-links">
+                    <a href="https://www.tripadvisor.com/Attraction_Review-g298086-d34263740-Reviews-Mr_Ben_Jeep_Tours_Mui_Ne-Phan_Thiet_Binh_Thuan_Province.html"
+                        target="_blank" rel="nofollow noopener noreferrer" aria-label="Tripadvisor"><span class="fa-icon-wrapper"
+                            style="display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em;"><svg
+                                fill="currentColor" width="1em" height="1em" style="display: block;" role="img"
+                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <title>Tripadvisor</title>
+                                <path
+                                    d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z" />
+                            </svg></span></a>
+                    <a href="https://www.facebook.com/binh.jeep" target="_blank" rel="nofollow noopener noreferrer" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@mr.ben.jeep.tour" target="_blank" rel="nofollow noopener noreferrer" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://zalo.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="Zalo"><span
+                            class="zalo-iconn">Z</span></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-nav="footer.quickLinks">Quick Links</h3>
+                <ul>
+                    <li><a href="/" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" data-nav="nav.about">About Us</a></li>
+                    <li><a href="/#destinations" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#tours" data-nav="nav.tours">Our Tours</a></li>
+                    <li><a href="/#transfer" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" data-nav="nav.blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 data-nav="footer.contactInfo">Contact Info</h3>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-building"></i> <strong class="footer-brand-name">Mr. Ben Jeep Tours Mũi Né - Booking Jeep Tours Luxury</strong></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/7CF1KAZfZNa7NjnP6"
+                            target="_blank" rel="noopener noreferrer">329 Nguyễn Đình Chiểu, Mũi Né, Phan Thiết, Lâm Đồng</a></li>
+                    <li><i class="fas fa-phone-alt"></i><a href="tel:+84913140196">+84 913 140 196</a></li>
+                    <li><i class="fas fa-clock"></i> <span data-nav="footer.hours">Mở cửa 24/7 (Cả ngày &amp; Đêm)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="footer-map">
+                <h3 data-nav="footer.findUs">Find Us</h3>
+                <div class="footer-map-wrap">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.2!2d108.2423205!3d10.9546982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31768f003792ad01%3A0x3fbd5b9fe044b996!2sMr.%20Ben%20Jeep%20Tours%20M%C5%A9i%20N%C3%A9%20-%20Booking%20Jeep%20Tours%20Luxury!5e0!3m2!1svi!2svn!4v1700000000000"
+                        width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Mr. Ben Jeep Tours Mũi Né - Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                <span data-nav="footer.copy">© 2026 Mr. Ben Jeep Tours. Designed and developed by</span>
+                <a href="https://vochicuong.is-a.dev" target="_blank" class="gold-text"
+                    style="font-weight: 600; text-decoration: none;">Võ Chí Cường</a>
+            </p>
+        </div>
+    </footer>
+    <script>
+        var ARTICLE = {"title":{"vi":"Ăn Gì Ở Mũi Né? Hải Sản, Bánh Căn & Lẩu Thả Ngon","en":"What to Eat in Mui Ne: Seafood, Banh Can & Lau Tha","ru":"Что поесть в Муй Не: морепродукты, бань кан и лау тха","zh":"美奈吃什么？海鲜、煎饼与特色火锅","ko":"무이네 먹거리: 해산물, 반깐, 라우타","de":"Was essen in Mui Ne: Meeresfrüchte, Banh Can & Lau Tha"},"body":{"vi":"<p>Mũi Né không chỉ có cát và biển — nơi đây còn là thiên đường ẩm thực của dân mê hải sản. Nhờ làng chài đánh bắt quanh năm và ảnh hưởng ẩm thực Chăm – Phan Thiết, bạn có thể ăn ngon từ sáng tới khuya với chi phí rất hợp lý. Dưới đây là những món nhất định phải thử.</p><h2>1. Hải sản tươi sống</h2><p>Ghẹ xanh, mực ống, sò điệp nướng mỡ hành, tôm hùm, cá bớp nấu lẩu… Hải sản ở Mũi Né được đánh bắt trong đêm và bán ngay buổi sáng nên độ tươi khó nơi nào bì kịp. Cách ăn ngon và rẻ nhất là mua trực tiếp tại <a href=\"/blog/lang-chai-mui-ne-cho-hai-san-sang-som\">chợ làng chài</a> rồi nhờ quán chế biến, hoặc chọn các quán hải sản dọc đường Nguyễn Đình Chiểu, Huỳnh Thúc Kháng — nhớ hỏi giá theo ký trước khi gọi món.</p><h2>2. Bánh căn, bánh khọt</h2><p>Bánh căn Phan Thiết đổ trong khuôn đất nung nhỏ, nhân tôm, mực hoặc trứng, ăn kèm nước mắm pha loãng với xoài xanh bào, xíu mại và da heo chiên giòn. Bánh nóng hổi, vỏ giòn rụm, nhân ngọt tự nhiên — món ăn sáng hoặc ăn xế được người địa phương yêu thích nhất. Giá chỉ khoảng 30.000–50.000₫ một phần.</p><figure><img src=\"../assets/images/blog/an-gi-1.webp\" alt=\"Bánh khọt nhân mực nóng hổi, đặc sản Phan Thiết (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Bánh khọt nhân mực nóng hổi, đặc sản Phan Thiết (Ảnh: Wikimedia Commons)</figcaption></figure><h2>3. Lẩu thả — đặc sản Phan Thiết</h2><p>Lẩu thả là món lẩu cá mai (hoặc cá suốt) độc đáo: cá tươi thái mỏng bày trên bẹ bắp chuối cùng thịt ba chỉ, trứng chiên thái sợi, rau thơm và đậu phộng; khi ăn, bạn “thả” từng nguyên liệu vào nồi nước dùng chua ngọt nấu từ cà chua, thơm và me. Vị chua thanh, cá ngọt, rau giòn — món này thường có ở các nhà hàng lớn tại Mũi Né và Phan Thiết, phù hợp đi nhóm 3–4 người.</p><h2>4. Răng mực nướng & chả cuốn cá trích</h2><p>Răng mực (phần miệng mực) nướng muối ớt hoặc xào bơ tỏi là món nhậu “gây nghiện” ở các quán ven biển Phan Thiết. Chả cuốn cá trích — cá trích tươi cuốn trong bánh tráng mỏng chiên giòn, chấm nước mắm đậu phộng — là món ăn vặt đặc trưng bạn khó tìm thấy ở nơi khác.</p><h2>5. Bánh canh chả cá & nước mắm Phan Thiết</h2><p>Buổi sáng, một tô bánh canh chả cá với nước dùng trong, ngọt từ xương cá và chả cá dai thơm là lựa chọn hoàn hảo trước tour Jeep. Đừng quên mua <strong>nước mắm Phan Thiết</strong> chính gốc làm quà — loại nước mắm nhỉ cá cơm nổi tiếng cả nước, bán tại các cơ sở dọc đường vào thành phố.</p><figure><img src=\"../assets/images/blog/an-gi-2.webp\" alt=\"Biển Hòn Rơm buổi chiều — nơi lý tưởng ăn hải sản ngắm hoàng hôn (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Biển Hòn Rơm buổi chiều — nơi lý tưởng ăn hải sản ngắm hoàng hôn (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Mẹo ăn ngon ở Mũi Né</h2><ul><li>Hỏi giá trước khi gọi hải sản theo ký; chọn con còn sống trong bể.</li><li>Quán đông khách địa phương thường ngon và rẻ hơn quán chỉ phục vụ tour.</li><li>Ăn hải sản buổi tối dọc bờ kè Mũi Né vừa mát vừa ngắm thuyền thúng lên đèn.</li><li>Sau bữa tối, đi dạo biển Hòn Rơm hoặc đặt <a href=\"/#tours\">tour Jeep hoàng hôn</a> cho ngày hôm sau.</li></ul>","en":"<p>Mui Ne is not only sand and sea — it is a seafood lover's paradise. With a year-round fishing village and Cham–Phan Thiet culinary roots, you can eat well from dawn to midnight at very fair prices. Here are the must-try dishes.</p><h2>1. Fresh seafood</h2><p>Blue crabs, squid, scallops grilled with spring-onion oil, lobster, cobia hotpot… Mui Ne seafood is caught overnight and sold in the morning, so freshness is hard to beat. The tastiest, cheapest way is buying at the <a href=\"/blog/lang-chai-mui-ne-cho-hai-san-sang-som\">fishing village market</a> and having a stall cook it, or choosing restaurants along Nguyen Dinh Chieu and Huynh Thuc Khang — always ask the per-kilo price first.</p><h2>2. Banh can & banh khot</h2><p>Phan Thiet banh can are baked in small clay moulds with shrimp, squid or egg, served with diluted fish sauce, shredded green mango, meatballs and crispy pork skin. Hot, crispy and naturally sweet — the locals' favourite breakfast or afternoon snack, about 30,000–50,000₫ a portion.</p><figure><img src=\"../assets/images/blog/an-gi-1.webp\" alt=\"Sizzling squid banh khot, a Phan Thiet speciality (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Sizzling squid banh khot, a Phan Thiet speciality (Photo: Wikimedia Commons)</figcaption></figure><h2>3. Lau tha — Phan Thiet's signature hotpot</h2><p>Lau tha is a unique fish hotpot: thinly sliced fresh fish arranged on banana blossom with pork belly, shredded omelette, herbs and peanuts. You “drop” (tha) each ingredient into a sweet-sour broth of tomato, pineapple and tamarind. Light, tangy and fresh — best shared by 3–4 people at larger restaurants in Mui Ne and Phan Thiet.</p><h2>4. Grilled squid teeth & herring rolls</h2><p>Squid teeth (the beak part) grilled with chilli salt or stir-fried in garlic butter are an addictive beachside snack. Cha cuon ca trich — fresh herring wrapped in thin rice paper, deep-fried and dipped in peanut fish sauce — is a local speciality hard to find elsewhere.</p><h2>5. Fish-cake noodle soup & Phan Thiet fish sauce</h2><p>For breakfast, a bowl of banh canh cha ca with clear fish-bone broth and springy fish cakes is perfect before a Jeep tour. Take home genuine <strong>Phan Thiet fish sauce</strong> — the famous first-press anchovy sauce sold along the road into the city.</p><figure><img src=\"../assets/images/blog/an-gi-2.webp\" alt=\"Hon Rom beach in the afternoon — ideal for seafood at sunset (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Hon Rom beach in the afternoon — ideal for seafood at sunset (Photo: Wikimedia Commons)</figcaption></figure><h2>Eating tips</h2><ul><li>Ask per-kilo prices before ordering seafood; pick live animals from the tank.</li><li>Stalls busy with locals are usually tastier and cheaper than tour-only places.</li><li>Dine along the Mui Ne seawall in the evening and watch basket boats light up.</li><li>After dinner, stroll Hon Rom beach or book a <a href=\"/#tours\">sunset Jeep tour</a> for tomorrow.</li></ul>","ru":"<p>Муй Не — не только песок и море, но и рай для любителей морепродуктов. Благодаря круглогодичной рыбацкой деревне и чамско-фантьетским кулинарным корням здесь вкусно едят с утра до полуночи по честным ценам.</p><h2>1. Свежие морепродукты</h2><p>Голубые крабы, кальмары, гребешки на гриле, лобстер, хотпот из кобии… Морепродукты ловят ночью и продают утром, поэтому свежесть вне конкуренции. Вкуснее и дешевле всего купить на <a href=\"/blog/lang-chai-mui-ne-cho-hai-san-sang-som\">рынке рыбацкой деревни</a> и попросить приготовить, или выбрать ресторан на улицах Нгуен Динь Тьеу и Хюинь Тхук Кханг — всегда спрашивайте цену за килограмм.</p><h2>2. Бань кан и бань кхот</h2><p>Фантьетские бань кан пекут в маленьких глиняных формах с креветками, кальмаром или яйцом, подают с разбавленным рыбным соусом, зелёным манго и хрустящей свиной кожей. Горячие и хрустящие — любимый завтрак местных, около 30 000–50 000₫ за порцию.</p><figure><img src=\"../assets/images/blog/an-gi-1.webp\" alt=\"Горячие бань кхот с кальмаром (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Горячие бань кхот с кальмаром (Фото: Wikimedia Commons)</figcaption></figure><h2>3. Лау тха — фирменный хотпот Фантьета</h2><p>Лау тха — уникальный рыбный хотпот: тонко нарезанная свежая рыба на цветке банана с грудинкой, омлетом, зеленью и арахисом. Каждый ингредиент «опускают» (тха) в кисло-сладкий бульон из томатов, ананаса и тамаринда. Лучше всего на компанию из 3–4 человек.</p><h2>4. Жареные зубы кальмара и рулеты из сельди</h2><p>Зубы кальмара на гриле с чили или в чесночном масле — закуска, от которой трудно оторваться. Ча куон ка трить — свежая сельдь в тонком рисовом тесте, обжаренная и подаваемая с арахисовым соусом.</p><h2>5. Суп с рыбными котлетами и рыбный соус</h2><p>На завтрак идеально подойдёт бань кань ча ка — прозрачный бульон и упругие рыбные котлеты перед джип-туром. Увезите домой настоящий <strong>фантьетский рыбный соус</strong> первого отжима из анчоусов.</p><figure><img src=\"../assets/images/blog/an-gi-2.webp\" alt=\"Пляж Хон Ром днём — идеально для морепродуктов на закате (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Пляж Хон Ром днём — идеально для морепродуктов на закате (Фото: Wikimedia Commons)</figcaption></figure><h2>Советы</h2><ul><li>Спрашивайте цену за килограмм; выбирайте живых животных из аквариума.</li><li>Места, популярные у местных, обычно вкуснее и дешевле.</li><li>Ужинайте вечером вдоль набережной Муй Не под огнями лодок-корзин.</li><li>После ужина прогуляйтесь по Хон Ром или закажите <a href=\"/#tours\">джип-тур на закате</a>.</li></ul>","zh":"<p>美奈不只有沙与海，更是海鲜爱好者的天堂。凭借全年作业的渔村与占婆–潘切饮食根基，从清晨到午夜都能以公道价格吃得满足。以下是必尝清单。</p><h2>1. 新鲜海鲜</h2><p>蓝蟹、鱿鱼、葱油烤扇贝、龙虾、军曹鱼火锅……美奈海鲜夜里捕捞、清晨售卖，新鲜度无可比拟。最美味实惠的方式是在<a href=\"/blog/lang-chai-mui-ne-cho-hai-san-sang-som\">渔村市场</a>购买后请摊位加工，或选择阮廷沼街、黄叔抗街的餐馆——点菜前务必问清每公斤价格。</p><h2>2. 煎饼（Bánh căn / Bánh khọt）</h2><p>潘切煎饼在小陶模中烘烤，馅料有虾、鱿鱼或鸡蛋，配稀释鱼露、青芒果丝、肉丸与脆猪皮。热腾腾、酥脆鲜甜，是本地人最爱的早餐或下午茶，每份约30,000–50,000₫。</p><figure><img src=\"../assets/images/blog/an-gi-1.webp\" alt=\"热腾腾的鱿鱼煎饼，潘切特色（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>热腾腾的鱿鱼煎饼，潘切特色（图片：Wikimedia Commons）</figcaption></figure><h2>3. 特色火锅 Lẩu thả</h2><p>这是潘切独有的鱼火锅：新鲜鱼片铺在香蕉花上，配五花肉、蛋丝、香草与花生；食用时将食材逐一“放入”（thả）番茄、菠萝、罗望子熬制的酸甜汤底。清爽开胃，适合3–4人分享，多见于美奈与潘切的大餐馆。</p><h2>4. 烤鱿鱼嘴与鲱鱼卷</h2><p>鱿鱼嘴以辣椒盐烤制或蒜香黄油炒制，是海边令人上瘾的小吃。鲱鱼卷——新鲜鲱鱼裹薄米纸油炸，蘸花生鱼露——是别处难寻的地方特色。</p><h2>5. 鱼饼面与潘切鱼露</h2><p>早餐来一碗鱼饼面：清澈鱼骨汤配弹牙鱼饼，吉普之旅前正好。别忘了带一瓶正宗<strong>潘切鱼露</strong>回家——全国闻名的头道鳀鱼鱼露，沿进城公路有售。</p><figure><img src=\"../assets/images/blog/an-gi-2.webp\" alt=\"午后的昏罗马海滩——赏日落吃海鲜的理想地（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>午后的昏罗马海滩——赏日落吃海鲜的理想地（图片：Wikimedia Commons）</figcaption></figure><h2>美食贴士</h2><ul><li>按公斤点海鲜前先问价；从水缸里挑活鲜。</li><li>本地人多的店通常更好吃更便宜。</li><li>晚上在美奈海堤边用餐，看簸箕船亮起灯火。</li><li>晚餐后漫步昏罗马海滩，或预订明天的<a href=\"/#tours\">日落吉普之旅</a>。</li></ul>","ko":"<p>무이네는 모래와 바다만이 아니라 해산물 애호가의 천국입니다. 연중 조업하는 어촌과 참파–판티엣 음식 뿌리 덕분에 새벽부터 자정까지 합리적인 가격에 맛있게 먹을 수 있습니다.</p><h2>1. 신선한 해산물</h2><p>꽃게, 오징어, 파기름 가리비구이, 랍스터, 코비아 핫팟… 무이네 해산물은 밤에 잡아 아침에 팔아 신선도가 최고입니다. 가장 맛있고 저렴한 방법은 <a href=\"/blog/lang-chai-mui-ne-cho-hai-san-sang-som\">어촌 시장</a>에서 사서 조리를 부탁하거나 응우옌딘찌에우·후인툭캉 거리 식당을 이용하는 것 — 주문 전 kg당 가격을 꼭 물어보세요.</p><h2>2. 반깐과 반콧</h2><p>판티엣 반깐은 작은 토기 틀에 새우·오징어·달걀을 넣어 굽고, 희석한 피시소스·청망고·미트볼·바삭한 돼지껍데기와 함께 냅니다. 뜨겁고 바삭한 현지인 최애 아침·간식, 1인분 약 30,000–50,000₫.</p><figure><img src=\"../assets/images/blog/an-gi-1.webp\" alt=\"뜨거운 오징어 반콧, 판티엣 명물 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>뜨거운 오징어 반콧, 판티엣 명물 (사진: Wikimedia Commons)</figcaption></figure><h2>3. 라우타 — 판티엣 명물 핫팟</h2><p>라우타는 독특한 생선 핫팟입니다. 얇게 썬 생선을 바나나꽃 위에 삼겹살·달걀지단·허브·땅콩과 함께 올리고, 토마토·파인애플·타마린드 새콤달콤 육수에 재료를 하나씩 “넣어”(tha) 먹습니다. 3–4인이 나눠 먹기 좋습니다.</p><h2>4. 구운 오징어 이빨과 청어 롤</h2><p>칠리소금구이 또는 마늘버터 볶음 오징어 이빨은 중독성 있는 해변 안주입니다. 짜꾸온까찟은 신선한 청어를 얇은 라이스페이퍼에 말아 튀겨 땅콩 피시소스에 찍어 먹는 지역 명물입니다.</p><h2>5. 어묵 국수와 판티엣 피시소스</h2><p>아침에는 맑은 생선 육수에 쫄깃한 어묵을 넣은 반깐짜까가 지프 투어 전 딱 좋습니다. 전국적으로 유명한 멸치 초압착 <strong>판티엣 피시소스</strong>를 기념품으로 챙기세요.</p><figure><img src=\"../assets/images/blog/an-gi-2.webp\" alt=\"오후의 혼롬 해변 — 일몰 해산물 식사에 이상적 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>오후의 혼롬 해변 — 일몰 해산물 식사에 이상적 (사진: Wikimedia Commons)</figcaption></figure><h2>맛집 팁</h2><ul><li>kg 단위 해산물은 주문 전 가격 확인, 수조에서 살아 있는 것으로.</li><li>현지인이 붐비는 가게가 보통 더 맛있고 저렴합니다.</li><li>저녁에는 무이네 방파제에서 바구니배 불빛을 보며 식사하세요.</li><li>저녁 후 혼롬 해변 산책이나 내일 <a href=\"/#tours\">일몰 지프 투어</a> 예약.</li></ul>","de":"<p>Mui Ne ist nicht nur Sand und Meer, sondern ein Paradies für Meeresfrüchte-Fans. Dank des ganzjährig fischenden Dorfes und Cham–Phan-Thiet-Wurzeln essen Sie von früh bis Mitternacht gut und fair.</p><h2>1. Frische Meeresfrüchte</h2><p>Blaukrabben, Tintenfisch, Jakobsmuscheln vom Grill, Hummer, Cobia-Hotpot… In Mui Ne wird nachts gefischt und morgens verkauft — frischer geht es kaum. Am besten kaufen Sie auf dem <a href=\"/blog/lang-chai-mui-ne-cho-hai-san-sang-som\">Markt des Fischerdorfs</a> und lassen dort zubereiten, oder wählen Restaurants an der Nguyen-Dinh-Chieu- und Huynh-Thuc-Khang-Straße — Kilo-Preis vorher fragen.</p><h2>2. Banh Can & Banh Khot</h2><p>Phan-Thiet-Banh-Can werden in kleinen Tonformen mit Garnelen, Tintenfisch oder Ei gebacken und mit verdünnter Fischsauce, grüner Mango, Fleischbällchen und knuspriger Schweinehaut serviert. Heiß und knusprig — Lieblingsfrühstück der Einheimischen, ca. 30.000–50.000₫ pro Portion.</p><figure><img src=\"../assets/images/blog/an-gi-1.webp\" alt=\"Heiße Tintenfisch-Banh-Khot, Spezialität aus Phan Thiet (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Heiße Tintenfisch-Banh-Khot, Spezialität aus Phan Thiet (Foto: Wikimedia Commons)</figcaption></figure><h2>3. Lau Tha — Phan Thiets Signature-Hotpot</h2><p>Lau Tha ist ein einzigartiger Fisch-Hotpot: dünn geschnittener frischer Fisch auf Bananenblüte mit Schweinebauch, Omelettstreifen, Kräutern und Erdnüssen. Man „lässt“ (tha) jede Zutat in eine süß-saure Brühe aus Tomate, Ananas und Tamarinde fallen. Ideal für 3–4 Personen.</p><h2>4. Gegrillte Tintenfiszzähne & Heringsrollen</h2><p>Tintenfiszzähne mit Chilisalz gegrillt oder in Knoblauchbutter sind ein süchtig machender Strandsnack. Cha Cuon Ca Trich — frischer Hering in dünnem Reispapier, frittiert, mit Erdnuss-Fischsauce — ist eine lokale Spezialität.</p><h2>5. Fischkuchen-Suppe & Fischsauce</h2><p>Zum Frühstück passt Banh Canh Cha Ca mit klarer Fischbrühe und elastischen Fischkuchen perfekt vor der Jeep-Tour. Nehmen Sie echte <strong>Phan-Thiet-Fischsauce</strong> mit nach Hause — die berühmte erste Pressung aus Sardellen.</p><figure><img src=\"../assets/images/blog/an-gi-2.webp\" alt=\"Hon-Rom-Strand am Nachmittag — ideal für Meeresfrüchte bei Sonnenuntergang (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Hon-Rom-Strand am Nachmittag — ideal für Meeresfrüchte bei Sonnenuntergang (Foto: Wikimedia Commons)</figcaption></figure><h2>Essens-Tipps</h2><ul><li>Kilo-Preise vor der Bestellung fragen; Lebendware aus dem Becken wählen.</li><li>Von Einheimischen besuchte Stände sind meist besser und günstiger.</li><li>Abends an der Ufermauer von Mui Ne essen und Korbboote leuchten sehen.</li><li>Danach am Hon Rom spazieren oder eine <a href=\"/#tours\">Sonnenuntergangs-Jeep-Tour</a> für morgen buchen.</li></ul>"}};
+        var RELATED = [{"slug":"doi-cat-do-mui-ne-hoang-hon-truot-cat","date":"2026-12-13","cover":"assets/images/blog/doi-cat-do-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn & Trượt Cát","en":"Red Sand Dunes Mui Ne: Sunset Views & Sand Sliding","ru":"Красные дюны Муй Не: закат и катание с дюн","zh":"美奈红沙丘：赏日落与滑沙全攻略","ko":"무이네 레드 샌드듄: 일몰과 샌드 슬라이딩","de":"Rote Sanddünen Mui Ne: Sonnenuntergang & Sandrutschen"},"excerpt":{"vi":"Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep.","en":"Minutes from central Mui Ne, the Red Sand Dunes glow burnt-orange at sunset. Sand-sliding tips, the best time to go and how to combine it with a Jeep tour.","ru":"Красные дюны в нескольких минутах от центра Муй Не особенно красивы на закате. Советы по катанию с дюн, лучшее время и сочетание с джип-туром.","zh":"红沙丘距美奈中心仅几分钟，日落时沙面染成橙红色最美。滑沙技巧、最佳时间与吉普之旅搭配指南。","ko":"무이네 중심에서 몇 분 거리, 일몰에 주황빛으로 물드는 레드 샌드듄. 샌드 슬라이딩 팁과 최적의 시간, 지프 투어 연계 방법.","de":"Wenige Minuten vom Zentrum entfernt glühen die Roten Dünen bei Sonnenuntergang. Tipps zum Sandrutschen, beste Zeit und Kombination mit der Jeep-Tour."}},{"slug":"suoi-tien-mui-ne-loi-suoi-cat-do","date":"2026-12-13","cover":"assets/images/blog/suoi-tien-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá","en":"Fairy Stream Mui Ne: Walking the Red-Sand Canyon","ru":"Ручей Фей в Муй Не: прогулка по красному каньону","zh":"美奈仙女溪：赤脚漫步红沙峡谷","ko":"무이네 요정의 샘: 붉은 모래 협곡 산책","de":"Fairy Stream Mui Ne: Wanderung durch den roten Canyon"},"excerpt":{"vi":"Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.","en":"Fairy Stream is a shallow stream winding between red sand walls and white limestone cliffs behind Ham Tien. When to go, what to wear and tips for the walk.","ru":"Ручей Фей — мелкий ручей между красными песчаными стенами и белыми известняковыми скалами за Хам Тьен. Когда ехать и что надеть.","zh":"仙女溪是咸进度假区后方一条在红沙壁与白色石灰岩崖之间蜿蜒的浅溪。何时去、穿什么鞋、注意事项一览。","ko":"요정의 샘은 함티엔 리조트 뒤편, 붉은 모래 절벽과 흰 석회암 사이를 흐르는 얕은 개울입니다. 방문 시간과 신발, 주의사항을 정리했습니다.","de":"Der Fairy Stream ist ein flacher Bach zwischen roten Sandwänden und weißen Kalkklippen hinter Ham Tien. Beste Zeit, Schuhwerk und Tipps."}},{"slug":"lang-chai-mui-ne-cho-hai-san-sang-som","date":"2026-12-12","cover":"assets/images/blog/lang-chai-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm & Thuyền Thúng","en":"Mui Ne Fishing Village: Dawn Seafood Market & Basket Boats","ru":"Рыбацкая деревня Муй Не: утренний рынок и лодки-корзины","zh":"美奈渔村：清晨海鲜市场与簸箕船","ko":"무이네 어촌 마을: 새벽 수산시장과 바구니배","de":"Fischerdorf Mui Ne: Fischmarkt im Morgengrauen & Korbboote"},"excerpt":{"vi":"Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá.","en":"Hundreds of colourful basket boats anchor in Mui Ne bay and the seafood market starts at 5 AM. How to see the village at its best and buy seafood at fair prices.","ru":"Сотни разноцветных лодок-корзин в бухте Муй Не, рыбный рынок с 5 утра. Как увидеть деревню в лучшем виде и купить морепродукты по честной цене.","zh":"数百艘彩色簸箕船停泊在美奈湾，海鲜市场清晨5点开市。如何欣赏渔村最美时刻并以公道价格买海鲜。","ko":"수백 척의 알록달록한 바구니배가 무이네 만에 정박하고 수산시장은 새벽 5시에 열립니다. 어촌을 가장 아름답게 보는 법과 해산물 구입 팁.","de":"Hunderte bunte Korbboote ankern in der Bucht von Mui Ne, der Fischmarkt beginnt um 5 Uhr. So erleben Sie das Dorf am schönsten und kaufen fair ein."}}];
+    </script>
+    <script>
+        var BLOG_UI = {"vi":{"blog":"Blog","home":"Trang Chủ","tours":"Jeep Tours","dest":"Điểm Đến","contact":"Liên Hệ","heading":"Blog Mr. Ben","sub":"Kinh nghiệm du lịch Mũi Né, tour Jeep và xe đưa đón — chia sẻ từ đội ngũ địa phương.","readMore":"Đọc tiếp","related":"Bài viết liên quan","back":"← Tất cả bài viết","ctaTitle":"Sẵn sàng khám phá Mũi Né?","ctaText":"Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.","ctaBtn":"Đặt Tour Ngay"},"en":{"blog":"Blog","home":"Home","tours":"Jeep Tours","dest":"Destinations","contact":"Contact","heading":"Mr. Ben Blog","sub":"Mui Ne travel tips, Jeep tours and transfers — from our local team.","readMore":"Read more","related":"Related articles","back":"← All articles","ctaTitle":"Ready to explore Mui Ne?","ctaText":"Book a sunrise Jeep tour or airport transfer — fast confirmation via WhatsApp/Zalo.","ctaBtn":"Book a Tour"},"ru":{"blog":"Блог","home":"Главная","tours":"Джип-туры","dest":"Направления","contact":"Контакты","heading":"Блог Mr. Ben","sub":"Советы по Муй Не, джип-туры и трансферы от местной команды.","readMore":"Читать далее","related":"Похожие статьи","back":"← Все статьи","ctaTitle":"Готовы исследовать Муй Не?","ctaText":"Забронируйте джип-тур на рассвете или трансфер — быстрое подтверждение в WhatsApp/Zalo.","ctaBtn":"Забронировать тур"},"zh":{"blog":"博客","home":"首页","tours":"吉普之旅","dest":"目的地","contact":"联系我们","heading":"Mr. Ben 博客","sub":"美奈旅行贴士、吉普之旅与接送服务——来自本地团队的分享。","readMore":"阅读更多","related":"相关文章","back":"← 全部文章","ctaTitle":"准备好探索美奈了吗？","ctaText":"预订日出吉普之旅或机场接送——通过 WhatsApp/Zalo 快速确认。","ctaBtn":"立即预订"},"ko":{"blog":"블로그","home":"홈","tours":"지프 투어","dest":"여행지","contact":"연락처","heading":"Mr. Ben 블로그","sub":"무이네 여행 팁, 지프 투어와 픽업 서비스 — 현지 팀의 이야기.","readMore":"더 읽기","related":"관련 글","back":"← 모든 글","ctaTitle":"무이네를 탐험할 준비 되셨나요?","ctaText":"일출 지프 투어나 공항 픽업을 예약하세요 — WhatsApp/Zalo로 빠른 확인.","ctaBtn":"투어 예약하기"},"de":{"blog":"Blog","home":"Start","tours":"Jeep-Touren","dest":"Ziele","contact":"Kontakt","heading":"Mr. Ben Blog","sub":"Reisetipps für Mui Ne, Jeep-Touren und Transfers — von unserem lokalen Team.","readMore":"Weiterlesen","related":"Ähnliche Artikel","back":"← Alle Artikel","ctaTitle":"Bereit, Mui Ne zu entdecken?","ctaText":"Buchen Sie eine Jeep-Tour zum Sonnenaufgang oder einen Flughafentransfer — schnelle Bestätigung per WhatsApp/Zalo.","ctaBtn":"Tour buchen"}};
+        var NAV_UI = {"vi":{"nav.home":"Trang Chủ","nav.about":"Giới Thiệu","nav.destinations":"Điểm Đến","nav.tours":"Jeep Tours","nav.gallery":"Thư Viện","nav.contact":"Liên Hệ","nav.blog":"Blog","nav.bookNow":"Đặt Ngay","footer.desc":"Đối tác hàng đầu cho các chuyến phưu lưu cao cấp qua những cảnh quan tuyệt đẹp của Mũi Né và Phan Thiết, Việt Nam.","footer.quickLinks":"Liên Kết Nhanh","footer.contactInfo":"Thông Tin Liên Hệ","footer.hours":"Mở cửa 24/7 (Cả ngày & Đêm)","footer.findUs":"Tìm Chúng Tôi","footer.copy":"© 2026 Mr. Ben Jeep Tours. Thiết kế và phát triển bởi","nav.transfer":"Xe Đưa Đón"},"en":{"nav.home":"Home","nav.about":"About","nav.destinations":"Destinations","nav.tours":"Jeep Tours","nav.gallery":"Gallery","nav.contact":"Contact","nav.blog":"Blog","nav.bookNow":"Book Now","footer.desc":"Your premier partner for luxury off-road adventures across the stunning landscapes of Mũi Né and Phan Thiết, Vietnam.","footer.quickLinks":"Quick Links","footer.contactInfo":"Contact Info","footer.hours":"Open 24/7 (All Day & Night)","footer.findUs":"Find Us","footer.copy":"© 2026 Mr. Ben Jeep Tours. Designed and developed by","nav.transfer":"Transfer"},"ru":{"nav.home":"Главная","nav.about":"О Нас","nav.destinations":"Направления","nav.tours":"Джип-туры","nav.gallery":"Галерея","nav.contact":"Контакты","nav.blog":"Блог","nav.bookNow":"Забронировать","footer.desc":"Ваш главный партнёр для премиумных внедорожных приключений по живописным пейзажам Муй Не и Фан Тхиет.","footer.quickLinks":"Быстрые Ссылки","footer.contactInfo":"Контактная Информация","footer.hours":"Круглосуточно 24/7 (День и ночь)","footer.findUs":"Найти Нас","footer.copy":"© 2026 Mr. Ben Jeep Tours. Дизайн и разработка:","nav.transfer":"Трансфер"},"zh":{"nav.home":"首页","nav.about":"关于我们","nav.destinations":"目的地","nav.tours":"吉普游","nav.gallery":"照片集","nav.contact":"联系我们","nav.blog":"博客","nav.bookNow":"立即预订","footer.desc":"您高端越野决驾的首选伴侣，带您领略美奈和藩切绺丽的自然风光。","footer.quickLinks":"快速链接","footer.contactInfo":"联系信息","footer.hours":"24/7全天候开放（白昼与黑夜）","footer.findUs":"找到我们","footer.copy":"© 2026 Mr. Ben Jeep Tours. 设计与开发：","nav.transfer":"专车接送"},"ko":{"nav.home":"홈","nav.about":"소개","nav.destinations":"여행지","nav.tours":"지프 투어","nav.gallery":"갤러리","nav.contact":"연락처","nav.blog":"블로그","nav.bookNow":"지금 예약","footer.desc":"무이네와 판티엣의 화려한 자연 환경을 다루는 프리미엄 투어의 비즈니스 파트너.","footer.quickLinks":"빠른 링크","footer.contactInfo":"연락체","footer.hours":"24/7 연중무휴 (주야간 운영)","footer.findUs":"위치 찾기","footer.copy":"© 2026 Mr. Ben Jeep Tours. 디자인 및 개발:","nav.transfer":"공항 픽업"},"de":{"nav.home":"Start","nav.about":"Über Uns","nav.destinations":"Reiseziele","nav.tours":"Jeep-Touren","nav.gallery":"Galerie","nav.contact":"Kontakt","nav.blog":"Blog","nav.bookNow":"Jetzt Buchen","footer.desc":"Ihr Premium-Partner für Geländeabenteuer durch die atemberaubenden Landschaften von Mũi Né und Phan Thiết.","footer.quickLinks":"Schnelllinks","footer.contactInfo":"Kontaktinformationen","footer.hours":"Rund um die Uhr geöffnet 24/7 (Tag & Nacht)","footer.findUs":"Finden Sie Uns","footer.copy":"© 2026 Mr. Ben Jeep Tours. Entworfen und entwickelt von","nav.transfer":"Transfer"}};
+        function blogLang() {
+            var l = localStorage.getItem('mrben-lang') || 'vi';
+            return BLOG_UI[l] ? l : 'vi';
+        }
+        function applyBlogLang(lang) {
+            localStorage.setItem('mrben-lang', lang);
+            document.documentElement.lang = lang;
+            var u = BLOG_UI[lang];
+            document.querySelectorAll('[data-ui]').forEach(function (el) {
+                var k = el.getAttribute('data-ui');
+                if (u[k]) el.textContent = u[k];
+            });
+            var nav = NAV_UI[lang] || {};
+            document.querySelectorAll('[data-nav]').forEach(function (el) {
+                var k = el.getAttribute('data-nav');
+                if (nav[k]) el.textContent = nav[k];
+            });
+            document.querySelectorAll('.lang-option').forEach(function (o) {
+                var on = o.getAttribute('data-lang') === lang;
+                o.classList.toggle('active', on);
+                if (on) {
+                    document.getElementById('langFlagActive').src = o.getAttribute('data-flag');
+                    document.getElementById('langCodeActive').textContent = o.getAttribute('data-label');
+                }
+            });
+            
+            document.getElementById('articleTitle').textContent = ARTICLE.title[lang];
+            document.getElementById('articleBody').innerHTML = ARTICLE.body[lang];
+            document.title = ARTICLE.title[lang] + ' | Mr. Ben Jeep Tours';
+            document.getElementById('relatedGrid').innerHTML = RELATED.map(function (r) {
+                var d = r.date.split('-');
+                return '<a class="blog-card" href="/blog/' + r.slug + '">' +
+                    '<img src="../' + r.cover + '" alt="" loading="lazy">' +
+                    '<div class="blog-card-body">' +
+                    '<div class="blog-meta"><span class="blog-tag">' + r.tag + '</span><time datetime="' + r.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
+                    '<h2>' + r.title[lang] + '</h2><p>' + r.excerpt[lang] + '</p>' +
+                    '<span class="blog-readmore">' + u.readMore + ' →</span></div></a>';
+            }).join('');
+        }
+        var langBtn = document.getElementById('langBtn');
+        var langDropdown = document.getElementById('langDropdown');
+        langBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = langDropdown.classList.toggle('open');
+            langBtn.classList.toggle('open', open);
+            document.getElementById('langArrow').classList.toggle('rotated', open);
+        });
+        document.addEventListener('click', function () {
+            langDropdown.classList.remove('open');
+            langBtn.classList.remove('open');
+            document.getElementById('langArrow').classList.remove('rotated');
+        });
+        document.querySelectorAll('.lang-option').forEach(function (o) {
+            o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
+        });
+        var navbar = document.getElementById('navbar');
+        var navTicking = false;
+        function onNavScroll() {
+            if (navTicking) return;
+            navTicking = true;
+            window.requestAnimationFrame(function () {
+                navbar.classList.toggle('scrolled', window.scrollY > 60);
+                navTicking = false;
+            });
+        }
+        window.addEventListener('scroll', onNavScroll, { passive: true });
+        onNavScroll();
+        var hamburger = document.getElementById('hamburger');
+        var navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', function () {
+            navLinks.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+        applyBlogLang(blogLang());
+    </script>
+</body>
+</html>

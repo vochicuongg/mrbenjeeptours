@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Site Loader: inline ngay dau head de hien som nhat khi vao web -->
+    <style>
+        html { background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); }
+        html::before, html::after { content: ''; position: fixed; left: 50%; z-index: 99999; pointer-events: none; }
+        html::after { top: calc(50% - 14.5px); width: 148px; height: 148px; margin: -74px 0 0 -74px; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        html::before { top: calc(50% + 87px); width: 176px; height: 3px; margin: -1.5px 0 0 -88px; border-radius: 99px; background: rgba(201,164,92,.16); }
+        html.site-loader-done { background: #171009; }
+        html.site-loader-done::before, html.site-loader-done::after { display: none; }
+        html.site-loading { overflow: hidden; }
+        #site-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(120% 90% at 50% 38%, #2a1c0e 0%, #171009 55%, #100a05 100%); opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s ease; animation: siteLoaderFailsafe .6s ease 6s forwards; }
+        #site-loader.site-loader-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+        .site-loader-badge { position: relative; width: 148px; height: 148px; display: flex; align-items: center; justify-content: center; animation: siteLoaderIn .7s ease both; }
+        .site-loader-badge img { width: 128px; height: 128px; border-radius: 50%; box-shadow: 0 18px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(201,164,92,.35), 0 0 42px rgba(201,164,92,.22); }
+        .site-loader-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(201,164,92,.18); border-top-color: #e5c57a; border-right-color: rgba(229,197,122,.55); animation: siteLoaderSpin 1.15s linear infinite; }
+        .site-loader-bar { width: 176px; height: 3px; border-radius: 99px; background: rgba(201,164,92,.16); overflow: hidden; }
+        .site-loader-bar i { display: block; height: 100%; width: 42%; border-radius: 99px; background: linear-gradient(90deg, #b98a3e, #e5c57a, #b98a3e); animation: siteLoaderSweep 1.25s ease-in-out infinite; }
+        @keyframes siteLoaderSpin { to { transform: rotate(360deg); } }
+        @keyframes siteLoaderSweep { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+        @keyframes siteLoaderIn { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
+        @keyframes siteLoaderFailsafe { to { opacity: 0; visibility: hidden; } }
+        @media (prefers-reduced-motion: reduce) { .site-loader-ring, .site-loader-bar i, .site-loader-badge, html::after { animation: none; } }
+    </style>
+    <link rel="preload" as="image" href="../assets/images/logo/logo-mr.ben.webp" fetchpriority="high" />
+    <title>Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát | Mr. Ben Jeep Tours</title>
+    <meta name="description" content="Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep." />
+    <link rel="canonical" href="https://www.mrbenjeeptours.com/blog/doi-cat-do-mui-ne-hoang-hon-truot-cat" />
+    <meta name="theme-color" content="#1A0F0A" />
+    <link rel="icon" type="image/png" sizes="48x48" href="https://www.mrbenjeeptours.com/assets/images/logo/logo_circle_gold.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát" />
+    <meta property="og:description" content="Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep." />
+    <meta property="og:url" content="https://www.mrbenjeeptours.com/blog/doi-cat-do-mui-ne-hoang-hon-truot-cat" />
+    <meta property="og:image" content="https://www.mrbenjeeptours.com/assets/images/blog/doi-cat-do-cover.webp" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="article:published_time" content="2026-12-13" />
+    <meta property="article:section" content="Kinh nghiệm" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát" />
+    <meta name="twitter:description" content="Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep." />
+    <meta name="twitter:image" content="https://www.mrbenjeeptours.com/assets/images/blog/doi-cat-do-cover.webp" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="../css/style.min.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn & Trượt Cát","description":"Đồi cát đỏ cách trung tâm Mũi Né chỉ vài phút, đẹp nhất lúc hoàng hôn khi cát chuyển màu cam cháy. Kinh nghiệm trượt cát, giờ đi đẹp và cách kết hợp tour Jeep.","image":"https://www.mrbenjeeptours.com/assets/images/blog/doi-cat-do-cover.webp","datePublished":"2026-12-13","dateModified":"2026-12-13","author":{"@type":"Organization","name":"Mr. Ben Jeep Tours"},"publisher":{"@type":"Organization","name":"Mr. Ben Jeep Tours","logo":{"@type":"ImageObject","url":"https://www.mrbenjeeptours.com/assets/images/logo/logo-mr.ben.webp"}},"mainEntityOfPage":"https://www.mrbenjeeptours.com/blog/doi-cat-do-mui-ne-hoang-hon-truot-cat"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang Chủ","item":"https://www.mrbenjeeptours.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mrbenjeeptours.com/blog"},{"@type":"ListItem","position":3,"name":"Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn & Trượt Cát","item":"https://www.mrbenjeeptours.com/blog/doi-cat-do-mui-ne-hoang-hon-truot-cat"}]}</script>
+</head>
+<body class="blog-page">
+    <div id="site-loader" role="status" aria-label="Loading Mr. Ben Jeep Tours">
+        <div class="site-loader-badge">
+            <span class="site-loader-ring" aria-hidden="true"></span>
+            <img src="../assets/images/logo/logo-mr.ben.webp" alt="" width="128" height="128" fetchpriority="high" decoding="async">
+        </div>
+        <div class="site-loader-bar" aria-hidden="true"><i></i></div>
+    </div>
+    <noscript><style>#site-loader { display: none !important; } html::before, html::after { display: none !important; } html { background: #171009; }</style></noscript>
+    <script>
+        (function () {
+            var l = document.getElementById('site-loader');
+            if (!l) return;
+            var d = document.documentElement;
+            d.classList.add('site-loading');
+            var t0 = Date.now(), done = false;
+            function hide() {
+                if (done) return;
+                done = true;
+                var wait = Math.max(0, 500 - (Date.now() - t0));
+                setTimeout(function () {
+                    l.classList.add('site-loader-hide');
+                    d.classList.remove('site-loading');
+                    d.classList.add('site-loader-done');
+                    setTimeout(function () { if (l.parentNode) l.parentNode.removeChild(l); }, 500);
+                }, wait);
+            }
+            if (document.readyState === 'complete') hide();
+            else window.addEventListener('load', hide);
+            setTimeout(hide, 2800);
+        })();
+    </script>
+    <header class="site-header">
+        <nav class="navbar" id="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="nav-logo">
+                    <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-logo-img"
+                        fetchpriority="high" width="98" height="98" />
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <!-- Logo shown only in mobile overlay -->
+                    <li class="nav-mobile-logo-item">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="nav-mobile-logo"
+                            loading="lazy" width="98" height="98" />
+                    </li>
+                    <li><a href="/" class="nav-link" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" class="nav-link" data-nav="nav.about">About</a></li>
+                    <li><a href="/#tours" class="nav-link" data-nav="nav.tours">Tours</a></li>
+                    <li><a href="/#destinations" class="nav-link" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#transfer" class="nav-link" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" class="nav-link" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" class="nav-link" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" class="nav-link active" data-nav="nav.blog">Blog</a></li>
+                </ul>
+                <!-- ── Language Switcher ── -->
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+                        <img src="../assets/images/languages/vietnam.webp" alt="VI" class="lang-flag" id="langFlagActive" /
+                            decoding="async" loading="lazy" width="39" height="39">
+                        <span class="lang-code" id="langCodeActive">VI</span>
+                        <i class="fas fa-chevron-down lang-arrow" id="langArrow"></i>
+                    </button>
+                    <ul class="lang-dropdown" id="langDropdown" role="listbox">
+                        <li class="lang-option active" data-lang="vi" data-flag="../assets/images/languages/vietnam.webp"
+                            data-label="VI" role="option">
+                            <img src="../assets/images/languages/vietnam.webp" alt="Vietnam" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Tiếng Việt</span>
+                        </li>
+                        <li class="lang-option" data-lang="en" data-flag="../assets/images/languages/usa.webp"
+                            data-label="EN" role="option">
+                            <img src="../assets/images/languages/usa.webp" alt="English" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>English</span>
+                        </li>
+                        <li class="lang-option" data-lang="ru" data-flag="../assets/images/languages/russia.webp"
+                            data-label="RU" role="option">
+                            <img src="../assets/images/languages/russia.webp" alt="Русский" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Русский</span>
+                        </li>
+                        <li class="lang-option" data-lang="zh" data-flag="../assets/images/languages/china.webp"
+                            data-label="ZH" role="option">
+                            <img src="../assets/images/languages/china.webp" alt="中文" class="lang-flag" / decoding="async"
+                                loading="lazy" width="39" height="39">
+                            <span>中文</span>
+                        </li>
+                        <li class="lang-option" data-lang="ko" data-flag="../assets/images/languages/south-korea.webp"
+                            data-label="KO" role="option">
+                            <img src="../assets/images/languages/south-korea.webp" alt="한국어" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>한국어</span>
+                        </li>
+                        <li class="lang-option" data-lang="de" data-flag="../assets/images/languages/germany.webp"
+                            data-label="DE" role="option">
+                            <img src="../assets/images/languages/germany.webp" alt="Deutsch" class="lang-flag" /
+                                decoding="async" loading="lazy" width="39" height="39">
+                            <span>Deutsch</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="/#tours" class="btn btn-gold nav-cta" data-nav="nav.bookNow">Book Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <section class="article-hero">
+        <div class="article-wrap">
+            <a class="article-back" href="/blog" data-ui="back">← Tất cả bài viết</a>
+            <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+            <h1 id="articleTitle">Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát</h1>
+        </div>
+    </section>
+    <main class="blog-main article-main">
+        <article class="article-wrap">
+            <img class="article-cover" src="../assets/images/blog/doi-cat-do-cover.webp" alt="Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn &amp; Trượt Cát" fetchpriority="high">
+            <div class="article-body" id="articleBody"><p>Nếu đồi cát trắng Bàu Trắng nổi tiếng với bình minh thì <strong>đồi cát đỏ</strong> là nơi ngắm hoàng hôn đẹp nhất Mũi Né. Nằm ngay trên đường Võ Nguyên Giáp, cách khu resort Hàm Tiến chỉ khoảng 5–10 phút, đồi cát đỏ có màu cam cháy đặc trưng nhờ hàm lượng sắt trong cát. Vào cuối buổi chiều, khi nắng xiên, cả triền cát chuyển sang tông đỏ rực, tương phản với biển xanh phía Hòn Rơm — khung cảnh khiến nơi này luôn nằm trong lịch trình tour Jeep buổi chiều.</p><figure><img src="../assets/images/blog/doi-cat-do-1.webp" alt="Từ đồi cát đỏ nhìn ra biển và Hòn Rơm (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Từ đồi cát đỏ nhìn ra biển và Hòn Rơm (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Đi đồi cát đỏ lúc nào đẹp nhất?</h2><p>Thời điểm lý tưởng là <strong>16:30–18:00</strong>. Trước 15:00 cát rất nóng, đi chân trần dễ bị bỏng rát và ánh sáng gắt làm ảnh bị cháy. Từ 16:30 nắng dịu dần, gió biển mát, màu cát lên đậm nhất khoảng 30 phút trước hoàng hôn. Nếu đi tour Jeep khung <strong>13:30</strong>, đồi cát đỏ thường là điểm dừng cuối để bạn ngắm trọn hoàng hôn rồi về khách sạn.</p><h2>Trượt cát — trải nghiệm không nên bỏ qua</h2><p>Trượt cát là hoạt động được yêu thích nhất tại đây. Bạn thuê tấm ván nhựa của người dân địa phương ngay chân đồi (giá khoảng 20.000–30.000₫/ván, nhớ thỏa thuận trước), leo lên đỉnh triền cát dốc rồi trượt xuống. Mẹo nhỏ: ngồi hơi ngả người ra sau, hai tay giữ chặt mép ván và đừng quên cười — ảnh chụp lúc trượt luôn là ảnh vui nhất chuyến đi. Trẻ em nên trượt ở triền thấp và có người lớn đi kèm.</p><figure><img src="../assets/images/blog/doi-cat-do-2.webp" alt="Triền cát đỏ thoai thoải, điểm trượt cát quen thuộc (Ảnh: Wikimedia Commons)" loading="lazy" decoding="async"><figcaption>Triền cát đỏ thoai thoải, điểm trượt cát quen thuộc (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Kinh nghiệm thực tế</h2><ul><li><strong>Trang phục:</strong> đồ sáng màu (trắng, vàng, đỏ) nổi bật trên nền cát cam; tránh váy quá dài khi trượt cát.</li><li><strong>Giày dép:</strong> dép lê hoặc đi chân trần trên cát chiều mát; giày thể thao sẽ đầy cát.</li><li><strong>Chống nắng:</strong> kem chống nắng, kính râm và nước uống — trên đồi không có bóng râm.</li><li><strong>Bảo vệ máy ảnh:</strong> cát đỏ rất mịn, dễ lọt vào ống kính; mang túi zip hoặc khăn bọc máy.</li><li><strong>Giữ vệ sinh:</strong> mang rác xuống chân đồi, đừng để lại chai nhựa trên cát.</li></ul><h2>Kết hợp lịch trình</h2><p>Đồi cát đỏ nằm trên cùng cung đường với Suối Tiên và làng chài, nên cách đi tiện nhất là <a href="/#tours">tour Jeep buổi chiều 13:30</a>: Suối Tiên → làng chài → đồi cát trắng → đồi cát đỏ ngắm hoàng hôn. Tour riêng <strong>500.000₫/xe</strong>, tour ghép <strong>150.000₫/người</strong>, đón trả tận khách sạn. Nếu tự đi xe máy, bãi gửi xe ngay chân đồi, bạn chỉ cần leo bộ khoảng 5 phút là tới đỉnh.</p></div>
+            <div class="article-cta">
+                <h3 data-ui="ctaTitle">Sẵn sàng khám phá Mũi Né?</h3>
+                <p data-ui="ctaText">Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.</p>
+                <a href="/#tours" data-ui="ctaBtn">Đặt Tour Ngay</a>
+            </div>
+        </article>
+        <section class="blog-related">
+            <h2 data-ui="related">Bài viết liên quan</h2>
+            <div class="blog-grid" id="relatedGrid">
+            <a class="blog-card" href="/blog/suoi-tien-mui-ne-loi-suoi-cat-do">
+                <img src="../assets/images/blog/suoi-tien-cover.webp" alt="Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-13">13/12/2026</time></div>
+                    <h2>Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá</h2>
+                    <p>Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/lang-chai-mui-ne-cho-hai-san-sang-som">
+                <img src="../assets/images/blog/lang-chai-cover.webp" alt="Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Kinh nghiệm</span><time datetime="2026-12-12">12/12/2026</time></div>
+                    <h2>Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm &amp; Thuyền Thúng</h2>
+                    <p>Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            <a class="blog-card" href="/blog/thap-po-sah-inu-di-tich-cham-phan-thiet">
+                <img src="../assets/images/blog/po-sah-inu-cover.webp" alt="Tháp Pô Sah Inư: Di Tích Chăm Cổ Giữa Phan Thiết" loading="lazy">
+                <div class="blog-card-body">
+                    <div class="blog-meta"><span class="blog-tag">Văn hóa</span><time datetime="2026-12-12">12/12/2026</time></div>
+                    <h2>Tháp Pô Sah Inư: Di Tích Chăm Cổ Giữa Phan Thiết</h2>
+                    <p>Cụm tháp Chăm hơn 1.200 năm tuổi trên đồi Bà Nài, nơi thờ công chúa Pô Sah Inư. Lịch sử, kiến trúc gạch nung độc đáo và cách ghé thăm kết hợp tour Mũi Né.</p>
+                    <span class="blog-readmore">Đọc tiếp →</span>
+                </div>
+            </a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-top-bar"></div>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="footer-logo-link">
+                    <div class="footer-logo-text">
+                        <img decoding="async" src="../assets/images/logo/logo-mr.ben.webp" alt="Mr. Ben Jeep Tours" class="footer-logo-img"
+                            loading="lazy" width="60" height="60" />
+                        <span class="footer-logo-name">MR. BEN</span>
+                        <span class="footer-logo-sub">JEEP TOURS</span>
+                    </div>
+                </a>
+                <div class="footer-divider"></div>
+                <p data-nav="footer.desc">Your premier partner for luxury off-road adventures across the stunning
+                    landscapes of Mũi Né and Phan Thiết, Vietnam.</p>
+                <div class="social-links">
+                    <a href="https://www.tripadvisor.com/Attraction_Review-g298086-d34263740-Reviews-Mr_Ben_Jeep_Tours_Mui_Ne-Phan_Thiet_Binh_Thuan_Province.html"
+                        target="_blank" rel="nofollow noopener noreferrer" aria-label="Tripadvisor"><span class="fa-icon-wrapper"
+                            style="display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em;"><svg
+                                fill="currentColor" width="1em" height="1em" style="display: block;" role="img"
+                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <title>Tripadvisor</title>
+                                <path
+                                    d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z" />
+                            </svg></span></a>
+                    <a href="https://www.facebook.com/binh.jeep" target="_blank" rel="nofollow noopener noreferrer" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@mr.ben.jeep.tour" target="_blank" rel="nofollow noopener noreferrer" aria-label="TikTok"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://zalo.me/84913140196" target="_blank" rel="nofollow noopener noreferrer" aria-label="Zalo"><span
+                            class="zalo-iconn">Z</span></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-nav="footer.quickLinks">Quick Links</h3>
+                <ul>
+                    <li><a href="/" data-nav="nav.home">Home</a></li>
+                    <li><a href="/#about" data-nav="nav.about">About Us</a></li>
+                    <li><a href="/#destinations" data-nav="nav.destinations">Destinations</a></li>
+                    <li><a href="/#tours" data-nav="nav.tours">Our Tours</a></li>
+                    <li><a href="/#transfer" data-nav="nav.transfer">Xe Đưa Đón</a></li>
+                    <li><a href="/#gallery" data-nav="nav.gallery">Gallery</a></li>
+                    <li><a href="/#contact" data-nav="nav.contact">Contact</a></li>
+                    <li><a href="/blog" data-nav="nav.blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 data-nav="footer.contactInfo">Contact Info</h3>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-building"></i> <strong class="footer-brand-name">Mr. Ben Jeep Tours Mũi Né - Booking Jeep Tours Luxury</strong></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/7CF1KAZfZNa7NjnP6"
+                            target="_blank" rel="noopener noreferrer">329 Nguyễn Đình Chiểu, Mũi Né, Phan Thiết, Lâm Đồng</a></li>
+                    <li><i class="fas fa-phone-alt"></i><a href="tel:+84913140196">+84 913 140 196</a></li>
+                    <li><i class="fas fa-clock"></i> <span data-nav="footer.hours">Mở cửa 24/7 (Cả ngày &amp; Đêm)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="footer-map">
+                <h3 data-nav="footer.findUs">Find Us</h3>
+                <div class="footer-map-wrap">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.2!2d108.2423205!3d10.9546982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31768f003792ad01%3A0x3fbd5b9fe044b996!2sMr.%20Ben%20Jeep%20Tours%20M%C5%A9i%20N%C3%A9%20-%20Booking%20Jeep%20Tours%20Luxury!5e0!3m2!1svi!2svn!4v1700000000000"
+                        width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Mr. Ben Jeep Tours Mũi Né - Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                <span data-nav="footer.copy">© 2026 Mr. Ben Jeep Tours. Designed and developed by</span>
+                <a href="https://vochicuong.is-a.dev" target="_blank" class="gold-text"
+                    style="font-weight: 600; text-decoration: none;">Võ Chí Cường</a>
+            </p>
+        </div>
+    </footer>
+    <script>
+        var ARTICLE = {"title":{"vi":"Đồi Cát Đỏ Mũi Né: Ngắm Hoàng Hôn & Trượt Cát","en":"Red Sand Dunes Mui Ne: Sunset Views & Sand Sliding","ru":"Красные дюны Муй Не: закат и катание с дюн","zh":"美奈红沙丘：赏日落与滑沙全攻略","ko":"무이네 레드 샌드듄: 일몰과 샌드 슬라이딩","de":"Rote Sanddünen Mui Ne: Sonnenuntergang & Sandrutschen"},"body":{"vi":"<p>Nếu đồi cát trắng Bàu Trắng nổi tiếng với bình minh thì <strong>đồi cát đỏ</strong> là nơi ngắm hoàng hôn đẹp nhất Mũi Né. Nằm ngay trên đường Võ Nguyên Giáp, cách khu resort Hàm Tiến chỉ khoảng 5–10 phút, đồi cát đỏ có màu cam cháy đặc trưng nhờ hàm lượng sắt trong cát. Vào cuối buổi chiều, khi nắng xiên, cả triền cát chuyển sang tông đỏ rực, tương phản với biển xanh phía Hòn Rơm — khung cảnh khiến nơi này luôn nằm trong lịch trình tour Jeep buổi chiều.</p><figure><img src=\"../assets/images/blog/doi-cat-do-1.webp\" alt=\"Từ đồi cát đỏ nhìn ra biển và Hòn Rơm (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Từ đồi cát đỏ nhìn ra biển và Hòn Rơm (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Đi đồi cát đỏ lúc nào đẹp nhất?</h2><p>Thời điểm lý tưởng là <strong>16:30–18:00</strong>. Trước 15:00 cát rất nóng, đi chân trần dễ bị bỏng rát và ánh sáng gắt làm ảnh bị cháy. Từ 16:30 nắng dịu dần, gió biển mát, màu cát lên đậm nhất khoảng 30 phút trước hoàng hôn. Nếu đi tour Jeep khung <strong>13:30</strong>, đồi cát đỏ thường là điểm dừng cuối để bạn ngắm trọn hoàng hôn rồi về khách sạn.</p><h2>Trượt cát — trải nghiệm không nên bỏ qua</h2><p>Trượt cát là hoạt động được yêu thích nhất tại đây. Bạn thuê tấm ván nhựa của người dân địa phương ngay chân đồi (giá khoảng 20.000–30.000₫/ván, nhớ thỏa thuận trước), leo lên đỉnh triền cát dốc rồi trượt xuống. Mẹo nhỏ: ngồi hơi ngả người ra sau, hai tay giữ chặt mép ván và đừng quên cười — ảnh chụp lúc trượt luôn là ảnh vui nhất chuyến đi. Trẻ em nên trượt ở triền thấp và có người lớn đi kèm.</p><figure><img src=\"../assets/images/blog/doi-cat-do-2.webp\" alt=\"Triền cát đỏ thoai thoải, điểm trượt cát quen thuộc (Ảnh: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Triền cát đỏ thoai thoải, điểm trượt cát quen thuộc (Ảnh: Wikimedia Commons)</figcaption></figure><h2>Kinh nghiệm thực tế</h2><ul><li><strong>Trang phục:</strong> đồ sáng màu (trắng, vàng, đỏ) nổi bật trên nền cát cam; tránh váy quá dài khi trượt cát.</li><li><strong>Giày dép:</strong> dép lê hoặc đi chân trần trên cát chiều mát; giày thể thao sẽ đầy cát.</li><li><strong>Chống nắng:</strong> kem chống nắng, kính râm và nước uống — trên đồi không có bóng râm.</li><li><strong>Bảo vệ máy ảnh:</strong> cát đỏ rất mịn, dễ lọt vào ống kính; mang túi zip hoặc khăn bọc máy.</li><li><strong>Giữ vệ sinh:</strong> mang rác xuống chân đồi, đừng để lại chai nhựa trên cát.</li></ul><h2>Kết hợp lịch trình</h2><p>Đồi cát đỏ nằm trên cùng cung đường với Suối Tiên và làng chài, nên cách đi tiện nhất là <a href=\"/#tours\">tour Jeep buổi chiều 13:30</a>: Suối Tiên → làng chài → đồi cát trắng → đồi cát đỏ ngắm hoàng hôn. Tour riêng <strong>500.000₫/xe</strong>, tour ghép <strong>150.000₫/người</strong>, đón trả tận khách sạn. Nếu tự đi xe máy, bãi gửi xe ngay chân đồi, bạn chỉ cần leo bộ khoảng 5 phút là tới đỉnh.</p>","en":"<p>If the White Sand Dunes are famous for sunrise, the <strong>Red Sand Dunes</strong> are Mui Ne's best sunset spot. Right on Vo Nguyen Giap road, 5–10 minutes from the Ham Tien resorts, the dunes glow burnt-orange thanks to iron in the sand. In late afternoon the whole slope turns deep red against the blue sea towards Hon Rom — which is why this stop anchors every afternoon Jeep tour.</p><figure><img src=\"../assets/images/blog/doi-cat-do-1.webp\" alt=\"View from the Red Dunes towards the sea and Hon Rom (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>View from the Red Dunes towards the sea and Hon Rom (Photo: Wikimedia Commons)</figcaption></figure><h2>When is the best time to go?</h2><p>The sweet spot is <strong>16:30–18:00</strong>. Before 15:00 the sand is painfully hot and the light is harsh. From 16:30 the sun softens, the sea breeze picks up and the sand colour peaks about 30 minutes before sunset. On the <strong>13:30</strong> Jeep tour, the Red Dunes are usually the final stop so you can watch the full sunset before heading back.</p><h2>Sand sliding</h2><p>Rent a plastic board from locals at the foot of the dune (about 20,000–30,000₫, agree the price first), climb the steep slope and slide down. Lean back slightly, hold the board edges and smile — sliding photos are always the happiest of the trip. Children should use the lower slopes with an adult.</p><figure><img src=\"../assets/images/blog/doi-cat-do-2.webp\" alt=\"The gentle red slope, a favourite sliding spot (Photo: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>The gentle red slope, a favourite sliding spot (Photo: Wikimedia Commons)</figcaption></figure><h2>Practical tips</h2><ul><li><strong>Outfits:</strong> bright colours (white, yellow, red) pop against the orange sand; avoid long dresses for sliding.</li><li><strong>Footwear:</strong> flip-flops or barefoot on the cooler afternoon sand; sneakers just fill with sand.</li><li><strong>Sun protection:</strong> sunscreen, sunglasses and water — there is no shade on the dune.</li><li><strong>Camera care:</strong> the fine red sand gets everywhere; bring a zip bag or cloth wrap.</li><li><strong>Leave no trace:</strong> carry your rubbish back down.</li></ul><h2>Combine your itinerary</h2><p>The Red Dunes share the road with Fairy Stream and the fishing village, so the easiest way is the <a href=\"/#tours\">13:30 afternoon Jeep tour</a>: Fairy Stream → fishing village → White Dunes → Red Dunes for sunset. Private tour <strong>500,000₫ per Jeep</strong>, group tour <strong>150,000₫ per person</strong>, hotel pickup included. Riding yourself, parking is at the foot of the dune and the top is a 5-minute climb.</p>","ru":"<p>Если Белые дюны знамениты рассветом, то <strong>Красные дюны</strong> — лучшее место для заката в Муй Не. Они находятся прямо на дороге Во Нгуен Зяп, в 5–10 минутах от курортов Хам Тьен, а оранжево-красный цвет песку даёт железо. К вечеру весь склон становится насыщенно-красным на фоне синего моря в сторону Хон Ром.</p><figure><img src=\"../assets/images/blog/doi-cat-do-1.webp\" alt=\"Вид с Красных дюн на море и Хон Ром (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Вид с Красных дюн на море и Хон Ром (Фото: Wikimedia Commons)</figcaption></figure><h2>Когда лучше ехать?</h2><p>Идеальное время — <strong>16:30–18:00</strong>. До 15:00 песок очень горячий, а свет жёсткий. С 16:30 солнце смягчается, а цвет песка достигает пика примерно за 30 минут до заката. В джип-туре на <strong>13:30</strong> Красные дюны обычно последняя остановка.</p><h2>Катание с дюн</h2><p>Арендуйте пластиковую доску у местных жителей у подножия (около 20 000–30 000₫, договоритесь заранее), поднимитесь на склон и скатитесь вниз. Слегка отклонитесь назад и держитесь за края доски. Детям лучше кататься с низких склонов со взрослыми.</p><figure><img src=\"../assets/images/blog/doi-cat-do-2.webp\" alt=\"Пологий красный склон для катания (Фото: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Пологий красный склон для катания (Фото: Wikimedia Commons)</figcaption></figure><h2>Практические советы</h2><ul><li><strong>Одежда:</strong> яркие цвета красиво смотрятся на оранжевом песке.</li><li><strong>Обувь:</strong> шлёпанцы или босиком; кроссовки наберут песка.</li><li><strong>Защита от солнца:</strong> крем, очки и вода — тени на дюне нет.</li><li><strong>Фотоаппарат:</strong> мелкий красный песок проникает везде, возьмите чехол.</li></ul><h2>Как совместить маршрут</h2><p>Красные дюны находятся на одной дороге с Ручьём Фей и рыбацкой деревней, поэтому удобнее всего <a href=\"/#tours\">дневной джип-тур в 13:30</a>. Частный тур — <strong>500 000₫ за джип</strong>, групповой — <strong>150 000₫ с человека</strong>, с трансфером от отеля.</p>","zh":"<p>如果说白沙丘以日出闻名，那么<strong>红沙丘</strong>就是美奈最佳的日落观赏地。它位于武元甲大道旁，距咸进度假区仅5–10分钟，沙中含铁使沙丘呈现独特的橙红色。傍晚时分，整片沙坡染成深红，与远处昏罗马方向的蓝色大海形成鲜明对比。</p><figure><img src=\"../assets/images/blog/doi-cat-do-1.webp\" alt=\"从红沙丘眺望大海与昏罗马（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>从红沙丘眺望大海与昏罗马（图片：Wikimedia Commons）</figcaption></figure><h2>什么时候去最好？</h2><p>最佳时间是<strong>16:30–18:00</strong>。15:00之前沙面滚烫、光线刺眼；16:30后阳光柔和，海风清凉，日落前约30分钟沙色最浓。参加<strong>13:30</strong>吉普之旅时，红沙丘通常是最后一站，正好完整欣赏日落。</p><h2>滑沙体验</h2><p>在沙丘脚下向当地人租一块塑料滑沙板（约20,000–30,000₫，先谈好价格），爬上陡坡滑下。身体稍向后仰、双手抓紧板边。儿童应在成人陪同下在缓坡滑行。</p><figure><img src=\"../assets/images/blog/doi-cat-do-2.webp\" alt=\"平缓的红沙坡，热门滑沙点（图片：Wikimedia Commons）\" loading=\"lazy\" decoding=\"async\"><figcaption>平缓的红沙坡，热门滑沙点（图片：Wikimedia Commons）</figcaption></figure><h2>实用贴士</h2><ul><li><strong>穿搭：</strong>白色、黄色、红色等亮色在橙色沙面上最出片。</li><li><strong>鞋履：</strong>拖鞋或赤脚；运动鞋只会灌满沙子。</li><li><strong>防晒：</strong>防晒霜、墨镜和水——沙丘上没有阴凉处。</li><li><strong>相机：</strong>红沙细腻易进镜头，带密封袋保护。</li></ul><h2>行程搭配</h2><p>红沙丘与仙女溪、渔村在同一条路上，最方便的是参加<a href=\"/#tours\">13:30下午吉普之旅</a>：仙女溪→渔村→白沙丘→红沙丘赏日落。包车<strong>500,000₫/辆</strong>，拼团<strong>150,000₫/人</strong>，酒店接送。</p>","ko":"<p>화이트 샌드듄이 일출로 유명하다면 <strong>레드 샌드듄</strong>은 무이네 최고의 일몰 명소입니다. 보응우옌잡 도로변, 함티엔 리조트에서 5–10분 거리에 있으며 모래 속 철분 때문에 주황빛 붉은색을 띱니다. 늦은 오후가 되면 비탈 전체가 짙은 붉은색으로 물들어 혼롬 방향의 푸른 바다와 대비를 이룹니다.</p><figure><img src=\"../assets/images/blog/doi-cat-do-1.webp\" alt=\"레드 듄에서 바라본 바다와 혼롬 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>레드 듄에서 바라본 바다와 혼롬 (사진: Wikimedia Commons)</figcaption></figure><h2>언제 가는 것이 좋을까요?</h2><p>최적의 시간은 <strong>16:30–18:00</strong>입니다. 15:00 이전에는 모래가 뜨겁고 빛이 강합니다. 16:30부터 햇살이 부드러워지고 일몰 30분 전쯤 모래 색이 가장 진해집니다. <strong>13:30</strong> 지프 투어에서는 레드 듄이 보통 마지막 코스입니다.</p><h2>샌드 슬라이딩</h2><p>듄 아래에서 현지인에게 플라스틱 보드를 빌려(약 20,000–30,000₫, 가격 먼저 합의) 비탈을 올라 미끄러져 내려오세요. 몸을 살짝 뒤로 젖히고 보드 가장자리를 잡으세요. 어린이는 어른과 함께 완만한 비탈에서 타는 것이 좋습니다.</p><figure><img src=\"../assets/images/blog/doi-cat-do-2.webp\" alt=\"완만한 붉은 비탈, 인기 슬라이딩 장소 (사진: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>완만한 붉은 비탈, 인기 슬라이딩 장소 (사진: Wikimedia Commons)</figcaption></figure><h2>실용 팁</h2><ul><li><strong>옷차림:</strong> 흰색·노란색·빨간색 등 밝은 색이 주황 모래와 잘 어울립니다.</li><li><strong>신발:</strong> 슬리퍼나 맨발이 좋고, 운동화에는 모래만 가득 찹니다.</li><li><strong>자외선 차단:</strong> 선크림, 선글라스, 물 — 듄에는 그늘이 없습니다.</li><li><strong>카메라:</strong> 고운 붉은 모래가 들어가기 쉬우니 지퍼백을 준비하세요.</li></ul><h2>일정 연계</h2><p>레드 듄은 요정의 샘, 어촌 마을과 같은 길에 있어 <a href=\"/#tours\">13:30 오후 지프 투어</a>가 가장 편리합니다. 프라이빗 <strong>500,000₫/대</strong>, 그룹 <strong>150,000₫/인</strong>, 호텔 픽업 포함.</p>","de":"<p>Während die Weißen Dünen für den Sonnenaufgang berühmt sind, sind die <strong>Roten Sanddünen</strong> der beste Sonnenuntergangsort in Mui Ne. Direkt an der Vo-Nguyen-Giap-Straße, 5–10 Minuten von den Resorts in Ham Tien, leuchten sie durch Eisen im Sand burnt-orange. Am späten Nachmittag färbt sich der ganze Hang tiefrot vor dem blauen Meer in Richtung Hon Rom.</p><figure><img src=\"../assets/images/blog/doi-cat-do-1.webp\" alt=\"Blick von den Roten Dünen aufs Meer und Hon Rom (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Blick von den Roten Dünen aufs Meer und Hon Rom (Foto: Wikimedia Commons)</figcaption></figure><h2>Beste Besuchszeit</h2><p>Ideal ist <strong>16:30–18:00 Uhr</strong>. Vor 15:00 Uhr ist der Sand schmerzhaft heiß und das Licht hart. Ab 16:30 Uhr wird die Sonne weicher, und etwa 30 Minuten vor Sonnenuntergang ist die Sandfarbe am intensivsten. Bei der Jeep-Tour um <strong>13:30 Uhr</strong> sind die Roten Dünen meist der letzte Stopp.</p><h2>Sandrutschen</h2><p>Mieten Sie am Fuß der Düne ein Plastikboard von Einheimischen (ca. 20.000–30.000₫, Preis vorher vereinbaren), klettern Sie den steilen Hang hinauf und rutschen Sie hinunter. Leicht zurücklehnen und die Boardkanten festhalten. Kinder sollten mit Erwachsenen die flacheren Hänge nutzen.</p><figure><img src=\"../assets/images/blog/doi-cat-do-2.webp\" alt=\"Der sanfte rote Hang, beliebter Rutschplatz (Foto: Wikimedia Commons)\" loading=\"lazy\" decoding=\"async\"><figcaption>Der sanfte rote Hang, beliebter Rutschplatz (Foto: Wikimedia Commons)</figcaption></figure><h2>Praktische Tipps</h2><ul><li><strong>Kleidung:</strong> Helle Farben (Weiß, Gelb, Rot) wirken toll auf orangefarbenem Sand.</li><li><strong>Schuhe:</strong> Flip-Flops oder barfuß; Sneaker füllen sich nur mit Sand.</li><li><strong>Sonnenschutz:</strong> Creme, Sonnenbrille und Wasser — es gibt keinen Schatten.</li><li><strong>Kamera:</strong> Feiner roter Sand dringt überall ein; Zip-Beutel mitnehmen.</li></ul><h2>Route kombinieren</h2><p>Die Roten Dünen liegen an derselben Straße wie Fairy Stream und das Fischerdorf, daher ist die <a href=\"/#tours\">Nachmittags-Jeep-Tour um 13:30 Uhr</a> am einfachsten. Privat <strong>500.000₫ pro Jeep</strong>, Gruppe <strong>150.000₫ pro Person</strong>, Hotelabholung inklusive.</p>"}};
+        var RELATED = [{"slug":"suoi-tien-mui-ne-loi-suoi-cat-do","date":"2026-12-13","cover":"assets/images/blog/suoi-tien-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Suối Tiên Mũi Né: Lội Suối Cát Đỏ Giữa Vách Đá","en":"Fairy Stream Mui Ne: Walking the Red-Sand Canyon","ru":"Ручей Фей в Муй Не: прогулка по красному каньону","zh":"美奈仙女溪：赤脚漫步红沙峡谷","ko":"무이네 요정의 샘: 붉은 모래 협곡 산책","de":"Fairy Stream Mui Ne: Wanderung durch den roten Canyon"},"excerpt":{"vi":"Suối Tiên là dòng suối cạn chảy giữa vách cát đỏ và đá vôi trắng kỳ vĩ ngay sau khu resort Hàm Tiến. Đi khi nào, mang giày gì và những lưu ý để chuyến lội suối trọn vẹn.","en":"Fairy Stream is a shallow stream winding between red sand walls and white limestone cliffs behind Ham Tien. When to go, what to wear and tips for the walk.","ru":"Ручей Фей — мелкий ручей между красными песчаными стенами и белыми известняковыми скалами за Хам Тьен. Когда ехать и что надеть.","zh":"仙女溪是咸进度假区后方一条在红沙壁与白色石灰岩崖之间蜿蜒的浅溪。何时去、穿什么鞋、注意事项一览。","ko":"요정의 샘은 함티엔 리조트 뒤편, 붉은 모래 절벽과 흰 석회암 사이를 흐르는 얕은 개울입니다. 방문 시간과 신발, 주의사항을 정리했습니다.","de":"Der Fairy Stream ist ein flacher Bach zwischen roten Sandwänden und weißen Kalkklippen hinter Ham Tien. Beste Zeit, Schuhwerk und Tipps."}},{"slug":"lang-chai-mui-ne-cho-hai-san-sang-som","date":"2026-12-12","cover":"assets/images/blog/lang-chai-cover.webp","tag":"Kinh nghiệm","title":{"vi":"Làng Chài Mũi Né: Chợ Hải Sản Sáng Sớm & Thuyền Thúng","en":"Mui Ne Fishing Village: Dawn Seafood Market & Basket Boats","ru":"Рыбацкая деревня Муй Не: утренний рынок и лодки-корзины","zh":"美奈渔村：清晨海鲜市场与簸箕船","ko":"무이네 어촌 마을: 새벽 수산시장과 바구니배","de":"Fischerdorf Mui Ne: Fischmarkt im Morgengrauen & Korbboote"},"excerpt":{"vi":"Hàng trăm thuyền thúng đủ màu neo đậu trên vịnh Mũi Né, chợ hải sản họp từ 5 giờ sáng. Cách xem làng chài đẹp nhất và mua hải sản tươi đúng giá.","en":"Hundreds of colourful basket boats anchor in Mui Ne bay and the seafood market starts at 5 AM. How to see the village at its best and buy seafood at fair prices.","ru":"Сотни разноцветных лодок-корзин в бухте Муй Не, рыбный рынок с 5 утра. Как увидеть деревню в лучшем виде и купить морепродукты по честной цене.","zh":"数百艘彩色簸箕船停泊在美奈湾，海鲜市场清晨5点开市。如何欣赏渔村最美时刻并以公道价格买海鲜。","ko":"수백 척의 알록달록한 바구니배가 무이네 만에 정박하고 수산시장은 새벽 5시에 열립니다. 어촌을 가장 아름답게 보는 법과 해산물 구입 팁.","de":"Hunderte bunte Korbboote ankern in der Bucht von Mui Ne, der Fischmarkt beginnt um 5 Uhr. So erleben Sie das Dorf am schönsten und kaufen fair ein."}},{"slug":"thap-po-sah-inu-di-tich-cham-phan-thiet","date":"2026-12-12","cover":"assets/images/blog/po-sah-inu-cover.webp","tag":"Văn hóa","title":{"vi":"Tháp Pô Sah Inư: Di Tích Chăm Cổ Giữa Phan Thiết","en":"Po Sah Inu Towers: Ancient Cham Heritage in Phan Thiet","ru":"Башни По Сах Ину: древнее наследие чамов в Фантьете","zh":"婆沙努塔：潘切古老的占婆遗迹","ko":"포사인 탑: 판티엣의 고대 참파 유적","de":"Po-Sah-Inu-Türme: Altes Cham-Erbe in Phan Thiet"},"excerpt":{"vi":"Cụm tháp Chăm hơn 1.200 năm tuổi trên đồi Bà Nài, nơi thờ công chúa Pô Sah Inư. Lịch sử, kiến trúc gạch nung độc đáo và cách ghé thăm kết hợp tour Mũi Né.","en":"A Cham tower complex over 1,200 years old on Ba Nai hill, honouring Princess Po Sah Inu. Its history, unique fired-brick architecture and how to visit from Mui Ne.","ru":"Комплекс чамских башен возрастом более 1200 лет на холме Ба Най в честь принцессы По Сах Ину. История, архитектура и как посетить из Муй Не.","zh":"巴奈山丘上逾1200年历史的占婆塔群，供奉婆沙努公主。历史、独特的烧砖建筑与从美奈前往的方式。","ko":"바나이 언덕 위 1,200년 넘는 역사의 참파 탑군, 포사인 공주를 기리는 곳. 역사와 독특한 벽돌 건축, 무이네에서 방문하는 방법.","de":"Ein über 1.200 Jahre alter Cham-Turmkomplex auf dem Ba-Nai-Hügel zu Ehren von Prinzessin Po Sah Inu. Geschichte, Backsteinarchitektur und Besuch ab Mui Ne."}}];
+    </script>
+    <script>
+        var BLOG_UI = {"vi":{"blog":"Blog","home":"Trang Chủ","tours":"Jeep Tours","dest":"Điểm Đến","contact":"Liên Hệ","heading":"Blog Mr. Ben","sub":"Kinh nghiệm du lịch Mũi Né, tour Jeep và xe đưa đón — chia sẻ từ đội ngũ địa phương.","readMore":"Đọc tiếp","related":"Bài viết liên quan","back":"← Tất cả bài viết","ctaTitle":"Sẵn sàng khám phá Mũi Né?","ctaText":"Đặt tour Jeep đón bình minh hoặc xe đưa đón sân bay — xác nhận nhanh qua WhatsApp/Zalo.","ctaBtn":"Đặt Tour Ngay"},"en":{"blog":"Blog","home":"Home","tours":"Jeep Tours","dest":"Destinations","contact":"Contact","heading":"Mr. Ben Blog","sub":"Mui Ne travel tips, Jeep tours and transfers — from our local team.","readMore":"Read more","related":"Related articles","back":"← All articles","ctaTitle":"Ready to explore Mui Ne?","ctaText":"Book a sunrise Jeep tour or airport transfer — fast confirmation via WhatsApp/Zalo.","ctaBtn":"Book a Tour"},"ru":{"blog":"Блог","home":"Главная","tours":"Джип-туры","dest":"Направления","contact":"Контакты","heading":"Блог Mr. Ben","sub":"Советы по Муй Не, джип-туры и трансферы от местной команды.","readMore":"Читать далее","related":"Похожие статьи","back":"← Все статьи","ctaTitle":"Готовы исследовать Муй Не?","ctaText":"Забронируйте джип-тур на рассвете или трансфер — быстрое подтверждение в WhatsApp/Zalo.","ctaBtn":"Забронировать тур"},"zh":{"blog":"博客","home":"首页","tours":"吉普之旅","dest":"目的地","contact":"联系我们","heading":"Mr. Ben 博客","sub":"美奈旅行贴士、吉普之旅与接送服务——来自本地团队的分享。","readMore":"阅读更多","related":"相关文章","back":"← 全部文章","ctaTitle":"准备好探索美奈了吗？","ctaText":"预订日出吉普之旅或机场接送——通过 WhatsApp/Zalo 快速确认。","ctaBtn":"立即预订"},"ko":{"blog":"블로그","home":"홈","tours":"지프 투어","dest":"여행지","contact":"연락처","heading":"Mr. Ben 블로그","sub":"무이네 여행 팁, 지프 투어와 픽업 서비스 — 현지 팀의 이야기.","readMore":"더 읽기","related":"관련 글","back":"← 모든 글","ctaTitle":"무이네를 탐험할 준비 되셨나요?","ctaText":"일출 지프 투어나 공항 픽업을 예약하세요 — WhatsApp/Zalo로 빠른 확인.","ctaBtn":"투어 예약하기"},"de":{"blog":"Blog","home":"Start","tours":"Jeep-Touren","dest":"Ziele","contact":"Kontakt","heading":"Mr. Ben Blog","sub":"Reisetipps für Mui Ne, Jeep-Touren und Transfers — von unserem lokalen Team.","readMore":"Weiterlesen","related":"Ähnliche Artikel","back":"← Alle Artikel","ctaTitle":"Bereit, Mui Ne zu entdecken?","ctaText":"Buchen Sie eine Jeep-Tour zum Sonnenaufgang oder einen Flughafentransfer — schnelle Bestätigung per WhatsApp/Zalo.","ctaBtn":"Tour buchen"}};
+        var NAV_UI = {"vi":{"nav.home":"Trang Chủ","nav.about":"Giới Thiệu","nav.destinations":"Điểm Đến","nav.tours":"Jeep Tours","nav.gallery":"Thư Viện","nav.contact":"Liên Hệ","nav.blog":"Blog","nav.bookNow":"Đặt Ngay","footer.desc":"Đối tác hàng đầu cho các chuyến phưu lưu cao cấp qua những cảnh quan tuyệt đẹp của Mũi Né và Phan Thiết, Việt Nam.","footer.quickLinks":"Liên Kết Nhanh","footer.contactInfo":"Thông Tin Liên Hệ","footer.hours":"Mở cửa 24/7 (Cả ngày & Đêm)","footer.findUs":"Tìm Chúng Tôi","footer.copy":"© 2026 Mr. Ben Jeep Tours. Thiết kế và phát triển bởi","nav.transfer":"Xe Đưa Đón"},"en":{"nav.home":"Home","nav.about":"About","nav.destinations":"Destinations","nav.tours":"Jeep Tours","nav.gallery":"Gallery","nav.contact":"Contact","nav.blog":"Blog","nav.bookNow":"Book Now","footer.desc":"Your premier partner for luxury off-road adventures across the stunning landscapes of Mũi Né and Phan Thiết, Vietnam.","footer.quickLinks":"Quick Links","footer.contactInfo":"Contact Info","footer.hours":"Open 24/7 (All Day & Night)","footer.findUs":"Find Us","footer.copy":"© 2026 Mr. Ben Jeep Tours. Designed and developed by","nav.transfer":"Transfer"},"ru":{"nav.home":"Главная","nav.about":"О Нас","nav.destinations":"Направления","nav.tours":"Джип-туры","nav.gallery":"Галерея","nav.contact":"Контакты","nav.blog":"Блог","nav.bookNow":"Забронировать","footer.desc":"Ваш главный партнёр для премиумных внедорожных приключений по живописным пейзажам Муй Не и Фан Тхиет.","footer.quickLinks":"Быстрые Ссылки","footer.contactInfo":"Контактная Информация","footer.hours":"Круглосуточно 24/7 (День и ночь)","footer.findUs":"Найти Нас","footer.copy":"© 2026 Mr. Ben Jeep Tours. Дизайн и разработка:","nav.transfer":"Трансфер"},"zh":{"nav.home":"首页","nav.about":"关于我们","nav.destinations":"目的地","nav.tours":"吉普游","nav.gallery":"照片集","nav.contact":"联系我们","nav.blog":"博客","nav.bookNow":"立即预订","footer.desc":"您高端越野决驾的首选伴侣，带您领略美奈和藩切绺丽的自然风光。","footer.quickLinks":"快速链接","footer.contactInfo":"联系信息","footer.hours":"24/7全天候开放（白昼与黑夜）","footer.findUs":"找到我们","footer.copy":"© 2026 Mr. Ben Jeep Tours. 设计与开发：","nav.transfer":"专车接送"},"ko":{"nav.home":"홈","nav.about":"소개","nav.destinations":"여행지","nav.tours":"지프 투어","nav.gallery":"갤러리","nav.contact":"연락처","nav.blog":"블로그","nav.bookNow":"지금 예약","footer.desc":"무이네와 판티엣의 화려한 자연 환경을 다루는 프리미엄 투어의 비즈니스 파트너.","footer.quickLinks":"빠른 링크","footer.contactInfo":"연락체","footer.hours":"24/7 연중무휴 (주야간 운영)","footer.findUs":"위치 찾기","footer.copy":"© 2026 Mr. Ben Jeep Tours. 디자인 및 개발:","nav.transfer":"공항 픽업"},"de":{"nav.home":"Start","nav.about":"Über Uns","nav.destinations":"Reiseziele","nav.tours":"Jeep-Touren","nav.gallery":"Galerie","nav.contact":"Kontakt","nav.blog":"Blog","nav.bookNow":"Jetzt Buchen","footer.desc":"Ihr Premium-Partner für Geländeabenteuer durch die atemberaubenden Landschaften von Mũi Né und Phan Thiết.","footer.quickLinks":"Schnelllinks","footer.contactInfo":"Kontaktinformationen","footer.hours":"Rund um die Uhr geöffnet 24/7 (Tag & Nacht)","footer.findUs":"Finden Sie Uns","footer.copy":"© 2026 Mr. Ben Jeep Tours. Entworfen und entwickelt von","nav.transfer":"Transfer"}};
+        function blogLang() {
+            var l = localStorage.getItem('mrben-lang') || 'vi';
+            return BLOG_UI[l] ? l : 'vi';
+        }
+        function applyBlogLang(lang) {
+            localStorage.setItem('mrben-lang', lang);
+            document.documentElement.lang = lang;
+            var u = BLOG_UI[lang];
+            document.querySelectorAll('[data-ui]').forEach(function (el) {
+                var k = el.getAttribute('data-ui');
+                if (u[k]) el.textContent = u[k];
+            });
+            var nav = NAV_UI[lang] || {};
+            document.querySelectorAll('[data-nav]').forEach(function (el) {
+                var k = el.getAttribute('data-nav');
+                if (nav[k]) el.textContent = nav[k];
+            });
+            document.querySelectorAll('.lang-option').forEach(function (o) {
+                var on = o.getAttribute('data-lang') === lang;
+                o.classList.toggle('active', on);
+                if (on) {
+                    document.getElementById('langFlagActive').src = o.getAttribute('data-flag');
+                    document.getElementById('langCodeActive').textContent = o.getAttribute('data-label');
+                }
+            });
+            
+            document.getElementById('articleTitle').textContent = ARTICLE.title[lang];
+            document.getElementById('articleBody').innerHTML = ARTICLE.body[lang];
+            document.title = ARTICLE.title[lang] + ' | Mr. Ben Jeep Tours';
+            document.getElementById('relatedGrid').innerHTML = RELATED.map(function (r) {
+                var d = r.date.split('-');
+                return '<a class="blog-card" href="/blog/' + r.slug + '">' +
+                    '<img src="../' + r.cover + '" alt="" loading="lazy">' +
+                    '<div class="blog-card-body">' +
+                    '<div class="blog-meta"><span class="blog-tag">' + r.tag + '</span><time datetime="' + r.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
+                    '<h2>' + r.title[lang] + '</h2><p>' + r.excerpt[lang] + '</p>' +
+                    '<span class="blog-readmore">' + u.readMore + ' →</span></div></a>';
+            }).join('');
+        }
+        var langBtn = document.getElementById('langBtn');
+        var langDropdown = document.getElementById('langDropdown');
+        langBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = langDropdown.classList.toggle('open');
+            langBtn.classList.toggle('open', open);
+            document.getElementById('langArrow').classList.toggle('rotated', open);
+        });
+        document.addEventListener('click', function () {
+            langDropdown.classList.remove('open');
+            langBtn.classList.remove('open');
+            document.getElementById('langArrow').classList.remove('rotated');
+        });
+        document.querySelectorAll('.lang-option').forEach(function (o) {
+            o.addEventListener('click', function () { applyBlogLang(o.getAttribute('data-lang')); });
+        });
+        var navbar = document.getElementById('navbar');
+        var navTicking = false;
+        function onNavScroll() {
+            if (navTicking) return;
+            navTicking = true;
+            window.requestAnimationFrame(function () {
+                navbar.classList.toggle('scrolled', window.scrollY > 60);
+                navTicking = false;
+            });
+        }
+        window.addEventListener('scroll', onNavScroll, { passive: true });
+        onNavScroll();
+        var hamburger = document.getElementById('hamburger');
+        var navLinks = document.getElementById('navLinks');
+        hamburger.addEventListener('click', function () {
+            navLinks.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+        applyBlogLang(blogLang());
+    </script>
+</body>
+</html>
