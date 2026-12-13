@@ -23,6 +23,7 @@ for (const lang of Object.keys(TRANS)) {
   }
 }
 const UI = sandbox.window.BLOG_UI;
+const TAGS = sandbox.window.BLOG_TAGS || {};
 const LANGS = ['vi', 'en', 'ru', 'zh', 'ko', 'de'];
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -115,6 +116,8 @@ function footer(prefix) {
 function langScript(extra) {
   return `    <script>
         var BLOG_UI = ${JSON.stringify(UI)};
+        var BLOG_TAGS = ${JSON.stringify(TAGS)};
+        function tagLabel(tag, lang) { var t = BLOG_TAGS[tag]; return (t && t[lang]) || tag; }
         var NAV_UI = ${JSON.stringify(NAV_UI)};
         function blogLang() {
             var l = localStorage.getItem('mrben-lang') || 'vi';
@@ -247,7 +250,7 @@ ${langScript(`
                 return '<a class="blog-card" href="/blog/' + a.slug + '">' +
                     '<img src="' + a.cover + '" alt="" loading="lazy">' +
                     '<div class="blog-card-body">' +
-                    '<div class="blog-meta"><span class="blog-tag">' + a.tag + '</span><time datetime="' + a.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
+                    '<div class="blog-meta"><span class="blog-tag">' + tagLabel(a.tag, lang) + '</span><time datetime="' + a.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
                     '<h2>' + a.title[lang] + '</h2><p>' + a.excerpt[lang] + '</p>' +
                     '<span class="blog-readmore">' + u.readMore + ' →</span></div></a>';
             }).join('');`)}
@@ -320,7 +323,7 @@ ${topbar('../')}
     <section class="article-hero">
         <div class="article-wrap">
             <a class="article-back" href="/blog" data-ui="back">${u.back}</a>
-            <div class="blog-meta"><span class="blog-tag">${esc(a.tag)}</span><time datetime="${a.date}">${fmtDate(a.date)}</time></div>
+            <div class="blog-meta"><span class="blog-tag" id="articleTag">${esc(a.tag)}</span><time datetime="${a.date}">${fmtDate(a.date)}</time></div>
             <h1 id="articleTitle">${esc(a.title.vi)}</h1>
         </div>
     </section>
@@ -343,11 +346,12 @@ ${relCards}
     </main>
 ${footer('../')}
     <script>
-        var ARTICLE = ${JSON.stringify({ title: a.title, body: a.body })};
+        var ARTICLE = ${JSON.stringify({ title: a.title, body: a.body, tag: a.tag })};
         var RELATED = ${JSON.stringify(related.map(r => ({ slug: r.slug, date: r.date, cover: r.cover, tag: r.tag, title: r.title, excerpt: r.excerpt })))};
     </script>
 ${langScript(`
             document.getElementById('articleTitle').textContent = ARTICLE.title[lang];
+            document.getElementById('articleTag').textContent = tagLabel(ARTICLE.tag, lang);
             document.getElementById('articleBody').innerHTML = ARTICLE.body[lang];
             document.title = ARTICLE.title[lang] + ' | Mr. Ben Jeep Tours';
             document.getElementById('relatedGrid').innerHTML = RELATED.map(function (r) {
@@ -355,7 +359,7 @@ ${langScript(`
                 return '<a class="blog-card" href="/blog/' + r.slug + '">' +
                     '<img src="../' + r.cover + '" alt="" loading="lazy">' +
                     '<div class="blog-card-body">' +
-                    '<div class="blog-meta"><span class="blog-tag">' + r.tag + '</span><time datetime="' + r.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
+                    '<div class="blog-meta"><span class="blog-tag">' + tagLabel(r.tag, lang) + '</span><time datetime="' + r.date + '">' + d[2] + '/' + d[1] + '/' + d[0] + '</time></div>' +
                     '<h2>' + r.title[lang] + '</h2><p>' + r.excerpt[lang] + '</p>' +
                     '<span class="blog-readmore">' + u.readMore + ' →</span></div></a>';
             }).join('');`)}

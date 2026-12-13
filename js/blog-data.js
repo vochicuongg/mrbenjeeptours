@@ -285,3 +285,13 @@ window.BLOG_UI = {
   ko: { blog: '블로그', home: '홈', tours: '지프 투어', dest: '여행지', contact: '연락처', heading: 'Mr. Ben 블로그', sub: '무이네 여행 팁, 지프 투어와 픽업 서비스 — 현지 팀의 이야기.', readMore: '더 읽기', related: '관련 글', back: '← 모든 글', ctaTitle: '무이네를 탐험할 준비 되셨나요?', ctaText: '일출 지프 투어나 공항 픽업을 예약하세요 — WhatsApp/Zalo로 빠른 확인.', ctaBtn: '투어 예약하기' },
   de: { blog: 'Blog', home: 'Start', tours: 'Jeep-Touren', dest: 'Ziele', contact: 'Kontakt', heading: 'Mr. Ben Blog', sub: 'Reisetipps für Mui Ne, Jeep-Touren und Transfers — von unserem lokalen Team.', readMore: 'Weiterlesen', related: 'Ähnliche Artikel', back: '← Alle Artikel', ctaTitle: 'Bereit, Mui Ne zu entdecken?', ctaText: 'Buchen Sie eine Jeep-Tour zum Sonnenaufgang oder einen Flughafentransfer — schnelle Bestätigung per WhatsApp/Zalo.', ctaBtn: 'Tour buchen' }
 };
+
+/* Nhan tag theo ngon ngu: them tag moi thi them 1 dong o day */
+window.BLOG_TAGS = {
+  'Kinh nghiệm': { vi: 'Kinh nghiệm', en: 'Travel Tips', ru: 'Советы', zh: '旅行贴士', ko: '여행 팁', de: 'Reisetipps' },
+  'Jeep Tour': { vi: 'Jeep Tour', en: 'Jeep Tour', ru: 'Джип-тур', zh: '吉普之旅', ko: '지프 투어', de: 'Jeep-Tour' },
+  'Xe đưa đón': { vi: 'Xe đưa đón', en: 'Transfers', ru: 'Трансферы', zh: '接送服务', ko: '픽업 서비스', de: 'Transfers' },
+  'Văn hóa': { vi: 'Văn hóa', en: 'Culture', ru: 'Культура', zh: '文化', ko: '문화', de: 'Kultur' },
+  'Khám phá': { vi: 'Khám phá', en: 'Explore', ru: 'Открытия', zh: '探索', ko: '탐험', de: 'Entdecken' },
+  'Ẩm thực': { vi: 'Ẩm thực', en: 'Food', ru: 'Еда', zh: '美食', ko: '맛집', de: 'Essen' }
+};
