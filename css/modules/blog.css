@@ -118,7 +118,7 @@
 
 .article-hero {
     background: radial-gradient(120% 120% at 50% 0%, #2a1c0e 0%, #171009 60%, #100a05 100%);
-    padding: 104px 20px 84px;
+    padding: 104px 20px 56px;
 }
 
 .article-hero h1 {
@@ -227,7 +227,7 @@
 @media (max-width: 640px) {
     .blog-grid { grid-template-columns: 1fr; gap: 18px; }
     .blog-hero { padding: 96px 18px 40px; }
-    .article-hero { padding: 88px 16px 72px; }
+    .article-hero { padding: 88px 16px 44px; }
     .blog-main { padding: 32px 16px 56px; }
     .blog-logo span { display: none; }
     .article-body { font-size: 1rem; }
