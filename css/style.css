@@ -1995,7 +1995,7 @@ button,
 .blog-hero {
     background: radial-gradient(120% 120% at 50% 0%, #2a1c0e 0%, #171009 60%, #100a05 100%);
     text-align: center;
-    padding: 152px 20px 56px;
+    padding: 112px 20px 56px;
 }
 
 .blog-hero h1 {
@@ -2104,7 +2104,7 @@ button,
 
 .article-hero {
     background: radial-gradient(120% 120% at 50% 0%, #2a1c0e 0%, #171009 60%, #100a05 100%);
-    padding: 140px 20px 84px;
+    padding: 104px 20px 84px;
 }
 
 .article-hero h1 {
@@ -2212,8 +2212,8 @@ button,
 
 @media (max-width: 640px) {
     .blog-grid { grid-template-columns: 1fr; gap: 18px; }
-    .blog-hero { padding: 128px 18px 40px; }
-    .article-hero { padding: 120px 16px 72px; }
+    .blog-hero { padding: 96px 18px 40px; }
+    .article-hero { padding: 88px 16px 72px; }
     .blog-main { padding: 32px 16px 56px; }
     .blog-logo span { display: none; }
     .article-body { font-size: 1rem; }
