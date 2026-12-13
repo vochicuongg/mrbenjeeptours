@@ -239,7 +239,7 @@
 @media (max-width: 640px) {
     .blog-grid { grid-template-columns: 1fr; gap: 18px; }
     .blog-hero { padding: 96px 18px 40px; }
-    .article-hero { padding: 82px 16px 72px; }
+    .article-hero { padding: 74px 16px 72px; }
     .blog-main { padding: 32px 16px 56px; }
     .article-main { padding-top: 0; }
     .blog-logo span { display: none; }
